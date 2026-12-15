@@ -9,7 +9,7 @@ compatibility_date = "2025-01-01"
 directory = "./public"
 binding = "ASSETS"
 html_handling = "auto-trailing-slash"
+# The verification path is served by the Worker (run_worker_first) so it
+# returns 200 verbatim at its exact .html URL instead of a 307 redirect.
 not_found_handling = "404-page"
-# Serve the Search Console verification file from the Worker verbatim
-# (assets html_handling would otherwise 307-redirect the .html URL).
 run_worker_first = ["/google2fea198a49d14b64.html"]
