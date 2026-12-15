@@ -9,9 +9,11 @@ categories: ["Entertainment"]
 tags: ["Bollywood", "OTT", "Film Business", "India"]
 article_type: "Explainer"
 featured: true
-featured_image: "/images/covers/bollywood-ott-era.svg"
-image_alt: "Illustrated cover: Bollywood in the OTT era"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/bollywood-ott-era.jpg"
+image_alt: "Empty cinema hall with rows of red seats facing a blank screen"
+image_credit: "Photo: A. Savin / Wikimedia Commons (FAL — Free Art License), cropped and resized by Goog Brief"
+youtube_id: "Ya1lIMPmmzA"
+youtube_title: "Dilwale Dulhania Le Jayenge | Official Trailer — Yash Raj Films (YouTube)"
 verdict: "Short version: a film's life now runs in stages — theatrical buzz, then a measured OTT window, then a long streaming tail. Opening day still matters, but it no longer decides everything."
 sources:
   - title: "Bollywood — background and industry overview"

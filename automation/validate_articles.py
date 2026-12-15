@@ -192,6 +192,11 @@ def validate_text(text, source_path=""):
                 if parsed.scheme != "https" or (parsed.hostname or "") not in allowed_hosts:
                     errors.append(f"related_clips url must be an https Clip.Cafe/PlayPhrase.me link: {curl[:80]}")
 
+    # Optional official YouTube embed (facade in template; footage stays on YouTube).
+    yt_id = str(meta.get("youtube_id", ""))
+    if yt_id and not re.fullmatch(r"[A-Za-z0-9_-]{11}", yt_id):
+        errors.append(f"youtube_id is not a valid 11-char video id: {yt_id!r}")
+
     # Featured image must exist locally (licensed photo or original cover).
     img = str(meta.get("featured_image", ""))
     if img.startswith("/"):

@@ -8,9 +8,9 @@ lastmod: 2026-12-08T09:00:00+05:30
 categories: ["Entertainment"]
 tags: ["OTT", "Streaming", "Film Releases", "Explained"]
 article_type: "Explainer"
-featured_image: "/images/covers/ott-release-dates-explained.svg"
-image_alt: "Illustrated cover: why OTT films drop at midnight"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/ott-release-dates-explained.jpg"
+image_alt: "Laptop on a sofa cushion in a bright living room with a television in the background"
+image_credit: "Photo: Oliur Rahman (ultralinx) / Wikimedia Commons (CC0), cropped and resized by Goog Brief"
 verdict: "Short version: midnight drops maximise the first-day conversation window, put the title on home screens for the weekend, and let platforms measure a clean 'opening' in watches instead of tickets."
 sources:
   - title: "Over-the-top media service — how streaming distribution works"

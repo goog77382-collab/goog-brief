@@ -152,4 +152,20 @@
     });
     renderVibes();
   }
+
+  // YouTube facade: load the official embed only on click (fast, privacy-lighter)
+  document.querySelectorAll("[data-yt-facade]").forEach(function (fig) {
+    var btn = fig.querySelector(".yt-play");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var id = fig.getAttribute("data-yt-id");
+      var iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
+      iframe.title = "YouTube video player";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      fig.innerHTML = "";
+      fig.appendChild(iframe);
+    });
+  });
 })();

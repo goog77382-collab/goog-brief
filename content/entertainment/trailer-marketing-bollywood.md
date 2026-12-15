@@ -8,9 +8,11 @@ lastmod: 2026-12-05T09:00:00+05:30
 categories: ["Entertainment"]
 tags: ["Bollywood", "Trailers", "Marketing", "Social Media"]
 article_type: "Analysis"
-featured_image: "/images/covers/trailer-marketing-bollywood.svg"
-image_alt: "Illustrated cover: the trailer as the new first day"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/trailer-marketing-bollywood.jpg"
+image_alt: "Cinematographer operating a professional cinema camera in warm light"
+image_credit: "Photo: Fırat Gümüştekin / Wikimedia Commons (CC BY-SA 4.0), cropped and resized by Goog Brief"
+youtube_id: "JfbxcD6biOk"
+youtube_title: "Gully Boy | Official Trailer — Excel Movies (YouTube)"
 verdict: "Short version: with short-video platforms deciding what's trending, film teams now cut trailers as shareable clips first and cinema ads second — the first online reaction often matters more than the first ticket sale."
 sources:
   - title: "Bollywood — background and industry overview"

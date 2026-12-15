@@ -8,9 +8,9 @@ lastmod: 2026-12-07T09:00:00+05:30
 categories: ["Claims Examined"]
 tags: ["Claim Check", "Viral Posts", "Media Literacy", "Bollywood"]
 article_type: "Claim Check"
-featured_image: "/images/covers/viral-nostalgia-song-claims-check.svg"
-image_alt: "Illustrated cover: checking a nostalgia prediction claim"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/viral-nostalgia-song-claims-check.jpg"
+image_alt: "Antique gramophone record player with a large green horn"
+image_credit: "Photo: Amitbalani / Wikimedia Commons (CC0), cropped and resized by Goog Brief"
 verdict: "Verdict: COINCIDENCE, presented well. With thousands of old songs and scenes available, some line will always resemble today's headline — that resemblance is selection, not prediction."
 sources:
   - title: "Confirmation bias — why matching examples feel like proof"

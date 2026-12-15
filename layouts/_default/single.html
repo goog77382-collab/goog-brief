@@ -36,6 +36,14 @@
     <aside class="hook-box"><span class="hook-label">the gist</span> {{ . }}</aside>
     {{ end }}
 
+    {{ with .Params.youtube_id }}
+    <figure class="yt-facade" data-yt-facade data-yt-id="{{ . }}">
+      <img src="https://i.ytimg.com/vi/{{ . }}/hqdefault.jpg" alt="{{ $.Params.youtube_title | default "Watch the official trailer on YouTube" }}" loading="lazy" decoding="async" width="480" height="360">
+      <button type="button" class="yt-play" aria-label="Play video">▶</button>
+      <figcaption class="figcap">Watch: {{ $.Params.youtube_title | default "Official trailer (YouTube)" }} — plays on YouTube; footage is not hosted or downloaded by this site.</figcaption>
+    </figure>
+    {{ end }}
+
     {{ if and (.Params.show_toc | default true) (gt (len (findRE "<h2" .Content)) 2) }}
     <nav class="toc" aria-label="Table of contents">
       <h2>Inside this article</h2>
