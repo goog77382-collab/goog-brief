@@ -98,6 +98,13 @@ Pinterest API v5 (`scripts/pinterest_pin.py`):
 Until the secrets exist the workflow skips with a notice, and the on-site
 Pin buttons keep working regardless.
 
+Homepage embeds: create a board named "Goog Brief" in the Pinterest app and
+set `params.pinterestBoardUrl` in `hugo.toml` to its public board URL — the
+official Pinterest board widget (assets.pinterest.com/js/pinit.js) then
+renders on the homepage. We never scrape or re-host Pinterest images; the
+homepage "Visual feed" masonry uses our own licensed/generated imagery with
+per-pin Pin-it saves.
+
 ## Kill switch
 
 Repo → Actions → **Daily trends & guarded drafts** → ⋯ → **Disable workflow**.

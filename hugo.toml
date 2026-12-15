@@ -32,6 +32,9 @@ section = ["HTML", "RSS"]
   googleVerification = "SBoY6zMI-RLDOEMz2F-9uKo9TSyXU86-V8LYE7P1QYs"
   # Paste the token from Pinterest domain verification (Settings > Claim) later.
   pinterestVerification = ""
+  # Public Pinterest board URL (e.g. https://www.pinterest.com/username/goog-brief/)
+  # — set it and the official board embed appears on the homepage.
+  pinterestBoardUrl = ""
   trending = [
     "IPL auction",
     "Bollywood OTT",

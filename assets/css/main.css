@@ -243,3 +243,15 @@ body.dark .vibe-btn{background:#1d2c4e;color:#eef1f6}
 .yt-facade figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:.55rem .9rem;background:linear-gradient(transparent,rgba(6,12,28,.88));color:#e8ecf3;font-size:.82rem}
 .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;border:3px solid var(--ink);background:var(--pink);color:#fff;font-size:1.5rem;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .15s ease}
 .yt-play:hover{transform:translate(-50%,-50%) scale(1.08) rotate(-3deg)}
+/* Pinterest-style visual feed */
+.pin-feed{columns:3 240px;column-gap:1rem}
+.pin-card{break-inside:avoid;position:relative;margin:0 0 1rem;border:3px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--surface);box-shadow:5px 5px 0 var(--ink)}
+.pin-card img{width:100%;display:block}
+.pin-link{display:block;position:relative}
+.pin-overlay{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;gap:.15rem;padding:2rem .9rem .8rem;background:linear-gradient(transparent,rgba(6,12,28,.88));color:#fff}
+.pin-overlay strong{font-family:var(--serif);line-height:1.25}
+.pin-overlay span{font-size:.74rem;color:#ffd9b8;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.pin-save{position:absolute;top:.6rem;right:.6rem;background:var(--pink);color:#fff;border:2px solid var(--ink);border-radius:999px;padding:.3rem .7rem;font-size:.78rem;font-weight:800;box-shadow:3px 3px 0 var(--ink);opacity:0;transition:opacity .15s ease}
+.pin-card:hover .pin-save,.pin-save:focus-visible{opacity:1}
+@media (pointer:coarse){.pin-save{opacity:1}}
+.pin-board-embed{margin-top:1.2rem;border:3px dashed var(--ink);border-radius:18px;padding:1rem;text-align:center;background:var(--surface)}

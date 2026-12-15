@@ -54,6 +54,29 @@
     </a>
   </div>
 
+  {{/* Pinterest-style visual feed (own licensed imagery) */}}
+  <section class="section" aria-label="Visual feed">
+    <div class="section-head"><h2>Visual feed</h2><a href="/search/">Find a story →</a></div>
+    <div class="pin-feed">
+      {{ range first 9 (where .Site.RegularPages "Section" "in" (slice "entertainment" "sports" "claims-examined" "gen-z")) }}
+      <article class="pin-card">
+        <a class="pin-link" href="{{ .RelPermalink }}">
+          <img src="{{ .Params.featured_image | absURL }}" alt="{{ .Params.image_alt | default .Title }}" loading="lazy" decoding="async">
+          <span class="pin-overlay"><strong>{{ .Title }}</strong><span>{{ .Params.article_type | default .Section }} · {{ .ReadingTime }} min read</span></span>
+        </a>
+        <a class="pin-save" target="_blank" rel="noopener" aria-label="Pin this article on Pinterest" href="https://www.pinterest.com/pin/create/button/?url={{ .Permalink | urlquery }}&media={{ (.Params.featured_image | absURL) | urlquery }}&description={{ printf "%s — %s" .Title .Description | urlquery }}">Pin it</a>
+      </article>
+      {{ end }}
+    </div>
+    {{ with .Site.Params.pinterestBoardUrl }}
+    <div class="pin-board-embed">
+      <h3>Our Pinterest board</h3>
+      <a data-pin-do="embedBoard" href="{{ . }}" data-pin-scale="true" data-pin-board-width="900">Goog Brief on Pinterest</a>
+      <script async defer src="//assets.pinterest.com/js/pinit.js"></script>
+    </div>
+    {{ end }}
+  </section>
+
   {{/* Entertainment */}}
   <section class="section" aria-label="Entertainment">
     <div class="section-head"><h2>Entertainment</h2><a href="/entertainment/">All entertainment →</a></div>
