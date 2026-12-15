@@ -97,6 +97,22 @@ def main():
     if len(broken) > 20:
         fail(f"... and {len(broken) - 20} more broken links")
 
+    # Article pages must use the full article layout (byline/share/sources/author).
+    # Regression guard: Hugo's default single-page template can silently win
+    # over _default/single.html if a page.html template reappears.
+    for section in ["entertainment", "sports", "claims-examined"]:
+        d = os.path.join(PUB, section)
+        if not os.path.isdir(d):
+            continue
+        for sub in os.listdir(d):
+            article = os.path.join(d, sub, "index.html")
+            if os.path.isfile(article):
+                text = texts.get(article, "")
+                for needle, label in [("share-row", "share row"), ("sources-box", "sources box"),
+                                      ("author-box", "author box"), ("byline", "byline")]:
+                    if needle not in text:
+                        fail(f"{section}/{sub}: article layout missing {label} (wrong template?)")
+
     # RSS and sitemap parse
     for name in ["index.xml", "sitemap.xml"]:
         try:

@@ -1,7 +1,7 @@
 ---
 title: "Terms & Disclaimer"
 description: "The terms under which Goog Brief content is published, including accuracy, sourcing and liability notices."
-layout: "page"
+layout: "staticpage"
 type: "page"
 ---
 

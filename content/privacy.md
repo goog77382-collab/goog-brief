@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 description: "What Goog Brief collects, what it does not, and how cookies and analytics are handled."
-layout: "page"
+layout: "staticpage"
 type: "page"
 ---
 

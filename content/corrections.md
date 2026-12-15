@@ -1,7 +1,7 @@
 ---
 title: "Corrections Policy"
 description: "How Goog Brief handles errors: flag them, fix them, date them, and explain what changed."
-layout: "page"
+layout: "staticpage"
 type: "page"
 ---
 

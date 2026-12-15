@@ -1,7 +1,7 @@
 ---
 title: "About Goog Brief"
 description: "Who runs Goog Brief, why it exists, and how a beginner turns curiosity into checked, source-linked explainers for Indian readers."
-layout: "page"
+layout: "staticpage"
 type: "page"
 ---
 

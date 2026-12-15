@@ -1,7 +1,7 @@
 ---
 title: "Contact"
 description: "Contact Goog, the editor of Goog Brief, for corrections, tips and questions."
-layout: "page"
+layout: "staticpage"
 type: "page"
 ---
 

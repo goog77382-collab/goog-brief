@@ -185,7 +185,7 @@ def validate_text(text, source_path=""):
 
 def _is_static_page(text):
     head = text[:2000]
-    return bool(re.search(r'^(type|layout):\s*["\']?(page|search)["\']?\s*$', head, flags=re.M))
+    return bool(re.search(r'^(type|layout):\s*["\']?(page|search|staticpage)["\']?\s*$', head, flags=re.M))
 
 
 def collect(paths):

@@ -1,7 +1,7 @@
 ---
 title: "How We Source"
 description: "How Goog Brief picks topics, verifies claims, writes in its own words, and links original reporting."
-layout: "page"
+layout: "staticpage"
 type: "page"
 ---
 
