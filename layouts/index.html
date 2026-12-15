@@ -9,7 +9,7 @@
     {{ range $hero }}
     <article class="hero-card">
       <a href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
-        <img src="{{ .Params.featured_image | absURL }}" alt="{{ .Params.image_alt | default .Title }}">
+        <img src="{{ .Params.featured_image | absURL }}" alt="{{ .Params.image_alt | default .Title }}" fetchpriority="high" decoding="async">
       </a>
       <div class="hero-text">
         <span class="chip">{{ .Params.article_type | default .Section }}</span>
@@ -21,12 +21,12 @@
     <aside class="hero-side">
       <h2>Latest updates</h2>
       <div class="mini-list">
-        {{ $side := first 4 (where $latest "Section" "in" (slice "entertainment" "sports" "claims-examined")) }}
+        {{ $side := first 4 (where $latest "Section" "in" (slice "entertainment" "sports" "claims-examined" "gen-z")) }}
         {{ range $side }}
         <a class="mini-item" href="{{ .RelPermalink }}">
-          <img src="{{ .Params.featured_image | default "/images/logo.svg" | absURL }}" alt="" loading="lazy" width="92" height="64">
+          <img src="{{ .Params.featured_image | default "/images/logo.svg" | absURL }}" alt="{{ .Params.image_alt | default .Title }}" loading="lazy" decoding="async" width="92" height="64">
           <span>
-            <span class="chip {{ if eq .Section "sports" }}teal{{ else if eq .Section "claims-examined" }}gold{{ end }}" style="font-size:.62rem">{{ .Params.article_type | default .Section }}</span>
+            <span class="chip {{ if eq .Section "sports" }}teal{{ else if eq .Section "claims-examined" }}gold{{ else if eq .Section "gen-z" }}pink{{ end }}" style="font-size:.62rem">{{ .Params.article_type | default .Section }}</span>
             <h3>{{ .Title }}</h3>
             <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>
           </span>
@@ -49,6 +49,14 @@
     <div class="section-head"><h2>Sports · Cricket first</h2><a href="/sports/">All sports →</a></div>
     <div class="card-grid">
       {{ range first 3 (where .Site.RegularPages "Section" "sports") }}{{ partial "article-card.html" . }}{{ end }}
+    </div>
+  </section>
+
+  {{/* Gen Z */}}
+  <section class="section" aria-label="Gen Z">
+    <div class="section-head"><h2>Gen Z · Brainrot-proof pop culture</h2><a href="/gen-z/">All Gen Z →</a></div>
+    <div class="card-grid">
+      {{ range first 3 (where .Site.RegularPages "Section" "gen-z") }}{{ partial "article-card.html" . }}{{ end }}
     </div>
   </section>
 

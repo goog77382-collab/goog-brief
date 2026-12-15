@@ -73,7 +73,7 @@ def main():
             fail(f"missing required page: {rel}")
 
     # Article count (sections)
-    for section in ["entertainment", "sports", "claims-examined"]:
+    for section in ["entertainment", "sports", "claims-examined", "gen-z"]:
         d = os.path.join(PUB, section)
         count = 0
         if os.path.isdir(d):
@@ -103,7 +103,7 @@ def main():
     # Article pages must use the full article layout (byline/share/sources/author).
     # Regression guard: Hugo's default single-page template can silently win
     # over _default/single.html if a page.html template reappears.
-    for section in ["entertainment", "sports", "claims-examined"]:
+    for section in ["entertainment", "sports", "claims-examined", "gen-z"]:
         d = os.path.join(PUB, section)
         if not os.path.isdir(d):
             continue

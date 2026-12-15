@@ -8,9 +8,9 @@ categories: ["Sports"]
 tags: ["IPL", "Cricket", "Auction", "Explained"]
 article_type: "Explainer"
 featured: true
-featured_image: "/images/covers/ipl-auction-economics.svg"
-image_alt: "Illustrated cover: IPL auction economics explained"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/ipl-auction-stadium.jpg"
+image_alt: "Cricket stadium in Dubai under floodlights during a match"
+image_credit: "Photo: Dave Morton / Wikimedia Commons (Public domain), cropped and resized by Goog Brief"
 verdict: "Short version: teams are not only buying this season's performances. They are buying scarce skills, protecting combinations, and denying rivals a player who fits their exact missing piece — under a fixed purse."
 sources:
   - title: "Indian Premier League — official site"

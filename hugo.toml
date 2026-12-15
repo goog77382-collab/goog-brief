@@ -36,13 +36,15 @@ section = ["HTML", "RSS"]
     "WPL",
     "Cricket viral claims",
     "New film trailers",
-    "Streaming releases",
+    "Brain rot slang",
+    "Aura farming",
   ]
 
 [permalinks]
   entertainment = "/entertainment/:slug/"
   sports = "/sports/:slug/"
   claims-examined = "/claims-examined/:slug/"
+  gen-z = "/gen-z/:slug/"
 
 [sitemap]
   changefreq = "daily"

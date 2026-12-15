@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ $chipClass := "" }}
-{{ if eq .Section "sports" }}{{ $chipClass = "teal" }}{{ else if eq .Section "claims-examined" }}{{ $chipClass = "gold" }}{{ end }}
+{{ if eq .Section "sports" }}{{ $chipClass = "teal" }}{{ else if eq .Section "claims-examined" }}{{ $chipClass = "gold" }}{{ else if eq .Section "gen-z" }}{{ $chipClass = "pink" }}{{ end }}
 <div class="article-wrap">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="/">Home</a> · <a href="/{{ .Section }}/">{{ .Section | humanize }}</a> · <span aria-current="page">{{ .Title | truncate 48 }}</span>
@@ -27,7 +27,7 @@
 
     {{ with .Params.featured_image }}
     <figure style="margin:0">
-      <div class="hero-img"><img src="{{ . | absURL }}" alt="{{ $.Params.image_alt | default $.Title }}" width="1200" height="675"></div>
+      <div class="hero-img"><img src="{{ . | absURL }}" alt="{{ $.Params.image_alt | default $.Title }}" width="1200" height="675" fetchpriority="high" decoding="async"></div>
       {{ with $.Params.image_credit }}<figcaption class="figcap">Cover: {{ . }}</figcaption>{{ end }}
     </figure>
     {{ end }}
