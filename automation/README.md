@@ -1,0 +1,84 @@
+# Automation — guarded trend pipeline
+
+Daily flow (GitHub Actions `daily-trends.yml`, 07:00 IST, or run locally):
+
+```
+RSS feeds ──► relevance filter ──► dedupe (state.json) ──► IDF-cluster headlines
+                                                              │
+              ┌───────────────────────────────────────────────┤
+              ▼                                               ▼
+   high-risk / single-source                         ≥2 publishers?
+              │                                               │
+              ▼                                    LLM draft (if key set)
+   automation/inbox/ (held,                        else held template draft
+   never published)                                        │
+                                                          ▼
+                                              validate_articles.py ──fail──► inbox/
+                                                          │ pass
+                                                          ▼
+                                            content/<section>/<slug>.md
+                                            (deploy rebuilds site automatically)
+```
+
+## Files
+
+| File | Role |
+|---|---|
+| `fetch_trends.py` | The pipeline. Stdlib only — no `pip install` anywhere. |
+| `validate_articles.py` | Guardrails. Run on any article file/dir before publish. |
+| `config.json` | Feeds, keywords, hold terms, per-run cap (`max_articles_per_run: 2`). |
+| `state.json` | De-duplication memory (seen links, processed clusters, published slugs). Committed back by CI. |
+| `inbox/` | Held drafts: high-risk topics, missing-LLM templates, validation failures. Reviewed by a human/agent later; Hugo never builds this folder. |
+| `last-run.json` | Latest run report (counts, actions, failure reasons). |
+
+## Guardrails (non-negotiable)
+
+- **≥2 distinct publisher domains** whose headlines agree on the story.
+- **High-risk headlines are held**: death/injury, arrests, allegations against
+  named people, minors, health diagnoses, betting tips, election results.
+  See `hold_title_terms` in `config.json` and `HOLD_PATTERNS` in the validator.
+- **Sources are linked, never copied**: inputs are headlines + short RSS
+  snippets only; output must be original wording citing `[1] [2]…`.
+- **Validator gates every publish**: metadata complete, ≥250 words
+  (the draft prompt targets 550–750), ≥2 subheadings, https sources on ≥2 domains,
+  local image exists (licensed photo or generated cover), no TODOs, no
+  guarantee/advice language, slug/title/description length limits.
+- **Claims Examined** gets a stricter prompt: claims framed as claims,
+  verified vs unverified separated, verdict starts "What is verified:".
+- **Attempts are capped** (`limit + 2`) so a misconfiguration can't flood
+  the inbox or the site in one run. Deferred clusters stay unseen and can
+  be picked up tomorrow inside the feed window.
+
+## Feeds note
+
+Direct publisher RSS only (TOI, Bollywood Hungama, DNA, Koimoi, BBC Cricket —
+all verified working). Google News RSS was tested and dropped: its links are
+JavaScript redirect interstitials (`news.google.com/rss/articles/...`), not
+citable article URLs, so a sources box built from them would point at Google
+instead of the original reporting. `resolve_link()` remains as a safety net
+if a redirect-style feed is ever re-added (it follows HTTP redirects and
+keeps the original URL — and thus a held draft — if resolution fails).
+
+## Environment variables (GitHub secrets)
+
+| Variable | Required | Purpose |
+|---|---|---|
+| `LLM_API_KEY` | for auto-publishing | Any OpenAI-compatible provider key (free tiers exist). Without it: held template drafts. |
+| `LLM_BASE_URL` | only if not OpenAI | e.g. `https://api.groq.com/openai/v1` |
+| `LLM_MODEL` | if using a non-OpenAI provider | e.g. `llama-3.3-70b-versatile`, `gemini-2.0-flash` |
+| `PEXELS_API_KEY` | optional | Licensed photos via Pexels; otherwise generated SVG covers. |
+
+## Run locally
+
+```bash
+python3 automation/fetch_trends.py --dry-run   # cluster report, writes nothing
+python3 automation/fetch_trends.py             # real run (needs LLM_API_KEY to publish)
+python3 automation/validate_articles.py content/entertainment/my-post.md
+```
+
+## Kill switch
+
+Repo → Actions → **Daily trends & guarded drafts** → ⋯ → **Disable workflow**.
+Held drafts in `inbox/` can be promoted manually after editing: fix the TODOs,
+move the file to `content/<section>/`, set `draft: false`, then run the
+validator and push.

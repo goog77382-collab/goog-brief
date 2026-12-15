@@ -1,0 +1,83 @@
+{{ define "main" }}
+<div class="container">
+  {{ $featured := where .Site.RegularPages "Params.featured" true }}
+  {{ $latest := .Site.RegularPages }}
+  {{ $hero := first 1 $featured }}
+  {{ if not $hero }}{{ $hero = first 1 $latest }}{{ end }}
+
+  <section class="hero" aria-label="Top stories">
+    {{ range $hero }}
+    <article class="hero-card">
+      <a href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
+        <img src="{{ .Params.featured_image | absURL }}" alt="{{ .Params.image_alt | default .Title }}">
+      </a>
+      <div class="hero-text">
+        <span class="chip">{{ .Params.article_type | default .Section }}</span>
+        <h1><a href="{{ .RelPermalink }}" style="color:#fff">{{ .Title }}</a></h1>
+        <p>{{ .Description }}</p>
+      </div>
+    </article>
+    {{ end }}
+    <aside class="hero-side">
+      <h2>Latest updates</h2>
+      <div class="mini-list">
+        {{ $side := first 4 (where $latest "Section" "in" (slice "entertainment" "sports" "claims-examined")) }}
+        {{ range $side }}
+        <a class="mini-item" href="{{ .RelPermalink }}">
+          <img src="{{ .Params.featured_image | default "/images/logo.svg" | absURL }}" alt="" loading="lazy" width="92" height="64">
+          <span>
+            <span class="chip {{ if eq .Section "sports" }}teal{{ else if eq .Section "claims-examined" }}gold{{ end }}" style="font-size:.62rem">{{ .Params.article_type | default .Section }}</span>
+            <h3>{{ .Title }}</h3>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>
+          </span>
+        </a>
+        {{ end }}
+      </div>
+    </aside>
+  </section>
+
+  {{/* Entertainment */}}
+  <section class="section" aria-label="Entertainment">
+    <div class="section-head"><h2>Entertainment</h2><a href="/entertainment/">All entertainment →</a></div>
+    <div class="card-grid">
+      {{ range first 3 (where .Site.RegularPages "Section" "entertainment") }}{{ partial "article-card.html" . }}{{ end }}
+    </div>
+  </section>
+
+  {{/* Sports */}}
+  <section class="section" aria-label="Sports">
+    <div class="section-head"><h2>Sports · Cricket first</h2><a href="/sports/">All sports →</a></div>
+    <div class="card-grid">
+      {{ range first 3 (where .Site.RegularPages "Section" "sports") }}{{ partial "article-card.html" . }}{{ end }}
+    </div>
+  </section>
+
+  {{/* Claims examined */}}
+  <section class="section" aria-label="Claims examined">
+    <div class="claims-band">
+      <div class="section-head"><h2>Claims Examined</h2><a href="/claims-examined/">All claim checks →</a></div>
+      <p style="color:#b9c4da;max-width:70ch">Viral posts move faster than facts. In this column we show what is actually verified, what is not, and how to check the next claim yourself.</p>
+      <div class="card-grid">
+        {{ range first 3 (where .Site.RegularPages "Section" "claims-examined") }}{{ partial "article-card.html" . }}{{ end }}
+      </div>
+    </div>
+  </section>
+
+  {{/* Newsletter */}}
+  <section class="newsletter" aria-label="Newsletter">
+    <div>
+      <h2>The 7 AM Brief</h2>
+      <p>One short email on the three India entertainment and sport stories everyone's talking about — and what the sources actually say. No spam, unsubscribe anytime.</p>
+      <small>Launching soon. Join the founding list below.</small>
+    </div>
+    <div>
+      <form data-newsletter-form novalidate>
+        <label class="visually-hidden" for="footer-email" style="position:absolute;left:-9999px">Email address</label>
+        <input id="footer-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <button type="submit">Join free</button>
+      </form>
+      <p class="form-note" aria-live="polite"></p>
+    </div>
+  </section>
+</div>
+{{ end }}

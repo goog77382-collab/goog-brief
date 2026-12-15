@@ -1,0 +1,86 @@
+{{ define "main" }}
+{{ $chipClass := "" }}
+{{ if eq .Section "sports" }}{{ $chipClass = "teal" }}{{ else if eq .Section "claims-examined" }}{{ $chipClass = "gold" }}{{ end }}
+<div class="article-wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> · <a href="/{{ .Section }}/">{{ .Section | humanize }}</a> · <span aria-current="page">{{ .Title | truncate 48 }}</span>
+  </nav>
+  <article>
+    <header class="article-head">
+      <span class="chip {{ $chipClass }}">{{ .Params.article_type | default .Section }}</span>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="dek">{{ . }}</p>{{ end }}
+      <div class="byline">
+        <span class="avatar" aria-hidden="true">G</span>
+        <span>By <strong>{{ .Site.Params.author }}</strong></span>
+        <span>Published <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time></span>
+        {{ if ne .Lastmod .Date }}<span>Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2 Jan 2006" }}</time></span>{{ end }}
+        <span>{{ .ReadingTime }} min read</span>
+      </div>
+      <div class="share-row" aria-label="Share this article">
+        <a href="https://wa.me/?text={{ printf "%s %s" .Title .Permalink | urlquery }}" target="_blank" rel="noopener">Share on WhatsApp</a>
+        <a href="https://twitter.com/intent/tweet?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Share on X</a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Facebook</a>
+        <button type="button" data-copy-link="{{ .Permalink }}">Copy link</button>
+      </div>
+    </header>
+
+    {{ with .Params.featured_image }}
+    <figure style="margin:0">
+      <div class="hero-img"><img src="{{ . | absURL }}" alt="{{ $.Params.image_alt | default $.Title }}" width="1200" height="675"></div>
+      {{ with $.Params.image_credit }}<figcaption class="figcap">Cover: {{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+
+    {{ if and (.Params.show_toc | default true) (gt (len (findRE "<h2" .Content)) 2) }}
+    <nav class="toc" aria-label="Table of contents">
+      <h2>Inside this article</h2>
+      {{ .TableOfContents }}
+    </nav>
+    {{ end }}
+
+    {{ with .Params.verdict }}
+    <aside class="verdict" aria-label="Quick verdict">
+      <h2>Quick verdict</h2>
+      <p style="margin:0">{{ . }}</p>
+    </aside>
+    {{ end }}
+
+    <div class="prose">{{ .Content }}</div>
+
+    {{ with .Params.sources }}
+    <section class="sources-box" aria-label="Sources and further reading">
+      <h2>Sources &amp; further reading</h2>
+      <p style="margin-top:0;color:#7a5a34;font-size:.9rem">We write in our own words and link the original reporting here. Always check the primary source for the latest updates.</p>
+      <ul>
+        {{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>{{ with .publisher }} — {{ . }}{{ end }}</li>{{ end }}
+      </ul>
+    </section>
+    {{ end }}
+
+    {{ with .Params.tags }}
+    <div class="tag-row" style="margin:1rem 0">
+      {{ range . }}<a class="tag" href="/tags/{{ . | urlize }}/">#{{ . }}</a>{{ end }}
+    </div>
+    {{ end }}
+
+    <aside class="author-box">
+      <span class="avatar" aria-hidden="true">G</span>
+      <div>
+        <h3>Written by {{ .Site.Params.author }}</h3>
+        <p>{{ .Site.Params.authorBio }}</p>
+        <p style="margin-top:.5rem"><a href="/about/">More about Goog Brief →</a></p>
+      </div>
+    </aside>
+  </article>
+
+  <section aria-label="Related articles">
+    <div class="section-head"><h2>Related reading</h2></div>
+    <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      {{ $related := .Site.RegularPages.Related . | first 3 }}
+      {{ if not $related }}{{ $related = first 3 (where (where .Site.RegularPages "Section" .Section) "Permalink" "ne" .Permalink) }}{{ end }}
+      {{ range $related }}{{ partial "article-card.html" . }}{{ end }}
+    </div>
+  </section>
+</div>
+{{ end }}

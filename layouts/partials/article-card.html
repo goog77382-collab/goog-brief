@@ -1,0 +1,19 @@
+{{/* Article card — context is a page */}}
+{{ $chipClass := "" }}
+{{ if eq .Section "sports" }}{{ $chipClass = "teal" }}{{ else if eq .Section "claims-examined" }}{{ $chipClass = "gold" }}{{ end }}
+<article class="card">
+  <a href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
+    <img src="{{ .Params.featured_image | default "/images/logo.svg" | absURL }}" alt="{{ .Params.image_alt | default .Title }}" loading="lazy" width="1200" height="675">
+  </a>
+  <div class="card-body">
+    <span class="chip {{ $chipClass }}">{{ .Params.article_type | default .Section }}</span>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p>{{ .Description | default (.Summary | plainify | truncate 140) }}</p>
+    <div class="card-meta">{{ .Date.Format "2 Jan 2006" }} · {{ .ReadingTime }} min read · By {{ .Site.Params.author }}</div>
+    {{ with .Params.tags }}
+    <div class="tag-row">
+      {{ range first 3 . }}<a class="tag" href="/tags/{{ . | urlize }}/">#{{ . }}</a>{{ end }}
+    </div>
+    {{ end }}
+  </div>
+</article>

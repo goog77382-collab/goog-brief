@@ -1,0 +1,53 @@
+baseURL = "https://goog-brief.pages.dev/"
+title = "Goog Brief"
+locale = "en-IN"
+
+enableRobotsTXT = true
+enableEmoji = true
+summaryLength = 28
+
+[taxonomies]
+category = "categories"
+tag = "tags"
+
+[outputs]
+home = ["HTML", "RSS"]
+section = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  tagline = "Bollywood, cricket and viral claims — checked against sources."
+  description = "Goog Brief tracks what's trending in Indian entertainment and sport, explains it clearly, and examines viral claims against what credible sources actually confirm."
+  author = "Goog"
+  authorBio = "I'm Goog — a beginner learning in public. I track what's trending in Indian entertainment, sport, and the wild claims circulating online, check the sources, and write up what I actually find. This site is my attempt to turn curiosity into something real."
+  contactEmail = "editor@googbrief.in"
+  locale = "en_IN"
+  # Set a GA4 Measurement ID (G-XXXXXXXXXX) after deploying to enable analytics.
+  analyticsID = ""
+  # Paste the content token from Google Search Console's HTML-tag method here.
+  googleVerification = ""
+  trending = [
+    "IPL auction",
+    "Bollywood OTT",
+    "WPL",
+    "Cricket viral claims",
+    "New film trailers",
+    "Streaming releases",
+  ]
+
+[permalinks]
+  entertainment = "/entertainment/:slug/"
+  sports = "/sports/:slug/"
+  claims-examined = "/claims-examined/:slug/"
+
+[sitemap]
+  changefreq = "daily"
+  priority = 0.8
+
+[services]
+  [services.rss]
+    limit = 50

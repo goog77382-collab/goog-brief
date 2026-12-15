@@ -1,0 +1,9 @@
+# Alternative free hosting (primary instructions use Cloudflare Pages — see DEPLOY.md).
+# If you deploy here instead, set baseURL in hugo.toml to your Netlify URL first.
+[build]
+  command = "curl -sL https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-amd64.tar.gz | tar -xzf - hugo && ./hugo --gc --minify"
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.172.3"
+  HUGO_ENV = "production"

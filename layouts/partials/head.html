@@ -1,0 +1,84 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.tagline }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+{{ $desc := .Description | default .Site.Params.description }}
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+{{ with .Site.Params.googleVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
+<meta name="theme-color" content="#12264f">
+<link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }}" href="{{ .Permalink }}">{{ end }}
+
+{{/* Open Graph / Twitter */}}
+<meta property="og:type" content="{{ if eq .Kind "page" }}article{{ else }}website{{ end }}">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ .Site.Params.locale }}">
+{{ $img := .Params.featured_image | default "/images/logo.svg" }}
+<meta property="og:image" content="{{ $img | absURL }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $img | absURL }}">
+
+{{/* Structured data */}}
+{{ if and (eq .Kind "page") (ne .Type "page") }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": {{ .Title | jsonify | safeJS }},
+  "description": {{ $desc | jsonify | safeJS }},
+  "image": [{{ $img | absURL | jsonify | safeJS }}],
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05Z07:00" | jsonify | safeJS }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" | jsonify | safeJS }},
+  "inLanguage": "en-IN",
+  "articleSection": {{ .Section | jsonify | safeJS }},
+  "author": { "@type": "Person", "name": {{ .Site.Params.author | jsonify | safeJS }} },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{ .Site.Title | jsonify | safeJS }},
+    "logo": { "@type": "ImageObject", "url": {{ "/images/logo.svg" | absURL | jsonify | safeJS }} }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": {{ .Permalink | jsonify | safeJS }} }
+}
+</script>
+{{ else if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": {{ "/#organization" | absURL | jsonify | safeJS }},
+      "name": {{ .Site.Title | jsonify | safeJS }},
+      "url": {{ "/" | absURL | jsonify | safeJS }},
+      "logo": {{ "/images/logo.svg" | absURL | jsonify | safeJS }}
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ "/#website" | absURL | jsonify | safeJS }},
+      "name": {{ .Site.Title | jsonify | safeJS }},
+      "url": {{ "/" | absURL | jsonify | safeJS }},
+      "inLanguage": "en-IN",
+      "publisher": { "@id": {{ "/#organization" | absURL | jsonify | safeJS }} },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": { "@type": "EntryPoint", "urlTemplate": {{ "/search/?q={search_term_string}" | absURL | jsonify | safeJS }} },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+{{ end }}
+
+{{ $css := resources.Get "css/main.css" | minify | fingerprint "sha256" }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ with .Site.Params.analyticsID }}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","{{ . }}");</script>
+{{ end }}

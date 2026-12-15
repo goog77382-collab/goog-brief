@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="article-wrap">
+  <header class="page-head">
+    <span class="chip navy">Search</span>
+    <h1>Search Goog Brief</h1>
+    <p>Search titles, summaries and topics across entertainment, sports and claims examined.</p>
+  </header>
+  <form class="search-box" data-search-form role="search">
+    <label for="site-search" style="position:absolute;left:-9999px">Search articles</label>
+    <input id="site-search" type="search" data-search-input placeholder="Try: cricket, OTT, Bollywood…" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  <p class="form-note" data-search-count aria-live="polite">Loading article index…</p>
+  <div data-search-results style="margin-top:1.2rem"></div>
+</div>
+{{ end }}
+{{ define "scripts" }}
+{{ $js := resources.Get "js/search.js" | minify | fingerprint "sha256" }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

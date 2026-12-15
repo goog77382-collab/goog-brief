@@ -1,0 +1,49 @@
+{
+  "timezone": "Asia/Kolkata",
+  "max_articles_per_run": 2,
+  "min_publishers": 2,
+  "cluster_similarity": 0.35,
+  "feeds": [
+    {
+      "name": "Times of India — Top Stories",
+      "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+    },
+    {
+      "name": "Bollywood Hungama",
+      "url": "https://www.bollywoodhungama.com/feed/",
+      "category_hint": "entertainment"
+    },
+    {
+      "name": "DNA Entertainment",
+      "url": "https://www.dnaindia.com/feeds/entertainment.xml",
+      "category_hint": "entertainment"
+    },
+    {
+      "name": "Koimoi",
+      "url": "https://www.koimoi.com/feed/",
+      "category_hint": "entertainment"
+    },
+    {
+      "name": "BBC Sport — Cricket",
+      "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+      "category_hint": "sports"
+    }
+  ],
+  "category_keywords": {
+    "claims-examined": ["claim", "fact check", "fact-check", "viral post", "deepfake", "conspiracy", "rumour", "rumor", "allegedly viral", "did a viral"],
+    "sports": ["cricket", "ipl", "wpl", "bcci", "icc", "virat", "kohli", "rohit sharma", "dhoni", "gambhir", "test match", "odi", "t20", "hockey india", "football india", "olympic", "batting", "bowling", "wicket"],
+    "entertainment": ["bollywood", "film", "cinema", "movie", "ott", "netflix", "prime video", "trailer", "box office", "actor", "actress", "song release", "telugu", "tamil", "malayalam", "kannada", "shah rukh", "salman khan", "aamir khan", "ranbir kapoor", "alia bhatt", "deepika", "priyanka chopra", "prabhas", "allu arjun", "ram charan", "dulquer", "yash"]
+  },
+  "hold_title_terms": [
+    "dies", "died", "death", "killed", "passed away", "suicide", "arrested",
+    "accused", "rape", "sexual assault", "molested", "child artist", "minor",
+    "diagnosed with", "cancer", "heart attack", "hospitalised", "hospitalized",
+    "attacked", "terror", "blast", "communal", "election result", "vote counting",
+    "sure-shot", "prediction guaranteed", "betting tip", "match fixing proved"
+  ],
+  "category_labels": {
+    "entertainment": "Entertainment",
+    "sports": "Sports",
+    "claims-examined": "Claims Examined"
+  }
+}

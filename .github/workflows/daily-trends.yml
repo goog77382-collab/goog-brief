@@ -1,0 +1,63 @@
+name: Daily trends & guarded drafts
+
+# Runs 07:00 IST daily (01:30 UTC). GitHub may delay scheduled runs a little.
+# The pipeline publishes AT MOST config.max_articles_per_run articles, and
+# only ones that pass automation/validate_articles.py. Everything risky or
+# failing validation is held in automation/inbox/ — never published.
+# Note: scheduled workflows only run on the default branch, and GitHub
+# disables schedules on public repos inactive for 60 days (publishing
+# activity keeps this one alive; a once-a-month manual visit is enough).
+
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-trends
+  cancel-in-progress: false
+
+jobs:
+  trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+      LLM_MODEL: ${{ secrets.LLM_MODEL }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch trends, draft, guardrail-validate
+        run: python3 automation/fetch_trends.py
+
+      - name: Install Hugo (pinned)
+        run: |
+          curl -sL https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-amd64.tar.gz | tar -xzf - hugo
+          ./hugo version
+
+      - name: Validate all articles + build (must pass before any commit)
+        run: |
+          python3 automation/validate_articles.py content/
+          ./hugo --gc --minify
+          python3 scripts/validate_site.py
+
+      - name: Commit pipeline output (articles, held drafts, state, covers)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content automation static/images
+          if git diff --cached --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "content: daily trend pipeline (guarded)"
+            git push
+          fi

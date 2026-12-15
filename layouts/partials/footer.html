@@ -1,0 +1,33 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>Goog<em>Brief</em></h3>
+      <p>{{ .Site.Params.description }}</p>
+      <p>Written by {{ .Site.Params.author }} — a beginner learning in public, checking sources before publishing.</p>
+    </div>
+    <nav aria-label="Sections">
+      <h3>Sections</h3>
+      <a href="/entertainment/">Entertainment</a>
+      <a href="/sports/">Sports</a>
+      <a href="/claims-examined/">Claims Examined</a>
+      <a href="/search/">Search</a>
+    </nav>
+    <nav aria-label="About">
+      <h3>About</h3>
+      <a href="/about/">About Goog Brief</a>
+      <a href="/how-we-source/">How We Source</a>
+      <a href="/corrections/">Corrections Policy</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h3>Legal</h3>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms &amp; Disclaimer</a>
+      <a href="/index.xml">RSS Feed</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {{ now.Year }} {{ .Site.Title }}. Content written in our own words; original sources are linked in every article.</span>
+    <span>Made in India · <a href="/about/" style="color:#ffd9b8">Meet Goog</a></span>
+  </div>
+</footer>

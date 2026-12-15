@@ -1,0 +1,28 @@
+{{ define "main" }}
+<div class="container">
+  <header class="page-head">
+    {{ if eq .Kind "section" }}<span class="chip navy">Section</span>
+    {{ else if eq .Kind "taxonomy" }}<span class="chip gold">Topic</span>
+    {{ else }}<span class="chip">Browse</span>{{ end }}
+    <h1>{{ .Title | humanize }}</h1>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+    {{ if eq .Section "entertainment" }}<p>Bollywood, OTT releases, trailers and the business of Indian showbiz — explained without the noise.</p>{{ end }}
+    {{ if eq .Section "sports" }}<p>Cricket first, then the rest of Indian sport: explainers on the money, rules and controversies behind the headlines.</p>{{ end }}
+    {{ if eq .Section "claims-examined" }}<p>Viral claims from entertainment and sport, checked against credible sources. What is verified, what is not, and how to tell the difference.</p>{{ end }}
+  </header>
+
+  {{ $pages := .RegularPages }}
+  {{ if $pages }}
+  <div class="list-grid">
+    {{ range $pages }}{{ partial "article-card.html" . }}{{ end }}
+  </div>
+  {{ else }}
+  <div class="empty" style="margin-bottom:2.5rem">
+    <h2 style="font-family:var(--serif);color:var(--ink)">Coming soon</h2>
+    <p>New stories are being prepared for this section. Meanwhile, search Goog Brief or browse the latest articles on the homepage.</p>
+    <p><a href="/search/" style="font-weight:800">Search articles →</a></p>
+  </div>
+  {{ end }}
+  {{ template "_internal/pagination.html" . }}
+</div>
+{{ end }}
