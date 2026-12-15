@@ -2,9 +2,11 @@
 
 ## Status right now
 
-- **Live site:** https://goog-brief.googbrief.workers.dev/
-  (Cloudflare Worker `goog-brief` serving Hugo `public/` assets; verified 200s
-  on home, sections, articles, search, RSS, sitemap.)
+- **Live site:** https://www.googbrief.workers.dev/
+  (Cloudflare Worker `www` serving Hugo `public/` assets; the previous
+  `goog-brief.googbrief.workers.dev` host 301-redirects to `www`. Verified 200s
+  on home, sections, articles, search, RSS, sitemap. The Google verification
+  meta token is configured in `hugo.toml` and deployed.)
 - **GitHub repo:** https://github.com/goog77382-collab/goog-brief — **pushed to `main`.**
   (The token's Contents/Workflows permissions were fixed by the repo owner and
   the push succeeded.) Still to do: revoke/rotate that chat-shared token (Step 1).
@@ -48,7 +50,7 @@ is the scope a replacement would need; do not paste it anywhere.)
 ## Step 2 — Google Search Console (free, required for search visibility)
 
 1. search.google.com/search-console → Add property → **URL prefix** →
-   `https://goog-brief.googbrief.workers.dev/`
+   `https://www.googbrief.workers.dev/`
 2. Choose **HTML tag** verification; copy the `content` value.
 3. In `hugo.toml` set `params.googleVerification = "<value>"`, commit, push
    (or ask the agent). The deploy workflow picks it up automatically once

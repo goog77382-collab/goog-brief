@@ -11,7 +11,8 @@ Written by **Goog** — a beginner learning in public, with accuracy rules set l
 professional newsroom: at least two credible sources per claim, original wording,
 linked sources in every article, and high-risk topics held instead of rushed.
 
-> **Live:** https://goog-brief.googbrief.workers.dev/ (Cloudflare Worker, Hugo assets)
+> **Live:** https://www.googbrief.workers.dev/ (Cloudflare Worker, Hugo assets;
+> the old `goog-brief.` host 301-redirects here)
 > **Repo:** https://github.com/goog77382-collab/goog-brief — pushed to `main`.
 > See [DEPLOY.md](DEPLOY.md) "Status right now" for remaining setup (rotate the
 > chat-shared token, Search Console, automation secrets).
