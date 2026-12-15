@@ -17,12 +17,12 @@ import os
 import textwrap
 
 PALETTES = {
-    "entertainment": ("#3b1055", "#e8590c", "#ffd166", "B", ["NO CAP", "VIRAL"]),
-    "sports": ("#063a34", "#0e7c7b", "#7bf1a8", "S", ["AURA +1000", "CLUTCH"]),
-    "claims-examined": ("#12264f", "#e8590c", "#f2a007", "?", ["CAP OR FACT?", "CHECK IT"]),
-    "gen-z": ("#4c0519", "#db2777", "#fbcfe8", "Z", ["BRAINROT", "DELULU", "NO CAP"]),
+    "entertainment": ("#3f2a2e", "#9a3412", "#e7c9a9", "B"),
+    "sports": ("#17352b", "#166534", "#b9d6c5", "S"),
+    "claims-examined": ("#1e293b", "#475569", "#cbd5e1", "?"),
+    "gen-z": ("#2e1a33", "#6d28d9", "#ddd6fe", "Z"),
 }
-DEFAULT = ("#12264f", "#e8590c", "#ffd9b8", "G", ["GOOG BRIEF", "NO CAP"])
+DEFAULT = ("#1e293b", "#64748b", "#e2e8f0", "G")
 
 SEED_COVERS = [
     ("bollywood-ott-era", "entertainment", "ENTERTAINMENT", "Bollywood in the OTT Era", "The big release is no longer the only big moment"),
@@ -43,28 +43,8 @@ def _wrap(text, width):
     return lines[:3] if lines else [text]
 
 
-def _sticker(x, y, rotate, text, fill):
-    w = len(text) * 19 + 44
-    return (
-        f'  <g transform="rotate({rotate} {x + w // 2} {y + 26})">\n'
-        f'    <rect x="{x}" y="{y}" width="{w}" height="52" rx="26" fill="{fill}" stroke="#141a26" stroke-width="4"/>\n'
-        f'    <text x="{x + w // 2}" y="{y + 36}" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" fill="#141a26" text-anchor="middle">{html.escape(text)}</text>\n'
-        f'  </g>'
-    )
-
-
 def make_cover(path, slug, category, kicker, headline, sub=""):
-    c1, accent, light, ghost, stickers = PALETTES.get(category, DEFAULT)
-    # Halftone dot field (top-right) + two rotated Gen-Z sticker pills.
-    dots = "".join(
-        f'<circle cx="{x}" cy="{y}" r="5" fill="#ffffff" opacity="0.16"/>'
-        for y in range(48, 240, 34) for x in range(760, 1160, 34)
-    )
-    sticker_svg = ""
-    if stickers:
-        sticker_svg += _sticker(1200 - (len(stickers[0]) * 19 + 44) - 56, 64, -7, stickers[0], "#fef08a") + "\n"
-    if len(stickers) > 1:
-        sticker_svg += _sticker(56, 452, 5, stickers[1], "#ffffff") + "\n"
+    c1, accent, light, ghost = PALETTES.get(category, DEFAULT)
     gid = "g" + slug.replace("-", "")[:14]
     headline_lines = _wrap(headline, 24)
     y0 = 330 - (len(headline_lines) - 1) * 34
@@ -87,10 +67,8 @@ def make_cover(path, slug, category, kicker, headline, sub=""):
   <circle cx="1020" cy="130" r="260" fill="#ffffff" opacity="0.07"/>
   <circle cx="1080" cy="560" r="190" fill="#ffffff" opacity="0.06"/>
   <circle cx="180" cy="90" r="120" fill="#ffffff" opacity="0.05"/>
-  <text x="880" y="470" font-family="Georgia, serif" font-size="430" font-weight="bold" fill="#ffffff" opacity="0.10">{ghost}</text>
-  {dots}
-  <rect x="18" y="18" width="1164" height="639" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
-{sticker_svg.rstrip()}
+  <text x="880" y="470" font-family="Georgia, serif" font-size="430" font-weight="bold" fill="#ffffff" opacity="0.08">{ghost}</text>
+  <rect x="70" y="430" width="300" height="2" fill="{light}" opacity="0.7"/>
   <g opacity="0.22" fill="#ffffff">
     <rect x="0" y="612" width="1200" height="10"/>
     <rect x="0" y="634" width="1200" height="4"/>

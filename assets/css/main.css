@@ -231,10 +231,67 @@ body.dark .mini-item,body.dark .card,body.dark .result-item,body.dark .author-bo
 body.dark .vibe-btn{background:#1d2c4e;color:#eef1f6}
 @media (max-width:960px){.bento-row{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){
-  .aurora span{animation:none}
   .reveal{opacity:1;transform:none;transition:none}
   .ticker-track{animation:none}
-  .card,.bento-tile,.vibe-btn{transition:none}
+  .card,.bento-tile{transition:none}
+}
+
+/* ===== Editorial refinement (mature, muted, print-inspired) ===== */
+:root{
+  --bg:#faf9f6; --surface:#ffffff; --ink:#1c1917; --muted:#6b6560;
+  --line:#e7e2d9; --navy:#1e3a34; --navy2:#12211d; --accent:#9a3412; --accent2:#166534;
+  --pink:#9d174d; --violet:#4c3a5e; --radius:10px;
+  --shadow:0 1px 2px rgba(28,25,23,.06),0 8px 24px rgba(28,25,23,.06);
+}
+body{background-image:none}
+body.dark{--bg:#141210;--surface:#201d1a;--line:#3a352f;--ink:#f0eae2;--muted:#a8a29e;--navy:#7fb3a3}
+.site-header{background:rgba(250,249,246,.97);border-bottom:1px solid var(--line)}
+body.dark .site-header{background:rgba(20,18,16,.97)}
+.brand-name{font-weight:700}
+.brand-name em{background:none;-webkit-text-fill-color:currentColor;color:var(--accent)}
+.brand-tag{background:none;border:none;box-shadow:none;transform:none;color:var(--muted);font-weight:600;padding:0}
+.main-nav a{border:none;font-weight:600}
+.main-nav a:hover{background:none;color:var(--accent);border:none;box-shadow:none;text-decoration:underline;text-underline-offset:5px}
+.main-nav a.nav-cta{background:var(--ink);color:var(--bg);border:none;box-shadow:none;border-radius:8px}
+body.dark .main-nav a.nav-cta{background:#f0eae2;color:#141210}
+.main-nav a.nav-cta:hover{background:var(--accent);color:#fff}
+.ticker{background:#1c1917;border-top:none}
+.ticker-track{animation-duration:60s}
+.chip{border:none;box-shadow:none;transform:none;border-radius:6px;font-size:.72rem}
+.chip.pink{background:var(--pink)}
+.hero-card{border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.section-head{border-bottom:1px solid var(--ink)}
+body.dark .section-head{border-bottom-color:#f0eae2}
+.section-head h2{background:none;padding:0;font-weight:700}
+.card{border:1px solid var(--line);border-radius:12px;box-shadow:none}
+.card:hover{transform:translateY(-3px) rotate(0deg);box-shadow:var(--shadow)}
+.pin-card{border:1px solid var(--line);border-radius:12px;box-shadow:none}
+.bento-tile{border:1px solid var(--line);border-radius:12px;box-shadow:none}
+.bento-tile:hover{transform:translateY(-2px) rotate(0deg);box-shadow:var(--shadow)}
+.bento-1{background:#1e3a34}
+.bento-2{background:#44403c}
+.bento-3{background:#7f1d1d;color:#fff}
+.bento-3:hover{color:#fff}
+.hook-box{background:#f5f0e6;border:none;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;box-shadow:none;transform:none;font-weight:500}
+body.dark .hook-box{background:#292420}
+.hook-label{border:none;box-shadow:none;transform:none;border-radius:4px;background:var(--accent)}
+.newsletter{background:var(--navy);border:none;box-shadow:none}
+.tag{border:1px solid var(--line);background:#f5f0e6;color:#57534e;transform:none;box-shadow:none}
+.tag:nth-child(even){transform:none;background:#f5f0e6}
+body.dark .tag{background:#292420;color:#d6d3d1}
+.clips-box{border-radius:12px}
+.clips-box h2{color:#fda4af}
+.clip-card{border-radius:10px}
+.clip-play{box-shadow:none}
+.yt-facade{border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.yt-play{border:none;box-shadow:none;background:var(--accent)}
+.pin-save{border:none;box-shadow:none;background:var(--accent)}
+.sources-box{background:#f5f0e6;border-color:var(--line)}
+body.dark .sources-box{background:#292420;border-color:#3a352f}
+#scroll-progress{height:3px;background:var(--accent)}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none}
+  .card:hover,.bento-tile:hover{transform:none}
 }
 /* YouTube facade (official embeds, click-to-load) */
 .yt-facade{position:relative;border:3px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:5px 5px 0 var(--ink);margin:1.2rem 0;background:#000}

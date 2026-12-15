@@ -1,25 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="IPL Auction Economics, Explained">
   <defs>
     <linearGradient id="giplauctionecon" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#063a34"/>
-      <stop offset="1" stop-color="#0e7c7b"/>
+      <stop offset="0" stop-color="#17352b"/>
+      <stop offset="1" stop-color="#166534"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="675" fill="url(#giplauctionecon)"/>
   <circle cx="1020" cy="130" r="260" fill="#ffffff" opacity="0.07"/>
   <circle cx="1080" cy="560" r="190" fill="#ffffff" opacity="0.06"/>
   <circle cx="180" cy="90" r="120" fill="#ffffff" opacity="0.05"/>
-  <text x="880" y="470" font-family="Georgia, serif" font-size="430" font-weight="bold" fill="#ffffff" opacity="0.10">S</text>
-  <circle cx="760" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="794" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="828" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="862" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="896" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="930" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="964" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="998" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1032" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1066" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1100" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1134" cy="48" r="5" fill="#ffffff" opacity="0.16"/><circle cx="760" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="794" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="828" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="862" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="896" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="930" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="964" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="998" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1032" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1066" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1100" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1134" cy="82" r="5" fill="#ffffff" opacity="0.16"/><circle cx="760" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="794" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="828" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="862" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="896" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="930" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="964" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="998" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1032" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1066" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1100" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1134" cy="116" r="5" fill="#ffffff" opacity="0.16"/><circle cx="760" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="794" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="828" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="862" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="896" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="930" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="964" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="998" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1032" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1066" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1100" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1134" cy="150" r="5" fill="#ffffff" opacity="0.16"/><circle cx="760" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="794" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="828" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="862" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="896" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="930" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="964" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="998" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1032" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1066" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1100" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1134" cy="184" r="5" fill="#ffffff" opacity="0.16"/><circle cx="760" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="794" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="828" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="862" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="896" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="930" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="964" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="998" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1032" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1066" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1100" cy="218" r="5" fill="#ffffff" opacity="0.16"/><circle cx="1134" cy="218" r="5" fill="#ffffff" opacity="0.16"/>
-  <rect x="18" y="18" width="1164" height="639" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
-  <g transform="rotate(-7 1027 90)">
-    <rect x="910" y="64" width="234" height="52" rx="26" fill="#fef08a" stroke="#141a26" stroke-width="4"/>
-    <text x="1027" y="100" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" fill="#141a26" text-anchor="middle">AURA +1000</text>
-  </g>
-  <g transform="rotate(5 135 478)">
-    <rect x="56" y="452" width="158" height="52" rx="26" fill="#ffffff" stroke="#141a26" stroke-width="4"/>
-    <text x="135" y="488" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" fill="#141a26" text-anchor="middle">CLUTCH</text>
-  </g>
+  <text x="880" y="470" font-family="Georgia, serif" font-size="430" font-weight="bold" fill="#ffffff" opacity="0.08">S</text>
+  <rect x="70" y="430" width="300" height="2" fill="#b9d6c5" opacity="0.7"/>
   <g opacity="0.22" fill="#ffffff">
     <rect x="0" y="612" width="1200" height="10"/>
     <rect x="0" y="634" width="1200" height="4"/>
@@ -28,6 +19,6 @@
   <text x="90" y="152" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" letter-spacing="3" fill="#ffffff">SPORTS · CRICKET</text>
     <text x="70" y="296" font-family="Georgia, serif" font-size="62" font-weight="bold" fill="#ffffff">IPL Auction Economics,</text>
     <text x="70" y="364" font-family="Georgia, serif" font-size="62" font-weight="bold" fill="#ffffff">Explained</text>
-    <text x="72" y="432" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#7bf1a8">Why teams pay crores for futures</text>
+    <text x="72" y="432" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#b9d6c5">Why teams pay crores for futures</text>
   <text x="70" y="625" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#ffffff" opacity="0.85">GOOG BRIEF</text>
 </svg>
