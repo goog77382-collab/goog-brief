@@ -1,115 +1,112 @@
-# Deploy Goog Brief — free subdomain to live site
+# Goog Brief — live status & remaining setup
 
-Everything here is free-tier. You need two accounts (sign-up needs your own
-email/password, so these steps are yours — everything technical is prepared).
+## Status right now
 
-## Step 1 — Put the code on GitHub (free)
+- **Live site:** https://goog-brief.googbrief.workers.dev/
+  (Cloudflare Worker `goog-brief` serving Hugo `public/` assets; verified 200s
+  on home, sections, articles, search, RSS, sitemap.)
+- **GitHub repo:** https://github.com/goog77382-collab/goog-brief — **created but empty.**
+  The token supplied in chat could create the repo but has **read-only Contents**
+  access, so the first push was denied (`403 Resource not accessible by personal
+  access token`). One permission edit by you unblocks it (Step 1 below).
+- **Daily automation:** code + workflows are ready; they start working once the
+  repo is pushed (Step 1) and — for publishing, not just drafting — an LLM key
+  secret is added (Step 3).
 
-1. Create a free account at github.com if you don't have one.
-2. Create a new **public** repository named `goog-brief` (empty, no README).
-3. Push this project (run inside the `goog-brief` folder):
+Everything else (site, build, validators, pipeline) is done and tested locally.
 
-```bash
-git init
-git add .
-git commit -m "Goog Brief: India entertainment, sports & claims site"
-git branch -M main
-git remote add origin https://github.com/<your-username>/goog-brief.git
-git push -u origin main
-```
+---
 
-(If this folder was handed to you already initialised with a first commit,
-skip `git init/add/commit` and just add the remote + push.)
+## Step 1 — Unblock the GitHub push (your 3-minute action)
 
-## Step 2 — Go live on Cloudflare Pages (free `*.pages.dev` subdomain)
+The token that was pasted in chat must be edited (or replaced). Do **not** paste
+the new token in chat again.
 
-1. Create a free account at cloudflare.com → **Workers & Pages → Create → Pages → Connect to Git**.
-2. Select the `goog-brief` repo. Production branch: `main`.
-3. Build settings:
-   - **Build command:** `curl -sL https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-amd64.tar.gz | tar -xzf - hugo && ./hugo --gc --minify`
-   - **Build output directory:** `public`
-4. Deploy. You get a URL like `https://goog-brief.pages.dev` (yours may differ).
+1. GitHub → **Settings → Developer settings → Fine-grained tokens** → open your token.
+2. **Repository access:** make sure `goog-brief` is selected (add it if missing —
+   the repo was created after the token, so it likely isn't linked yet).
+3. **Repository permissions:** set **Contents: Read and write** and
+   **Workflows: Read and write**. (Metadata: Read is automatic.)
+4. Save. Then either:
+   - tell the agent "token fixed, push now" (the agent re-runs the push with the
+     token you already used — it is not stored in the repo or remote URL), or
+   - push it yourself from a terminal inside this folder:
+     ```bash
+     git remote add origin https://github.com/goog77382-collab/goog-brief.git  # if not already set
+     git push -u origin main   # enter the token as the HTTPS password when prompted
+     ```
+5. After the push succeeds, **revoke/rotate that token anyway** — it was shared
+   in plaintext chat. GitHub Actions uses its own built-in token for daily
+   commits, so nothing breaks. Create a fresh short-lived token only if you
+   later need direct API access.
 
-> **Netlify alternative:** import the same repo; `netlify.toml` in this project
-> already carries the build command. If you use Netlify, change `baseURL` in
-> `hugo.toml` to your Netlify URL first (see Step 3).
+> Note: a remote named `origin` pointing at the repo above may already be set
+> locally from the failed push attempt — harmless, no credential embedded.
 
-The site redeploys automatically on every push to `main` — including articles
-published by the daily automation.
+## Step 2 — Google Search Console (free, required for search visibility)
 
-## Step 3 — Point the site config at your real URL
+1. search.google.com/search-console → Add property → **URL prefix** →
+   `https://goog-brief.googbrief.workers.dev/`
+2. Choose **HTML tag** verification; copy the `content` value.
+3. In `hugo.toml` set `params.googleVerification = "<value>"`, commit, push
+   (or ask the agent). The deploy workflow picks it up automatically once
+   Step 4 secrets exist; until then, tell the agent "redeploy" after pushing.
+4. Verify, then **Sitemaps → submit `sitemap.xml`**, and use
+   **URL Inspection → Request indexing** for the homepage + 2–3 articles.
+   (Verification tokens are public — they're printed in the page HTML — so
+   sharing that one value is safe.)
 
-In `hugo.toml`, set:
+## Step 3 — Turn on fully-automatic publishing (free-tier LLM key)
 
-```toml
-baseURL = "https://<your-actual-subdomain>/"
-```
+Without this, the daily pipeline runs but **holds drafts** in
+`automation/inbox/` instead of publishing (safe by design).
 
-Commit and push. This fixes canonical links, Open Graph URLs, sitemap and
-structured data to your real domain. (The shipped default is
-`https://goog-brief.pages.dev/`.)
-
-Also replace the placeholder contact email: search the repo for
-`editor@googbrief.in` (in `hugo.toml` and `content/contact.md`) and put your
-real inbox there before sharing the site publicly.
-
-## Step 4 — Google Search Console (free, required for search visibility)
-
-1. Go to search.google.com/search-console → Add property → **URL prefix** →
-   enter your full site URL (e.g. `https://goog-brief.pages.dev/`).
-2. Choose the **HTML tag** verification method and copy the `content` value.
-3. In `hugo.toml` set `params.googleVerification = "<that value>"`, commit, push.
-4. Back in Search Console, click **Verify**.
-5. Left menu **Sitemaps** → submit `sitemap.xml`.
-6. **URL Inspection**: inspect the homepage and 2–3 articles → **Request indexing**.
-   New pages typically appear in search over days–weeks; the sitemap keeps
-   Google updated automatically afterwards.
-7. Come back weekly: **Performance** shows what people searched to find you —
-   that's your topic roadmap.
-
-## Step 5 — Switch on guarded daily automation (optional but recommended)
-
-The pipeline needs two free-tier keys to publish fully automatically.
-Without them it still runs daily but **holds drafts in `automation/inbox/`**
-instead of publishing — which is the safe failure mode.
-
-1. **LLM key (for drafting):** sign up for any free tier offering an
-   OpenAI-compatible API (e.g. Groq, Google AI Studio/Gemini, OpenRouter free
-   models) and copy your API key + the model name you picked.
-2. In GitHub: repo **Settings → Secrets and variables → Actions → New repository secret**:
+1. Get a free API key from any OpenAI-compatible provider (e.g. Groq free tier,
+   Google AI Studio, OpenRouter free models).
+2. GitHub repo → **Settings → Secrets and variables → Actions** → add:
    - `LLM_API_KEY` = your key
-   - `LLM_MODEL` = e.g. `llama-3.3-70b-versatile`, `gemini-2.0-flash`, or `gpt-4o-mini`
-     (must match your provider)
-   - `LLM_BASE_URL` = your provider's base URL (only if not OpenAI:
-     Groq `https://api.groq.com/openai/v1`, OpenRouter `https://openrouter.ai/api/v1`)
-   - `PEXELS_API_KEY` = free key from pexels.com/api (optional; enables licensed
-     photos instead of generated cover art)
-3. Repo **Actions** tab → enable workflows if prompted → open
-   **Daily trends & guarded drafts** → **Run workflow** to test once.
-   Check `automation/last-run.json` after the run: `published` actions will
-   appear as new articles on the site within a minute of the commit.
-4. Schedule note: GitHub runs the cron at 07:00 IST but may delay it slightly;
-   schedules only run from the default branch (`main`).
+   - `LLM_MODEL` = the model id from your provider (e.g. `llama-3.3-70b-versatile`)
+   - `LLM_BASE_URL` = provider base URL if not OpenAI (Groq: `https://api.groq.com/openai/v1`)
+   - `PEXELS_API_KEY` = optional free key from pexels.com/api (licensed photos
+     instead of generated covers)
+3. Actions tab → enable workflows → **Daily trends & guarded drafts → Run workflow**
+   once to test. Check `automation/last-run.json` in the repo after.
 
-## Step 6 — Optional polish (free)
+## Step 4 — Auto-deploy on every publish (Cloudflare token)
 
-- **Analytics:** create a GA4 property (analytics.google.com), put its
-  Measurement ID in `hugo.toml` → `params.analyticsID`, commit/push.
-- **Newsletter:** the signup box is currently demo-mode (stores emails only in
-  the visitor's browser, clearly labelled). Connect a free provider
-  (e.g. Buttondown free tier) and update the form handler in
-  `assets/js/main.js` to post to it — instructions are in that file's comment.
-- **Custom domain (later, when traffic justifies it):** buy a domain, add it
-  in Cloudflare Pages → Custom domains, set `baseURL` to it, commit/push,
-  then add the domain as a property in Search Console and resubmit the
-  sitemap. Article URLs stay identical, so nothing is lost.
+The live Worker was deployed directly (assets upload). To make future article
+publishes go live automatically, `.github/workflows/deploy.yml` is ready and
+only needs two secrets:
+
+1. Cloudflare dashboard → **My Profile → API Tokens → Create Token** →
+   template **Edit Cloudflare Workers** (includes Workers Scripts + Assets write).
+2. Add GitHub secrets: `CLOUDFLARE_API_TOKEN` (the token) and
+   `CLOUDFLARE_ACCOUNT_ID` = `b476fade15cb9cf66b62a21dd51814d8`.
+3. The deploy workflow then runs on every content push (including the daily
+   bot's commits) and publishes via `wrangler deploy` (`wrangler.toml`).
+
+Until these secrets exist, the workflow builds/validates and skips deployment
+with a notice — the live site simply stays at the last deployed version.
+
+## Step 5 — Optional polish (free)
+
+- **Analytics:** GA4 property → Measurement ID into `hugo.toml`
+  `params.analyticsID` → commit/push.
+- **Newsletter:** the signup box is demo-mode (browser-local, labelled).
+  Connect a free provider (e.g. Buttondown) and update the handler comment in
+  `assets/js/main.js`.
+- **Replace placeholder contact email** `editor@googbrief.in` (in `hugo.toml`
+  and `content/contact.md`) with your real inbox.
+- **Custom domain later:** buy a domain, attach it to the Worker
+  (Cloudflare dashboard → Worker → Settings → Domains & Routes, or Pages),
+  set `baseURL` in `hugo.toml` to the new domain, commit/push.
 
 ## Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| Pages show wrong canonical/OG URL | `baseURL` in `hugo.toml` ≠ your live URL — fix and redeploy |
-| Search Console can't verify | Confirm `googleVerification` token committed, wait for deploy, retry |
-| Daily workflow publishes nothing | Check `automation/last-run.json` → usually `LLM_API_KEY` missing (held drafts in `automation/inbox/`) |
-| Workflow schedule stopped | GitHub disables cron on repos inactive 60 days — open the repo once; or the default branch isn't `main` |
-| Build fails on Pages | Use the exact build command from Step 2; output dir must be `public` |
+| `403 Resource not accessible by personal access token` on push | Token lacks Contents/Workflows write on `goog-brief` — Step 1 |
+| Daily workflow publishes nothing | `automation/last-run.json`: usually `LLM_API_KEY` missing → held drafts in `automation/inbox/` |
+| Articles in git but site unchanged | Deploy secrets missing (Step 4) — workflow notice says so |
+| Search Console can't verify | `googleVerification` committed + deployed, then retry |
+| Schedule stopped | GitHub disables cron after 60 days inactive on public repos — visit repo once |

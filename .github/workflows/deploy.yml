@@ -1,0 +1,61 @@
+name: Deploy to Cloudflare Workers
+
+# Publishes the built Hugo site to the live Worker (goog-brief.googbrief.workers.dev).
+# Runs after the daily-trends workflow commits articles, and on manual dispatch.
+# One-time setup (see DEPLOY.md): add CLOUDFLARE_API_TOKEN (Workers edit) and
+# CLOUDFLARE_ACCOUNT_ID as repository secrets. Until then this workflow
+# builds+validates and skips the deploy step with a notice.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "layouts/**"
+      - "assets/**"
+      - "static/**"
+      - "hugo.toml"
+      - "worker/**"
+      - "wrangler.toml"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Hugo (pinned)
+        run: |
+          curl -sL https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-amd64.tar.gz | tar -xzf - hugo
+          ./hugo version
+
+      - name: Validate + build
+        run: |
+          python3 automation/validate_articles.py content/
+          ./hugo --gc --minify
+          python3 scripts/validate_site.py
+
+      - name: Deploy to Cloudflare Workers (assets)
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets not set — skipping deploy. See DEPLOY.md."
+            exit 0
+          fi
+          npx --yes wrangler@4 deploy

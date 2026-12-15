@@ -11,6 +11,10 @@ Written by **Goog** — a beginner learning in public, with accuracy rules set l
 professional newsroom: at least two credible sources per claim, original wording,
 linked sources in every article, and high-risk topics held instead of rushed.
 
+> **Live:** https://goog-brief.googbrief.workers.dev/ (Cloudflare Worker, Hugo assets)
+> **Repo:** https://github.com/goog77382-collab/goog-brief — push pending a token
+> permission fix; see [DEPLOY.md](DEPLOY.md) "Status right now" for the 3-minute unblock.
+
 ## Sections
 
 | Section | What it covers |

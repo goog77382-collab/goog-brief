@@ -1,4 +1,4 @@
-baseURL = "https://goog-brief.pages.dev/"
+baseURL = "https://goog-brief.googbrief.workers.dev/"
 title = "Goog Brief"
 locale = "en-IN"
 
