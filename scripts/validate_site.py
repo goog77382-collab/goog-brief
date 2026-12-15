@@ -26,6 +26,9 @@ def check_page(path, rel):
     # Paginator redirect stubs (page/1/) intentionally carry no head metadata.
     if "http-equiv=refresh" in text or 'http-equiv="refresh"' in text:
         return text
+    # Google Search Console HTML-file verification files are plain text by design.
+    if re.fullmatch(r"google[0-9a-f]+\.html", os.path.basename(path)) and text.strip().startswith("google-site-verification:"):
+        return text
     if "<title>" not in text:
         fail(f"{rel}: missing <title>")
     if not re.search(r'name="?description"?', text):
