@@ -1,6 +1,7 @@
 ---
 title: "We Read 595 Gen Z Comments. The Slang Isn't Where You Think It Is"
 slug: "comments-decoded"
+hook: "we actually counted 595 comments so you don't have to: bhai supremacy, emoji-led humour, and aura appearing exactly twice. the replies are a whole different language from the titles, fr."
 description: "Video titles say aura farming and brain rot. The replies say bhai, emoji and six words maximum. We analyzed 595 Indian Gen Z comments to find the real register."
 date: 2026-12-15T14:00:00+05:30
 lastmod: 2026-12-15T14:00:00+05:30
@@ -30,6 +31,9 @@ sources:
   - title: "'Brain rot' is Oxford's Word of the Year — BBC explainer"
     url: "https://www.bbc.com/news/articles/cx2n2r695nzo"
     publisher: "BBC"
+  - title: "The Quint \u2014 sampled Gen-Z slang quiz video publisher"
+    url: "https://thequint.com/"
+    publisher: "The Quint"
 ---
 
 Video titles are basically slang dictionaries now. So we opened the comments — 595 of them, across four Indian-audience videos about Gen Z slang, Bollywood memes and IPL meme culture — and counted what people actually type when nobody's performing. The gap between the title and the replies is the story.

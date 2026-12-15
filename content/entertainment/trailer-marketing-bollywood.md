@@ -1,6 +1,7 @@
 ---
 title: "The Trailer Is the New First Day: How Bollywood Sells Films in 90 Seconds"
 slug: "trailer-marketing-bollywood"
+hook: "the trailer isn't an ad anymore, it's the first episode of the discourse. 15 seconds of aura > 2 hours of plot in the group chat. we explain the whole clip economy inside."
 description: "Trailers, teasers and song clips now decide whether a film opens big. A look at how Indian film marketing became a short-video business."
 date: 2026-12-05T09:00:00+05:30
 lastmod: 2026-12-05T09:00:00+05:30
@@ -21,6 +22,9 @@ sources:
   - title: "\"Pursue excellence, and success will follow\" — 3 Idiots clip page"
     url: "https://clip.cafe/3-idiots-2009/follow-excellence-and-success-will-chase-pants-down/"
     publisher: "Clip.Cafe"
+  - title: "The Hollywood Reporter \u2014 entertainment trade coverage"
+    url: "https://www.hollywoodreporter.com/"
+    publisher: "The Hollywood Reporter"
 related_clips:
   - title: "\"Pursue excellence, and success will follow, pants down\""
     movie: "3 Idiots (2009)"

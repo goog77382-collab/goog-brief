@@ -1,6 +1,7 @@
 ---
 title: "DRS and the Trust Problem: Why Cricket's Technology Review Sparks Arguments Every Series"
 slug: "drs-debate-cricket"
+hook: "DRS was supposed to end the arguments and instead invented a new genre of them. umpire's call is basically 'the vibes say not out' — here's why your timeline stays mad every series."
 description: "Ball-tracking, edges and 'umpire's call' — DRS was meant to end arguments, not create new ones. Why fans argue about the system more than the decisions."
 date: 2026-12-10T09:00:00+05:30
 lastmod: 2026-12-10T09:00:00+05:30
@@ -18,6 +19,9 @@ sources:
   - title: "Decision Review System — how it works"
     url: "https://en.wikipedia.org/wiki/Decision_Review_System"
     publisher: "Wikipedia"
+  - title: "ESPNcricinfo \u2014 cricket coverage and analysis"
+    url: "https://www.espncricinfo.com/"
+    publisher: "ESPNcricinfo"
 ---
 
 No technology has changed cricket's emotional weather more than the Decision Review System. Before DRS, a wrong decision was an umpire's error. Now, a disputed decision often becomes two arguments: was it right, and should the machine be trusted this much?

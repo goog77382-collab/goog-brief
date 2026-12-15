@@ -1,6 +1,7 @@
 ---
 title: "Brain Rot, Aura Farming and Delulu: A No-Cringe Guide to the Slang in Your Feed"
 slug: "brain-rot-aura-slang-guide"
+hook: "your feed says you're cooked, delulu and aura-deficient daily. this is the no-cringe decoder: what brain rot / aura / main character actually mean, minus the corporate cringe."
 description: "Brain rot was Oxford's Word of the Year, aura farming fills cricket edits, and delulu is now a personality. What these Gen Z terms actually mean — decoded."
 date: 2026-12-15T10:00:00+05:30
 lastmod: 2026-12-15T10:00:00+05:30
@@ -27,6 +28,9 @@ sources:
   - title: "Oxford Word of the Year 2024: brain rot — USA Today report"
     url: "https://www.usatoday.com/story/news/nation/2024/12/02/2024-oxford-word-of-the-year/76621545007"
     publisher: "USA Today"
+  - title: "Oxford Languages \u2014 Word of the Year and dictionaries"
+    url: "https://languages.oup.com/"
+    publisher: "Oxford Languages"
 ---
 
 If your feed keeps saying your brain is rotted, your aura is cooked, and you're being delulu — congratulations, you're fluent in the fastest-moving dialect on earth. Here's the decode, no cringe.

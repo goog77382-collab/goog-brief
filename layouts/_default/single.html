@@ -32,6 +32,10 @@
     </figure>
     {{ end }}
 
+    {{ with .Params.hook }}
+    <aside class="hook-box"><span class="hook-label">the gist</span> {{ . }}</aside>
+    {{ end }}
+
     {{ if and (.Params.show_toc | default true) (gt (len (findRE "<h2" .Content)) 2) }}
     <nav class="toc" aria-label="Table of contents">
       <h2>Inside this article</h2>
@@ -92,6 +96,17 @@
       </div>
     </aside>
   </article>
+
+  <section class="vibe-meter" data-vibe-meter data-slug="{{ .Slug }}" aria-label="Vibe check">
+    <h2>Vibe check <span class="vibe-sub">— be honest bestie, counts live on your device</span></h2>
+    <div class="vibe-row">
+      <button type="button" class="vibe-btn" data-vibe="fire">🔥 Fire <b data-count>0</b></button>
+      <button type="button" class="vibe-btn" data-vibe="dead">💀 Dead <b data-count>0</b></button>
+      <button type="button" class="vibe-btn" data-vibe="cap">🧢 Cap <b data-count>0</b></button>
+      <button type="button" class="vibe-btn" data-vibe="real">👑 Real <b data-count>0</b></button>
+    </div>
+    <p class="form-note" data-vibe-note aria-live="polite"></p>
+  </section>
 
   <section aria-label="Related articles">
     <div class="section-head"><h2>Related reading</h2></div>

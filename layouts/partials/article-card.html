@@ -1,7 +1,7 @@
 {{/* Article card — context is a page */}}
 {{ $chipClass := "" }}
 {{ if eq .Section "sports" }}{{ $chipClass = "teal" }}{{ else if eq .Section "claims-examined" }}{{ $chipClass = "gold" }}{{ else if eq .Section "gen-z" }}{{ $chipClass = "pink" }}{{ end }}
-<article class="card">
+<article class="card" data-tilt>
   <a href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
     <img src="{{ .Params.featured_image | default "/images/logo.svg" | absURL }}" alt="{{ .Params.image_alt | default .Title }}" loading="lazy" width="1200" height="675">
   </a>

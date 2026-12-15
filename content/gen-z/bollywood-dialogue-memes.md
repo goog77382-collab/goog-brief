@@ -1,6 +1,7 @@
 ---
 title: "How a 10-Second Bollywood Dialogue Becomes a Meme Before the Film Drops"
 slug: "bollywood-dialogue-memes"
+hook: "the film drops in 3 months but the meme is already on its 4th edit. inside the 24-hour lifecycle of a Bollywood dialogue becoming group-chat currency before anyone buys a ticket."
 description: "A teaser line, a pause screen, a thousand edits by midnight. Inside the 24-hour lifecycle of a Bollywood dialogue meme — and the fan theories it spawns."
 date: 2026-12-15T11:00:00+05:30
 lastmod: 2026-12-15T11:00:00+05:30
@@ -27,6 +28,9 @@ sources:
   - title: "Press Information Bureau, Government of India"
     url: "https://pib.gov.in"
     publisher: "Government of India"
+  - title: "Variety \u2014 entertainment industry trade coverage"
+    url: "https://variety.com/"
+    publisher: "Variety"
 ---
 
 A modern Bollywood launch doesn't peak on release day. It peaks at the pause screen — roughly 10 seconds after the teaser drops, when one dialogue lands hard enough to screenshot.

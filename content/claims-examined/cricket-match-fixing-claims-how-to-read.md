@@ -1,6 +1,7 @@
 ---
 title: "Viral Claim: 'This Clip Proves a Cricket Match Was Fixed.' It Rarely Proves That — Here's the Checklist"
 slug: "cricket-match-fixing-claims-how-to-read"
+hook: "one weird drop catch ≠ fixing arc, bestie. real cases run on money trails and statements, not 20-second rage clips at 1am. checklist inside so your timeline stays sane."
 description: "After close or strange matches, fixing claims explode on social media. A short clip of one odd moment is not proof. Use this evidence checklist instead."
 date: 2026-12-09T09:00:00+05:30
 lastmod: 2026-12-09T09:00:00+05:30
@@ -21,6 +22,9 @@ sources:
   - title: "Board of Control for Cricket in India"
     url: "https://www.bcci.tv"
     publisher: "BCCI"
+  - title: "ESPNcricinfo \u2014 cricket coverage and reporting"
+    url: "https://www.espncricinfo.com/"
+    publisher: "ESPNcricinfo"
 ---
 
 **The claim pattern:** A match ends unusually — a dropped catch, a strange bowling change, a sudden collapse. Within hours, a clipped moment is circulating with the caption that it "proves" the match was fixed.

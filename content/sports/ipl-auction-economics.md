@@ -1,6 +1,7 @@
 ---
 title: "IPL Auction Economics, Explained: Why a Team Pays Crores for a Player Who May Not Play"
 slug: "ipl-auction-economics"
+hook: "12 crore for a guy who might play 4 matches?? actually… maths. purse + scarcity + blocking rivals = auction brainrot makes sense once you see the spreadsheet. receipts inside."
 description: "Huge auction bids look irrational until you see the full maths: purse rules, retentions, scarcity and the cost of the player you don't buy. A plain-English guide."
 date: 2026-12-13T09:00:00+05:30
 lastmod: 2026-12-13T09:00:00+05:30
@@ -22,6 +23,9 @@ sources:
   - title: "Indian Premier League — overview"
     url: "https://en.wikipedia.org/wiki/Indian_Premier_League"
     publisher: "Wikipedia"
+  - title: "ESPNcricinfo \u2014 cricket coverage and analysis"
+    url: "https://www.espncricinfo.com/"
+    publisher: "ESPNcricinfo"
 ---
 
 Every IPL auction, the same number shocks everyone: a player few casual fans have heard of goes for a price that seems bigger than some teams' tournament earnings. It looks like madness. It is mostly arithmetic — just arithmetic with rules most viewers never get explained.

@@ -1,6 +1,7 @@
 ---
 title: "That Nostalgia Post Says an Old Song Predicted Today. Clever, But Not Evidence of a Pattern"
 slug: "viral-nostalgia-song-claims-check"
+hook: "that old song 'predicted' today's headline?? babe, there are 100k+ songs in the archive — something will always match. nostalgia is a feeling, not evidence. receipts inside."
 description: "Old lyrics, old film scenes, recycled as 'proof' of modern events. How coincidence, selective memory and huge archives manufacture spooky-seeming matches."
 date: 2026-12-07T09:00:00+05:30
 lastmod: 2026-12-07T09:00:00+05:30
@@ -21,6 +22,9 @@ sources:
   - title: "Ministry of Information & Broadcasting"
     url: "https://mib.gov.in"
     publisher: "Government of India"
+  - title: "BBC \u2014 news and culture coverage"
+    url: "https://www.bbc.com/"
+    publisher: "BBC"
 ---
 
 **The claim pattern:** A decades-old film song or scene resurfaces with the caption that it "predicted" a current event, person or phrase — sometimes captioned as proof of something deeper.

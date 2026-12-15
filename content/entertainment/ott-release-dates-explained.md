@@ -1,6 +1,7 @@
 ---
 title: "Explained: Why Films Now Drop at Midnight on OTT Instead of Releasing on Friday"
 slug: "ott-release-dates-explained"
+hook: "why midnight tho? because 12:01am = your whole weekend is the opening. platforms aren't dropping a film, they're speedrunning your Friday night plans."
 description: "The midnight OTT drop looks odd if you grew up with Friday releases. It is actually a carefully timed claim on your weekend — here's the logic."
 date: 2026-12-08T09:00:00+05:30
 lastmod: 2026-12-08T09:00:00+05:30
@@ -18,6 +19,9 @@ sources:
   - title: "Ministry of Information & Broadcasting"
     url: "https://mib.gov.in"
     publisher: "Government of India"
+  - title: "Variety \u2014 entertainment industry trade coverage"
+    url: "https://variety.com/"
+    publisher: "Variety"
 ---
 
 If you grew up in India, films "released on Friday". Streaming platforms release at midnight — often technically Thursday night becoming Friday morning. It feels like a small thing. It is actually three decisions bundled into one timestamp.

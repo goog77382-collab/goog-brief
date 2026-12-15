@@ -1,6 +1,7 @@
 ---
 title: "South Indian Cinema Went Pan-India. Bollywood Is Still Adjusting"
 slug: "south-cinema-pan-india"
+hook: "the gist: South cinema didn't 'arrive' — it speedran pan-India while everyone was still arguing about dubbed vs subtitle. now every big release is a multi-state event, period."
 description: "Telugu, Tamil, Kannada and Malayalam films now open across India as a matter of routine. What changed, and what Hindi cinema is learning from it."
 date: 2026-12-11T09:00:00+05:30
 lastmod: 2026-12-11T09:00:00+05:30
@@ -18,6 +19,9 @@ sources:
   - title: "Press Information Bureau, Government of India"
     url: "https://pib.gov.in"
     publisher: "Government of India"
+  - title: "BBC \u2014 news, entertainment and sport reporting"
+    url: "https://www.bbc.com/"
+    publisher: "BBC"
 ---
 
 Ten years ago, a big Telugu or Tamil release opening in Delhi or Indore was an event worth remarking on. Now it is simply the plan. The interesting question is no longer whether South Indian films travel — it is what their routine travel has done to everyone else's calculations.

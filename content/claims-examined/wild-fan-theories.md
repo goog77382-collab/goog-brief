@@ -1,6 +1,7 @@
 ---
 title: "Wild Fan Theory or Real Leak? How to Enjoy Bollywood Headcanons Without Falling for Them"
 slug: "wild-fan-theories"
+hook: "delulu but make it honest: headcanons are elite-tier entertainment, 'leaks' from anon screenshots are not. here's how to enjoy the wildest theories without falling for the fake ones."
 description: "Secret identities, hidden endings, coded posters: fan theories are half the fun of modern fandom. Here's how to spot the line between playful headcanon and a fake leak."
 date: 2026-12-15T12:00:00+05:30
 lastmod: 2026-12-15T12:00:00+05:30
@@ -23,6 +24,9 @@ sources:
   - title: "3 Idiots scenes & quotes index"
     url: "https://clip.cafe/3-idiots-2009/"
     publisher: "Clip.Cafe"
+  - title: "BBC \u2014 entertainment coverage and explainers"
+    url: "https://www.bbc.com/"
+    publisher: "BBC"
 ---
 
 **The pattern:** a poster drops, and within hours the internet has three secret identities, two hidden villains and a coded release-date conspiracy. Welcome to theory season — the unofficial prequel every big film now gets for free.

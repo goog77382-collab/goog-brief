@@ -1,6 +1,7 @@
 ---
 title: "The WPL Effect: What Bigger Crowds and New Fans Mean for Indian Cricket"
 slug: "wpl-growth-explained"
+hook: "the WPL isn't just a tournament anymore, it's a whole pipeline era — money, prime slots, new fans, actual pathways. ordinariness is the flex and we're here for it."
 description: "The Women's Premier League changed who shows up, who watches, and who gets paid in Indian cricket. What its growth really signals — beyond the hype."
 date: 2026-12-06T09:00:00+05:30
 lastmod: 2026-12-06T09:00:00+05:30
@@ -18,6 +19,9 @@ sources:
   - title: "Women's Premier League — overview"
     url: "https://en.wikipedia.org/wiki/Women%27s_Premier_League"
     publisher: "Wikipedia"
+  - title: "International Cricket Council \u2014 official coverage"
+    url: "https://www.icc-cricket.com/"
+    publisher: "ICC"
 ---
 
 The simplest way to understand the Women's Premier League is to watch who is in the crowd. Families who attend one league do not automatically attend another; the WPL draws — and keeps — fans the domestic game had not reached. That is not a footnote. It is the story.

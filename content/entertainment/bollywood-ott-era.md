@@ -1,6 +1,7 @@
 ---
 title: "Bollywood in the OTT Era: Why the Big Release Is No Longer the Only Big Moment"
 slug: "bollywood-ott-era"
+hook: "tl;dr bestie — Friday openings are so last era. A film's life = theatre buzz, then the OTT window, then the long streaming tail. 'Hit' or 'flop' in one word? outdated behaviour, fr."
 description: "Streaming changed what a 'big film' means in India — windows, premieres and second weekends now matter as much as opening day. Here's how to read the new game."
 date: 2026-12-14T09:00:00+05:30
 lastmod: 2026-12-14T09:00:00+05:30
@@ -22,6 +23,9 @@ sources:
   - title: "Dilwale Dulhania Le Jayenge — scenes & quotes index"
     url: "https://clip.cafe/dilwale-dulhania-le-jayenge-1995/"
     publisher: "Clip.Cafe"
+  - title: "Reuters \u2014 technology and streaming coverage"
+    url: "https://www.reuters.com/technology/"
+    publisher: "Reuters"
 related_clips:
   - title: "Dilwale Dulhania Le Jayenge — explore 400+ indexed scenes"
     movie: "DDLJ (1995)"

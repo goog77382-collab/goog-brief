@@ -192,3 +192,47 @@ body.dark .mini-item,body.dark .card,body.dark .result-item,body.dark .author-bo
   .newsletter form{flex-direction:column}
   .author-box{flex-direction:column}
 }
+
+/* ===== GEN Z 2.0 — aurora, motion, stickers, bento, vibe meter ===== */
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora span{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:auroraFloat 16s ease-in-out infinite alternate}
+.aurora span:nth-child(1){width:44vw;height:44vw;left:-10vw;top:-14vw;background:rgba(219,39,119,.32)}
+.aurora span:nth-child(2){width:38vw;height:38vw;right:-12vw;top:6vh;background:rgba(124,58,237,.30);animation-delay:-6s}
+.aurora span:nth-child(3){width:34vw;height:34vw;left:32vw;bottom:-18vw;background:rgba(34,211,238,.26);animation-delay:-11s}
+@keyframes auroraFloat{from{transform:translate3d(-2%,-2%,0) scale(1)}to{transform:translate3d(3%,3%,0) scale(1.12)}}
+#scroll-progress{position:fixed;top:0;left:0;height:4px;width:0;z-index:400;background:linear-gradient(90deg,var(--pink),var(--violet),var(--gold),var(--accent2))}
+#cursor-glow{position:fixed;left:0;top:0;width:340px;height:340px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(219,39,119,.16),transparent 65%);transform:translate(-50%,-50%)}
+@media (pointer:coarse){#cursor-glow{display:none}}
+.slang-pill{display:inline-flex;align-items:center;gap:.35rem;background:linear-gradient(90deg,var(--pink),var(--violet));color:#fff;border:2px solid var(--ink);border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:700;box-shadow:3px 3px 0 var(--ink);transform:rotate(-1.5deg)}
+.slang-pill b{min-width:9.5ch;text-align:left}
+.reveal{opacity:0;transform:translateY(26px) rotate(.4deg);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.3,1.25)}
+.reveal.in{opacity:1;transform:none}
+.card[data-tilt]{transform-style:preserve-3d;will-change:transform}
+.bento-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:0 0 1rem}
+.bento-tile{display:flex;flex-direction:column;gap:.3rem;border:3px solid var(--ink);border-radius:20px;padding:1.15rem 1.2rem;color:#fff;box-shadow:5px 5px 0 var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+.bento-tile:hover{transform:translate(-2px,-2px) rotate(-1deg);box-shadow:8px 8px 0 var(--ink);color:#fff}
+.bento-tile small{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.bento-tile strong{font-family:var(--serif);font-size:1.25rem;line-height:1.25}
+.bento-tile span{font-size:.88rem;font-weight:700;opacity:.9}
+.bento-1{background:linear-gradient(135deg,var(--pink),var(--violet))}
+.bento-2{background:linear-gradient(135deg,#0284c7,var(--accent2))}
+.bento-3{background:linear-gradient(135deg,var(--accent),var(--gold));color:#231600}
+.bento-3:hover{color:#231600}
+.hook-box{background:#fef08a;border:3px solid var(--ink);border-radius:16px;padding:1rem 1.2rem;transform:rotate(-.6deg);box-shadow:5px 5px 0 var(--pink);font-weight:700;font-size:1.05rem;margin:1.2rem 0;color:var(--ink)}
+.hook-label{display:inline-block;background:var(--pink);color:#fff;border:2px solid var(--ink);border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.15rem .6rem;margin-right:.5rem;transform:rotate(-2deg)}
+.vibe-meter{border:3px solid var(--ink);border-radius:18px;background:var(--surface);box-shadow:5px 5px 0 var(--violet);padding:1.1rem 1.3rem;margin:1.8rem 0}
+.vibe-meter h2{font-family:var(--serif);margin:0 0 .8rem;font-size:1.35rem}
+.vibe-sub{font-size:.85rem;color:var(--muted);font-family:var(--sans);font-weight:600}
+.vibe-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.vibe-btn{border:2px solid var(--ink);background:#fff7ed;border-radius:999px;padding:.55rem 1rem;font:inherit;font-weight:800;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .12s ease,background .12s ease}
+.vibe-btn:hover{transform:translate(-1px,-1px) rotate(-1deg)}
+.vibe-btn.fired{background:var(--pink);color:#fff}
+.vibe-btn b{background:rgba(20,26,38,.12);border-radius:999px;padding:.05rem .45rem;margin-left:.3rem}
+body.dark .vibe-btn{background:#1d2c4e;color:#eef1f6}
+@media (max-width:960px){.bento-row{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  .aurora span{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .ticker-track{animation:none}
+  .card,.bento-tile,.vibe-btn{transition:none}
+}
