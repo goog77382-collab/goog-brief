@@ -27,6 +27,7 @@ We track trends from news feeds and search interest in India (entertainment, cri
 
 - Cover images are either our own graphics or photos used under a licence that permits reuse (for example, libraries such as Pexels or Unsplash), with the licence source logged.
 - We do not hotlink or reuse film stills, press photos, or celebrity photographs without rights. If we cannot license a suitable image, we use an original graphic instead.
+- AI-generated illustrations (free generators such as Pollinations/Perchance) are labelled in the image credit, visually checked before use, and never passed off as photographs of real events or people.
 
 ## 5. Video clips
 

@@ -8,9 +8,9 @@ lastmod: 2026-12-09T09:00:00+05:30
 categories: ["Claims Examined"]
 tags: ["Claim Check", "Cricket", "Fact Check", "Cricket Lore"]
 article_type: "Claim Check"
-featured_image: "/images/covers/cricket-match-fixing-claims-how-to-read.svg"
-image_alt: "Illustrated cover: reading a match-fixing claim"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/cricket-match-fixing-claims-how-to-read.jpg"
+image_alt: "Spectators relaxing in front of a cricket pavilion beside the outfield"
+image_credit: "Photo: Acabashi / Wikimedia Commons (CC BY-SA 4.0), cropped and resized by Goog Brief"
 verdict: "Verdict: a viral clip alone is NOT proof of fixing. Real fixing cases are established by investigators with communications, money trails and statements — not by one suspicious-looking ball."
 sources:
   - title: "Match fixing — how cases are actually established"

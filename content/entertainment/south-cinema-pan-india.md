@@ -8,9 +8,9 @@ lastmod: 2026-12-11T09:00:00+05:30
 categories: ["Entertainment"]
 tags: ["South Cinema", "Bollywood", "Box Office", "India"]
 article_type: "Analysis"
-featured_image: "/images/covers/south-cinema-pan-india.svg"
-image_alt: "Illustrated cover: South Indian cinema's pan-India rise"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/south-cinema-pan-india.jpg"
+image_alt: "Illustration of a silhouetted hero figure walking a ramp through palm trees toward a crowd at dusk"
+image_credit: "AI-generated illustration via Pollinations free tier, optimized by Goog Brief"
 verdict: "Short version: dubbed releases, streaming reach and star-building in regional industries made 'pan-India' the default for big South Indian titles — the Hindi belt now treats them as first-class competition for screens."
 sources:
   - title: "Cinema of South India — overview"
