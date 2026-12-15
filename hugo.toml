@@ -1,4 +1,4 @@
-baseURL = "https://goog-brief.googbrief.workers.dev/"
+baseURL = "https://www.googbrief.workers.dev/"
 title = "Goog Brief"
 locale = "en-IN"
 
@@ -29,7 +29,7 @@ section = ["HTML", "RSS"]
   # Set a GA4 Measurement ID (G-XXXXXXXXXX) after deploying to enable analytics.
   analyticsID = ""
   # Paste the content token from Google Search Console's HTML-tag method here.
-  googleVerification = ""
+  googleVerification = "SBoY6zMI-RLDOEMz2F-9uKo9TSyXU86-V8LYE7P1QYs"
   trending = [
     "IPL auction",
     "Bollywood OTT",
