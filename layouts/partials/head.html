@@ -6,6 +6,7 @@
 <link rel="canonical" href="{{ .Permalink }}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 {{ with .Site.Params.googleVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
+{{ with .Site.Params.pinterestVerification }}<meta name="p:domain_verify" content="{{ . }}">{{ end }}
 <meta name="theme-color" content="#12264f">
 <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
 {{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }}" href="{{ .Permalink }}">{{ end }}

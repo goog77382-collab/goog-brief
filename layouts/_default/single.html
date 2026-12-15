@@ -21,6 +21,7 @@
         <a href="https://wa.me/?text={{ printf "%s %s" .Title .Permalink | urlquery }}" target="_blank" rel="noopener">Share on WhatsApp</a>
         <a href="https://twitter.com/intent/tweet?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Share on X</a>
         <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink | urlquery }}" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.pinterest.com/pin/create/button/?url={{ .Permalink | urlquery }}&media={{ (.Params.featured_image | absURL) | urlquery }}&description={{ printf "%s — %s" .Title .Description | urlquery }}" target="_blank" rel="noopener">Pin it</a>
         <button type="button" data-copy-link="{{ .Permalink }}">Copy link</button>
       </div>
     </header>

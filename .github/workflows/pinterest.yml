@@ -1,0 +1,45 @@
+name: Pin article to Pinterest
+
+# Manual: Actions -> Pin article to Pinterest -> Run workflow -> enter slug.
+# Requires repo secrets PINTEREST_ACCESS_TOKEN + PINTEREST_BOARD_ID
+# (see automation/README.md "Pinterest" section). Skips cleanly if unset.
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Article slug (file base name), e.g. comments-decoded"
+        required: true
+        type: string
+      dry_run:
+        description: "Dry run (print payload, do not post)"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  pin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
+      PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pin article
+        run: |
+          if [ -z "$PINTEREST_ACCESS_TOKEN" ] || [ -z "$PINTEREST_BOARD_ID" ]; then
+            echo "::notice::Pinterest secrets not set — skipping. See automation/README.md."
+            exit 0
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/pinterest_pin.py --slug "${{ inputs.slug }}" --dry-run
+          else
+            python3 scripts/pinterest_pin.py --slug "${{ inputs.slug }}"
+          fi

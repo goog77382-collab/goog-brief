@@ -96,6 +96,11 @@ with a notice — the live site simply stays at the last deployed version.
 
 - **Analytics:** GA4 property → Measurement ID into `hugo.toml`
   `params.analyticsID` → commit/push.
+- **Pinterest:** every article already has a "Pin it" button. To pin
+  automatically via the official Pinterest API, create an app at
+  developers.pinterest.com, add `PINTEREST_ACCESS_TOKEN` +
+  `PINTEREST_BOARD_ID` as GitHub secrets, then use the
+  "Pin article to Pinterest" workflow — steps in `automation/README.md`.
 - **Newsletter:** the signup box is demo-mode (browser-local, labelled).
   Connect a free provider (e.g. Buttondown) and update the handler comment in
   `assets/js/main.js`.

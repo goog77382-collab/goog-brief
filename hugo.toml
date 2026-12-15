@@ -30,6 +30,8 @@ section = ["HTML", "RSS"]
   analyticsID = ""
   # Paste the content token from Google Search Console's HTML-tag method here.
   googleVerification = "SBoY6zMI-RLDOEMz2F-9uKo9TSyXU86-V8LYE7P1QYs"
+  # Paste the token from Pinterest domain verification (Settings > Claim) later.
+  pinterestVerification = ""
   trending = [
     "IPL auction",
     "Bollywood OTT",

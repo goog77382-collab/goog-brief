@@ -77,6 +77,27 @@ python3 automation/fetch_trends.py             # real run (needs LLM_API_KEY to 
 python3 automation/validate_articles.py content/entertainment/my-post.md
 ```
 
+## Pinterest (official API pinning)
+
+Articles already carry a **Pin it** share button (official Pinterest share
+URL with the article's hero image as `media=`), so readers can pin today with
+no setup. To pin *from* the automation/server side via the official
+Pinterest API v5 (`scripts/pinterest_pin.py`):
+
+1. developers.pinterest.com → create an app for your account and request access.
+2. Generate a token with scopes `boards:read` + `pins:write`
+   (never paste tokens in chat).
+3. Store as GitHub repo secrets: `PINTEREST_ACCESS_TOKEN`, and `PINTEREST_BOARD_ID`
+   (find it via `python3 scripts/pinterest_pin.py --list-boards` with the token in env).
+4. Run **Actions → Pin article to Pinterest** with an article slug
+   (dry-run first), or locally:
+   `PINTEREST_ACCESS_TOKEN=... PINTEREST_BOARD_ID=... python3 scripts/pinterest_pin.py --slug comments-decoded`
+5. Optional domain verification: Pinterest Settings → Claim → paste the token
+   into `params.pinterestVerification` in `hugo.toml` (public meta tag).
+
+Until the secrets exist the workflow skips with a notice, and the on-site
+Pin buttons keep working regardless.
+
 ## Kill switch
 
 Repo → Actions → **Daily trends & guarded drafts** → ⋯ → **Disable workflow**.
