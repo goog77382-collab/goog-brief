@@ -8,9 +8,9 @@ lastmod: 2026-12-06T09:00:00+05:30
 categories: ["Sports"]
 tags: ["WPL", "Cricket", "Women's Cricket", "India"]
 article_type: "Analysis"
-featured_image: "/images/covers/wpl-growth-explained.svg"
-image_alt: "Illustrated cover: the WPL effect on Indian cricket"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/wpl-growth-explained.jpg"
+image_alt: "Illustration of a women cricket player in pink mid-swing with a bat amid confetti under stadium lights"
+image_credit: "AI-generated illustration via Pollinations free tier, optimized by Goog Brief"
 verdict: "Short version: the WPL's real impact is structural — franchise money, broadcast attention and visible pathways for young players are turning women's cricket in India from a tournament into a system."
 sources:
   - title: "Board of Control for Cricket in India"

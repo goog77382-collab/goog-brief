@@ -8,9 +8,9 @@ lastmod: 2026-12-15T14:00:00+05:30
 categories: ["Gen Z"]
 tags: ["Gen Z", "Comments", "Internet Culture", "Memes"]
 article_type: "Analysis"
-featured_image: "/images/covers/comments-decoded.svg"
-image_alt: "Illustrated cover: decoding Gen Z comments"
-image_credit: "Original cover art by Goog Brief"
+featured_image: "/images/photos/comments-decoded.jpg"
+image_alt: "Glowing smartphone screen with hearts rising from it against a purple background"
+image_credit: "AI-generated illustration via Pollinations free tier, optimized by Goog Brief"
 verdict: "Short version: Gen Z comments are short, emoji-led and Hinglish — 'bhai' beats every brainrot word. English slang lives in titles and edits; replies are where friends talk."
 related_clips:
   - title: "Search: Phir Hera Pheri moments on Clip.Cafe"
