@@ -387,10 +387,12 @@ def llm_draft(cluster, category, config):
         "Requirements: 550-750 words; 3-5 markdown ## subheadings; title 40-110 chars, "
         "accurate, no [clickbait] and no claims beyond the inputs; description 90-170 "
         "chars; cite sources in the body as [1], [2] matching the numbered sources; "
-        "tags: 3-5 short India-relevant tags; article_type one of Explainer/Analysis/Claim Check.\n"
+        "tags: 3-5 short India-relevant tags; article_type one of Explainer/Analysis/Claim Check; "
+        "clip_queries: up to 2 exact dialogue/scene search phrases ONLY if the article discusses a "
+        "specific scene, dialogue or film moment (empty list otherwise; never invent a quote attribution).\n"
         f"Sources:\n{json.dumps(sources_brief, indent=2, ensure_ascii=False)}\n"
         'Return JSON: {"title":..., "description":..., "body":..., "tags":[...], '
-        '"article_type":..., "verdict":...}'
+        '"article_type":..., "verdict":..., "clip_queries":[...]}'
     )
     payload = json.dumps({
         "model": model,
@@ -490,7 +492,8 @@ def related_links(section, tags):
 
 
 def build_frontmatter(title, description, slug, category, label, tags, article_type,
-                      verdict, sources, image_path, image_credit, now_iso, draft=False):
+                      verdict, sources, image_path, image_credit, now_iso, draft=False,
+                      related_clips=None):
     fm = {
         "title": title, "slug": slug, "description": description,
         "date": now_iso, "lastmod": now_iso,
@@ -519,6 +522,14 @@ def build_frontmatter(title, description, slug, category, label, tags, article_t
         lines.append(f"  - title: {json.dumps(s['title'], ensure_ascii=True)}")
         lines.append(f"    url: {json.dumps(s['url'], ensure_ascii=True)}")
         lines.append(f"    publisher: {json.dumps(s['publisher'], ensure_ascii=True)}")
+    if related_clips:
+        lines.append("related_clips:")
+        for c in related_clips:
+            lines.append(f"  - title: {json.dumps(c['title'], ensure_ascii=True)}")
+            if c.get("movie"):
+                lines.append(f"    movie: {json.dumps(c['movie'], ensure_ascii=True)}")
+            lines.append(f"    source: {json.dumps(c.get('source', 'Clip.Cafe'), ensure_ascii=True)}")
+            lines.append(f"    url: {json.dumps(c['url'], ensure_ascii=True)}")
     lines.append("---")
     return "\n".join(lines) + "\n"
 
@@ -692,6 +703,22 @@ def main():
             if extra not in tags:
                 tags.append(extra)
         body = str(drafted["body"]).strip() + "\n"
+        # Related scene clips: external links only (Clip.Cafe / PlayPhrase.me
+        # search pages built from phrases the article actually discusses).
+        # Footage stays on the hosts' sites — never downloaded or re-hosted.
+        related_clips = []
+        clip_templates = config.get("clip_search", {}) or {}
+        clip_queries = [str(q).strip() for q in (drafted.get("clip_queries") or []) if str(q).strip()][:2]
+        for idx, cq in enumerate(clip_queries):
+            enc = urllib.parse.quote_plus(cq[:120])
+            if clip_templates.get("clipcafe"):
+                related_clips.append({"title": cq[:120], "source": "Clip.Cafe",
+                                      "url": clip_templates["clipcafe"].format(q=enc)})
+            if idx == 0 and clip_templates.get("playphrase"):
+                related_clips.append({"title": cq[:120], "source": "PlayPhrase.me",
+                                      "url": clip_templates["playphrase"].format(q=enc)})
+            if len(related_clips) >= 3:
+                break
         rel_links = related_links(category, tags)
         if rel_links:
             body += "\n## Related reading on Goog Brief\n\n" + "".join(
@@ -700,7 +727,7 @@ def main():
             str(drafted["title"]).strip(), str(drafted["description"]).strip(), slug, category, label,
             tags[:6], str(drafted.get("article_type", "Explainer")).strip(),
             str(drafted.get("verdict", "")).strip(), sources, image_path,
-            image_credit, now_iso, draft=False) + "\n" + body
+            image_credit, now_iso, draft=False, related_clips=related_clips) + "\n" + body
 
         errors = validate_text(text)
         if errors:

@@ -41,6 +41,10 @@
     "attacked", "terror", "blast", "communal", "election result", "vote counting",
     "sure-shot", "prediction guaranteed", "betting tip", "match fixing proved"
   ],
+  "clip_search": {
+    "clipcafe": "https://clip.cafe/s/{q}",
+    "playphrase": "https://www.playphrase.me/#/clip-search?language=en&q={q}"
+  },
   "category_labels": {
     "entertainment": "Entertainment",
     "sports": "Sports",

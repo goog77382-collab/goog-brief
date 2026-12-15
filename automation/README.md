@@ -43,6 +43,7 @@ RSS feeds ──► relevance filter ──► dedupe (state.json) ──► IDF
   (the draft prompt targets 550–750), ≥2 subheadings, https sources on ≥2 domains,
   local image exists (licensed photo or generated cover), no TODOs, no
   guarantee/advice language, slug/title/description length limits.
+- **Related clips (links only):** if the draft discusses a specific scene/dialogue, it may return up to 2 `clip_queries`; the pipeline turns them into Clip.Cafe / PlayPhrase.me **search links** (max 3 cards). Footage is never downloaded or re-hosted, and the validator only allows those two hosts.
 - **Claims Examined** gets a stricter prompt: claims framed as claims,
   verified vs unverified separated, verdict starts "What is verified:".
 - **Attempts are capped** (`limit + 2`) so a misconfiguration can't flood

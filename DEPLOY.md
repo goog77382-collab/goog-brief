@@ -5,10 +5,9 @@
 - **Live site:** https://goog-brief.googbrief.workers.dev/
   (Cloudflare Worker `goog-brief` serving Hugo `public/` assets; verified 200s
   on home, sections, articles, search, RSS, sitemap.)
-- **GitHub repo:** https://github.com/goog77382-collab/goog-brief — **created but empty.**
-  The token supplied in chat could create the repo but has **read-only Contents**
-  access, so the first push was denied (`403 Resource not accessible by personal
-  access token`). One permission edit by you unblocks it (Step 1 below).
+- **GitHub repo:** https://github.com/goog77382-collab/goog-brief — **pushed to `main`.**
+  (The token's Contents/Workflows permissions were fixed by the repo owner and
+  the push succeeded.) Still to do: revoke/rotate that chat-shared token (Step 1).
 - **Daily automation:** code + workflows are ready; they start working once the
   repo is pushed (Step 1) and — for publishing, not just drafting — an LLM key
   secret is added (Step 3).
@@ -17,10 +16,13 @@ Everything else (site, build, validators, pipeline) is done and tested locally.
 
 ---
 
-## Step 1 — Unblock the GitHub push (your 3-minute action)
+## Step 1 — Rotate the chat-shared token (your 2-minute action)
 
-The token that was pasted in chat must be edited (or replaced). Do **not** paste
-the new token in chat again.
+The token pasted in chat has now served its purpose (repo created + pushed).
+**Revoke it** in GitHub → Settings → Developer settings → Fine-grained tokens,
+and create a fresh short-lived one only if you ever need direct API access —
+entered locally, never pasted in chat. (Contents/Workflows write on this repo
+is the scope a replacement would need; do not paste it anywhere.)
 
 1. GitHub → **Settings → Developer settings → Fine-grained tokens** → open your token.
 2. **Repository access:** make sure `goog-brief` is selected (add it if missing —

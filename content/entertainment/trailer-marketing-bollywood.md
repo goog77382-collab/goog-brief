@@ -18,6 +18,18 @@ sources:
   - title: "Press Information Bureau, Government of India"
     url: "https://pib.gov.in"
     publisher: "Government of India"
+  - title: "\"Pursue excellence, and success will follow\" — 3 Idiots clip page"
+    url: "https://clip.cafe/3-idiots-2009/follow-excellence-and-success-will-chase-pants-down/"
+    publisher: "Clip.Cafe"
+related_clips:
+  - title: "\"Pursue excellence, and success will follow, pants down\""
+    movie: "3 Idiots (2009)"
+    source: "Clip.Cafe"
+    url: "https://clip.cafe/3-idiots-2009/follow-excellence-and-success-will-chase-pants-down/"
+  - title: "Find this line on PlayPhrase.me"
+    movie: "3 Idiots (2009) — scene search"
+    source: "PlayPhrase.me"
+    url: "https://www.playphrase.me/#/clip-search?language=en&q=Pursue+excellence+success+will+follow"
 ---
 
 A film used to open with its first show. Increasingly, it opens with its first trailer — and the verdict arrives in the comments within the hour.
@@ -37,6 +49,10 @@ A trailer with enormous views but no search lift usually means curiosity without
 ## Why this changed the films themselves
 
 When a 15-second moment can define a film's launch, incentives shift toward films with strong detachable moments: a star entry, a whistle-worthy dialogue, a hook-step song. Quieter films are marketed completely differently — through reviews, festival buzz and word of mouth — because their strength is the whole, not a clip.
+
+## The clip that outlives the trailer
+
+Some moments detach from their films entirely. A famous classroom speech from *3 Idiots* — "Pursue excellence, and success will follow, pants down" — now circulates as a standalone short clip in online quote-and-scene databases, years after release, findable by anyone who half-remembers the line. That afterlife is part of modern film marketing too: a detachable line keeps a title present in feeds and search results long after paid promotion ends. You can watch that exact moment via the Clip.Cafe card below (hosted externally; rights remain with the film's owners).
 
 ## The viewer's defence
 

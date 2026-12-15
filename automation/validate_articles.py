@@ -171,6 +171,27 @@ def validate_text(text, source_path=""):
         if marker.lower() in blob:
             errors.append(f"unfinished marker present: {marker}")
 
+    # Related clips (optional): external Clip.Cafe/PlayPhrase.me links only.
+    # We never download or re-host footage; cards link out to the host.
+    clips = meta.get("related_clips") or []
+    if clips:
+        if not isinstance(clips, list):
+            errors.append("related_clips is not a list")
+        elif len(clips) > 3:
+            errors.append(f"related_clips has {len(clips)} entries (max 3)")
+        else:
+            allowed_hosts = {"clip.cafe", "www.clip.cafe", "playphrase.me", "www.playphrase.me"}
+            for c in clips:
+                if not isinstance(c, dict):
+                    errors.append("related_clips entry is not a mapping")
+                    continue
+                if not str(c.get("title", "")).strip():
+                    errors.append("related_clips entry without title")
+                curl = str(c.get("url", ""))
+                parsed = urlparse(curl)
+                if parsed.scheme != "https" or (parsed.hostname or "") not in allowed_hosts:
+                    errors.append(f"related_clips url must be an https Clip.Cafe/PlayPhrase.me link: {curl[:80]}")
+
     # Featured image must exist locally (licensed photo or original cover).
     img = str(meta.get("featured_image", ""))
     if img.startswith("/"):

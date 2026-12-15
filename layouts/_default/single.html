@@ -48,6 +48,25 @@
 
     <div class="prose">{{ .Content }}</div>
 
+    {{ with .Params.related_clips }}
+    <section class="clips-box" aria-label="Related scenes to watch">
+      <h2>Watch related scenes</h2>
+      <p class="clips-note">Short excerpts are hosted by Clip.Cafe / PlayPhrase.me and belong to their respective rights holders. We link to them for reference and commentary — we do not download or re-host the footage.</p>
+      <div class="clip-grid">
+        {{ range . }}
+        <a class="clip-card" href="{{ .url }}" target="_blank" rel="noopener">
+          <span class="clip-play" aria-hidden="true">▶</span>
+          <span class="clip-text">
+            <span class="clip-title">{{ .title }}</span>
+            {{ with .movie }}<span class="clip-movie">{{ . }}</span>{{ end }}
+            <span class="clip-source">Watch on {{ .source | default "Clip.Cafe" }} ↗</span>
+          </span>
+        </a>
+        {{ end }}
+      </div>
+    </section>
+    {{ end }}
+
     {{ with .Params.sources }}
     <section class="sources-box" aria-label="Sources and further reading">
       <h2>Sources &amp; further reading</h2>

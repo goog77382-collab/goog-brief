@@ -28,6 +28,11 @@ We track trends from news feeds and search interest in India (entertainment, cri
 - Cover images are either our own graphics or photos used under a licence that permits reuse (for example, libraries such as Pexels or Unsplash), with the licence source logged.
 - We do not hotlink or reuse film stills, press photos, or celebrity photographs without rights. If we cannot license a suitable image, we use an original graphic instead.
 
+## 5. Video clips
+
+- We **do not download or re-host** movie/TV footage. When an article discusses a specific scene or line of dialogue, it may link out to that moment on a clip-search service such as **Clip.Cafe** or **PlayPhrase.me**, clearly labelled, for reference and commentary. The footage stays on the host's site and belongs to its respective rights holders.
+- Stock/photo imagery follows the same rule as images above: licensed libraries (e.g. Pexels/Unsplash) with a licence log, or our own graphics — never random downloads presented as ours.
+
 ## 5. Corrections
 
 If we get something wrong, we fix it, date the update, and note the change. See our [Corrections Policy](/corrections/).

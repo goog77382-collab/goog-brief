@@ -107,6 +107,17 @@ a:hover{color:var(--accent)}
 .toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.3rem;margin:1.2rem 0}
 .toc h2{font-size:1rem;margin:0 0 .5rem;font-family:var(--sans)}
 .toc ul{margin:0;padding-left:1.2rem}
+.clips-box{background:var(--navy2);color:#fff;border-radius:14px;padding:1.2rem 1.3rem;margin:2rem 0}
+.clips-box h2{margin:0 0 .4rem;font-size:1.15rem;color:#ffd9b8;font-family:var(--serif)}
+.clips-note{margin:0 0 1rem;color:#b9c4da;font-size:.88rem}
+.clip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem}
+.clip-card{display:flex;gap:.8rem;align-items:flex-start;background:#16294f;border:1px solid #2c4066;border-radius:12px;padding:.9rem;color:#fff;transition:transform .15s,border-color .15s}
+.clip-card:hover{transform:translateY(-2px);border-color:var(--gold);color:#fff}
+.clip-play{flex:none;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.95rem;padding-left:3px}
+.clip-text{display:flex;flex-direction:column;gap:.15rem}
+.clip-title{font-weight:700;line-height:1.35}
+.clip-movie{color:#ffd9b8;font-size:.88rem}
+.clip-source{color:#8ea3c8;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
 .sources-box{background:#fff4e8;border:1px solid #f0d9bd;border-radius:14px;padding:1.1rem 1.3rem;margin:2rem 0}
 .sources-box h2{margin:0 0 .6rem;font-size:1.05rem}
 .sources-box li{margin-bottom:.4rem}

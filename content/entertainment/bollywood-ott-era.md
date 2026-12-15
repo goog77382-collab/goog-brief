@@ -19,6 +19,18 @@ sources:
   - title: "Ministry of Information & Broadcasting"
     url: "https://mib.gov.in"
     publisher: "Government of India"
+  - title: "Dilwale Dulhania Le Jayenge — scenes & quotes index"
+    url: "https://clip.cafe/dilwale-dulhania-le-jayenge-1995/"
+    publisher: "Clip.Cafe"
+related_clips:
+  - title: "Dilwale Dulhania Le Jayenge — explore 400+ indexed scenes"
+    movie: "DDLJ (1995)"
+    source: "Clip.Cafe"
+    url: "https://clip.cafe/dilwale-dulhania-le-jayenge-1995/"
+  - title: "Search: \"Bade bade deshon mein\" on PlayPhrase.me"
+    movie: "DDLJ (1995) — dialogue search"
+    source: "PlayPhrase.me"
+    url: "https://www.playphrase.me/#/clip-search?language=en&q=Bade+bade+deshon+mein"
 ---
 
 For a generation of Indian moviegoers, a film's fate was settled fast. Friday opening, Saturday word of mouth, Monday verdict. Streaming quietly rewrote that script.
@@ -33,7 +45,7 @@ Today a Hindi film can be "big" in several different ways at once: a crowded sin
 
 **3. The premiere drop.** Streaming platforms release major films at midnight, often on a Thursday or Friday night, to own the weekend conversation. The "opening" for these titles is measured in trending lists and social clips, not ticket queues.
 
-**4. The long tail.** Catalogue value is real. A modest theatrical performer can become a durable streaming title once it is discoverable, clipped and re-watched. Conversely, a theatrical success can fade quickly if conversation dies.
+**4. The long tail.** Catalogue value is real. A modest theatrical performer can become a durable streaming title once it is discoverable, clipped and re-watched. Conversely, a theatrical success can fade quickly if conversation dies. Scene databases extend that tail further: a single 1990s romance can still have hundreds of indexed, searchable clips decades later (see the DDLJ index linked below), each one a small doorway back to the full film.
 
 ## Why this changes what gets made
 
