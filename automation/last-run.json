@@ -1,0 +1,883 @@
+{
+  "run_at": "2026-12-16T07:47:34+05:30",
+  "dry_run": false,
+  "fetched": 127,
+  "unseen": 93,
+  "clusters": 87,
+  "actions": [
+    {
+      "fingerprint": "b030aae9a4511958",
+      "section": "entertainment",
+      "headline": "Mollywood (Malayalam) Box Office Collection & Verdicts 2026",
+      "items": 4,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "21069c14ebf7ebb6",
+      "section": "sports",
+      "headline": "Test Match Special Podcast",
+      "items": 4,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "4b0034e4b6bfc230",
+      "section": "sports",
+      "headline": "'Angry bird': UK envoy's memo on Trump triggers diplomatic storm; US prez reacts",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "959f147a986df050",
+      "section": "sports",
+      "headline": "Bengal coal mine blast: Seven bodies recovered, remains sent for identification",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "held_high_risk",
+      "detail": "hold term in headline: dies",
+      "inbox_file": "automation/inbox/2026-12-16-bengal-coal-mine-blast-seven-bodies-recovered-remains-sent.md"
+    },
+    {
+      "fingerprint": "a2d892fc154591c9",
+      "section": "sports",
+      "headline": "Varanasi to host two LSG home matches in IPL 2027",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b6cd77d3566b946b",
+      "section": "sports",
+      "headline": "Microsoft GitHub COO Kyle Daigle has a message for engineers on Coding",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b94a752d190052f0",
+      "section": "sports",
+      "headline": "Bangladesh twist in IPL 2027 auction: Four players make late entry",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d3b99e3d1e40193e",
+      "section": "entertainment",
+      "headline": "How Travis Kelce's late-game fatigue inspired his sports nutrition brand",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "a44681f5c16256e6",
+      "section": "entertainment",
+      "headline": "Aaron Judge and wife sue interior designer over alleged $750,000-plus losses",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "9a8798c392b5fb89",
+      "section": "sports",
+      "headline": "Seafears safety, nuclear power & more: PM Modi’s push for global cooperation at G20 Summit",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "4bdb98b4825b25bb",
+      "section": "sports",
+      "headline": "Lifetime ban, no commentary or coaching roles: BCCI to act tough on last-minute IPL pullouts",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ea0db11a9413014f",
+      "section": "sports",
+      "headline": "PM Modi, Albanese and Carney agree to deepen AI & semiconductor ties at Miami summit",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5352cd339e03ea42",
+      "section": "sports",
+      "headline": "Trump carpet bombs PM Modi with compliments amid interim India-US trade deal",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "41d955142594a949",
+      "section": "entertainment",
+      "headline": "Firing outside Ektaa Kapoor’s Balaji Telefilms’ Mumbai office, Lawrence Bishnoi gang member takes responsibility: Reports",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "50b535279b71c111",
+      "section": "entertainment",
+      "headline": "Photos: Salman Khan and Chitrangda Singh snapped at Kalina airport",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "613e724cb874cbc2",
+      "section": "entertainment",
+      "headline": "Raghav Juyal praises Suhana Khan’s performance after King trailer release: “Indian cinema ko ek BEAST mil gaya hai”; actor REACTS",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "0f0ba889f80fdafb",
+      "section": "entertainment",
+      "headline": "BREAKING: Ajay Devgn-Akshay Kumar starrer Golmaal 5 trailer passed with U/A 16+ certificate; to be a 3-minute-44-second-long laugh riot",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5687c634ad30abf9",
+      "section": "entertainment",
+      "headline": "EXCLUSIVE: Nikhil Madhok on Samara Tijori’s character in Daldal striking a chord with local Italians: “They were able to resonate so well”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "cefc48f60216fd5a",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday opening weekend advance nears Rs. 190 crores in India, with 48.76 lakh tickets already sold",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "7992c0fcdfcd38a3",
+      "section": "entertainment",
+      "headline": "Atlee showers praises on Shah Rukh Khan’s King trailer, calls it an “absolute blast”; says Suhana Khan is a “superstar in the making”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "held_high_risk",
+      "detail": "hold term in headline: blast",
+      "inbox_file": "automation/inbox/2026-12-16-atlee-showers-praises-on-shah-rukh-khan-s-king-trailer-calls.md"
+    },
+    {
+      "fingerprint": "824d534be3c73207",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday Day 4 advance booking: Sunday crosses Rs. 32 crores as four-day tally nears Rs. 190 crores",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "9043a9dbeef98bb6",
+      "section": "entertainment",
+      "headline": "Allu Arjun to host special Marvel’s Doomsday screening in Hyderabad on December 16",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "f85731199ff1fce6",
+      "section": "entertainment",
+      "headline": "Sunita Ahuja makes acting debut with son Yashvardhan in Ektaa Kapoor’s Hero Ki Horrorine",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "2e162d3f37cef936",
+      "section": "entertainment",
+      "headline": "Hours before firing incdent, Ektaa Kapoor dropped THIS post, introduced viral sensation in her film",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "3b4a4e1c50e5a22b",
+      "section": "claims-examined",
+      "headline": "Attack at Ektaa Kapoor's office, shots fired at Balaji Telefilms gate, claims it to be Lawrence Bishnoi gang's warning for...",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "814306e9b133a93c",
+      "section": "entertainment",
+      "headline": "Zee Entertainment acquires 51% stake in event company White Fox for Rs 27 crore",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d288b84e68b70821",
+      "section": "entertainment",
+      "headline": "Saif Ali Khan shuts down trolls labeling him 'absent father', wins netizens for his emotional post on Ibrahim Ali Khan: 'Always only a...'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "0df4b33b88d37aec",
+      "section": "entertainment",
+      "headline": "Fauzi postponed for third time, Prabhas to avoid clashing with Dhurandhar re-release, but will now compete with THIS superstar, new release date is...",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "18713c719126f7bf",
+      "section": "entertainment",
+      "headline": "King: Ram Gopal Varma goes WTF, mocks pan-India films, declares Shah Rukh Khan's film will end South's dominance",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "006e41b08470e3fc",
+      "section": "entertainment",
+      "headline": "Love & War: Sanjay Leela Bhansali film eyes bumper opening after Ranbir Kapoor, Vicky Kaushal's blockbuster success with Ramayana, Chhaava",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "504515177192d61e",
+      "section": "entertainment",
+      "headline": "Gauri Khan vs Tukaram Mundhe: Shah Rukh Khan's wife withdraws High Court plea challenging FDA action against Torii",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "28f67c660ff6b039",
+      "section": "entertainment",
+      "headline": "King trailer: Shah Rukh Khan, Suhana Khan team up against Anil Kapoor, Abhishek Bachchan in explosive action-packed entertainer",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5995b21a90a6389d",
+      "section": "entertainment",
+      "headline": "Pakistani actress Sanam Saeed reacts strongly to Jo Bachay Hain Sang Samait Lo ban: 'India is afraid of us'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "41b3ab1e8c87c8f0",
+      "section": "entertainment",
+      "headline": "After Salman Khan, Chitrangda Singh breaks silence on Maatrubhumi box office failure: 'We tried to make a honest film'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "17e2ff5e565b3269",
+      "section": "entertainment",
+      "headline": "Udta Teer OTT release date: When and where to watch Ayushmann Khurrana, Sara Ali Khan-starrer spy comedy",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "415ebd2df2af58fa",
+      "section": "entertainment",
+      "headline": "Adhure Hum Adhure Tum OTT release date: When and where to watch Imran Khan's comeback film",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d35bf6c92946cad0",
+      "section": "entertainment",
+      "headline": "Salman Khan's Monster postponed, Akshay Kumar's Mauja Hi Mauja to clash with Aneet Padda's Shakti Shalini on Eid 2027",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b42b09db079cb2f4",
+      "section": "entertainment",
+      "headline": "King: Shah Rukh Khan unveils new poster, announces trailer release date and time",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "978f9d8c1224ec1b",
+      "section": "entertainment",
+      "headline": "Pushpak Vimaan OTT release date: When and where to watch Jaideep Ahlawat, Abhishek Banerjee, Barun Sobti-starrer series",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "01433094662eb813",
+      "section": "entertainment",
+      "headline": "Prime Video turns 10 in India: OTT giant brings Alia, Hrithik, Nani, Suriya, Varun, Manoj together for special video",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "a1dca1002446f1b5",
+      "section": "entertainment",
+      "headline": "'Donald Trump is destroying this country': Robert De Niro bashes US President, calls him 'loathsome beast'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "a08ad6ca65496d2a",
+      "section": "entertainment",
+      "headline": "Pritam and Pedro beats global hits to become only Indian series on Google's most-searched TV shows list of 2026",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6e64c5daffe53e99",
+      "section": "entertainment",
+      "headline": "Eetha box office collection day 10: Shraddha Kapoor film crosses Rs 100 crore worldwide",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "cc91529474331759",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday Infinity Vision Seating Guide – What Are The Best Seats To Watch Doctor Doom Take Over Avengers & X-Men?",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5a1249b24223141e",
+      "section": "entertainment",
+      "headline": "King Overseas Box Office Day 1 Advance Booking: Hits Half-A-Million Dollars, USA Leads The Pack With 24% Of The Total Pre-Sales!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "860c1b3bfd95667a",
+      "section": "entertainment",
+      "headline": "Eetha Worldwide Box Office: 8th Highest Grosser Of Maddock In Post-COVID Era, 10th For Shraddha Kapoor’s Entire Career!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "a44f5aa4213a437b",
+      "section": "entertainment",
+      "headline": "Deadpool and Wolverine’s Popular Avengers: Doomsday Theory Gets A Hard “No” From Kevin Feige",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "053fb71a2b6ac367",
+      "section": "entertainment",
+      "headline": "Dune 3 India Box Office Day 1 Advance Booking: With 61K Sold Tickets, Timothee Chalamet Delivers 6th Biggest Hollywood Opener Of 2026 Already!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ac4df84f6b75f885",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday China Box Office: Witnesses Massive Pre-Sales Surge On Penultimate Day, Edges Closer To $40M Mark",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "53b64d89b86810c6",
+      "section": "entertainment",
+      "headline": "King Trailer Verdict: Audience Hails Shah Rukh Khan’s Biggie & Roots For Suhana Khan’s Debut, Ram Gopal Verma Calls It Avengers Ka Baap!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "87ca3897ac70f959",
+      "section": "entertainment",
+      "headline": "ABC’s New The Rookie Spin-Off Has Already Got One Thing Right That NCIS Mastered Years Ago",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "981537827d8d0625",
+      "section": "gen-z",
+      "headline": "O Saathi Re: Imtiaz Ali’s Story About Beautiful People Cheating In Beautiful Frames Is Still Worrying Me – Strip The Glamour & Your Delulu Won’t Be Solulu! [Opinion]",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "2d8a59e2805eb741",
+      "section": "entertainment",
+      "headline": "Dune 3 Worldwide Box Office: Timothee Chalamet-Led Sci-Fi Epic Crosses This Major Milestone In Global Pre-Sales",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "64a2149c93329c73",
+      "section": "entertainment",
+      "headline": "Jumanji: Open World Worldwide Box Office: Can Dwayne Johnson’s Upcoming Film Outgross His DC Flop Black Adam?",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ba2c8387f82be69d",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday – Will Captain Marvel And Rogue Put Their Bitter History Aside To Fight Doctor Doom?",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "1543026260fb50ec",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday Worldwide Box Office: Marvel Epic Joins Avengers: Endgame In The $500 Million Pre-Sales Club",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "656104e80b2cec8e",
+      "section": "entertainment",
+      "headline": "Ebenezer Worldwide Box Office: Johnny Depp’s Comeback Is Less Than $5 Million Away From Beating Avengers: Endgame Encore!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6eee4fb8e0cfef13",
+      "section": "entertainment",
+      "headline": "Dharman Box Office: How Much Does It Need To Earn To Become Rajinikanth & Nayanthara’s Highest-Grossing Collaboration?",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "504d8dcf97b081e3",
+      "section": "entertainment",
+      "headline": "Box Office: Avengers: Doomsday Hits 205 Crore Gross Pre-Sales For India Opening Weekend – 5th Biggest MCU Grosser Of All Time Even Before FDFS!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "11d5c37a39a2f119",
+      "section": "entertainment",
+      "headline": "Cummins to miss second NZ Test through injury",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "f1280f87af9a3b32",
+      "section": "entertainment",
+      "headline": "Root 'grateful' for grandfather's influence",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "9ff59c8417c7ca0e",
+      "section": "entertainment",
+      "headline": "PSL's big-money offers have 'rocked foundations' - Fleming",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "af608eba0ad9982f",
+      "section": "entertainment",
+      "headline": "Ex-England batter Trott appointed Bangladesh coach",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "9817be221bc06e5d",
+      "section": "entertainment",
+      "headline": "Lancs appoint Balderson & Livingstone as captains",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "9ef8f77f41539137",
+      "section": "entertainment",
+      "headline": "Carse recalled and in contention for first Test",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5da038184d909805",
+      "section": "entertainment",
+      "headline": "England fast bowler Filer signs Durham extension",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "af94f1b785835415",
+      "section": "sports",
+      "headline": "Afghan players may be barred from English cricket",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "dfc25ee8c035ae0c",
+      "section": "entertainment",
+      "headline": "Battles England must win to have any chance of beating SA",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d64051e703f82bd2",
+      "section": "entertainment",
+      "headline": "Glamorgan appoint Notts' Franks as new head coach",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "a7e26338cda22f88",
+      "section": "entertainment",
+      "headline": "Jersey beaten heavily by Namibia in World Cup qualifier",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "818e780147309a37",
+      "section": "entertainment",
+      "headline": "Australia grind out draw against New Zealand",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "76e222e654eb8c0f",
+      "section": "entertainment",
+      "headline": "All-rounder Taylor signs new Worcestershire deal",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "39568d7305ca0037",
+      "section": "entertainment",
+      "headline": "Duckett relishing 'fresh start' post Bazball",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6f1bf4d026cc60c3",
+      "section": "sports",
+      "headline": "Hosts Nepal beat Jersey by three wickets in World Cup qualifier",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "1246a84c4dd57467",
+      "section": "entertainment",
+      "headline": "Surrey 'too big a pull' for Hollioake accepts Fulton",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "8123f3732cff409c",
+      "section": "entertainment",
+      "headline": "Cummins takes stunning catch but New Zealand in lead",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "e9ad23dc37672be5",
+      "section": "claims-examined",
+      "headline": "Rizwan claims Pakistan police took phone against his will during England tour",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "02a5923c58e9e07f",
+      "section": "entertainment",
+      "headline": "How friends risked a house deposit on radio rights after sandpapergate",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "da17b684d26d1a08",
+      "section": "sports",
+      "headline": "Stumped podcast: Gambhir hits back at his India critics",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "0f0fa1c66620fe2e",
+      "section": "entertainment",
+      "headline": "When is England's tour of Bangladesh this winter?",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "25b83b045cb297c4",
+      "section": "entertainment",
+      "headline": "When is the next Ashes series?",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "4e2e08532aff8291",
+      "section": "entertainment",
+      "headline": "What are ECB central contracts and how do they work?",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "e0af66f21e30e515",
+      "section": "entertainment",
+      "headline": "Which England player has had the most Test team-mates?",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "325de7f89005728b",
+      "section": "sports",
+      "headline": "Who has played the most career Test matches?",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "f490e99922bf60e1",
+      "section": "entertainment",
+      "headline": "How often does a team forfeit an innings?",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "a07f7ed9f39925ac",
+      "section": "sports",
+      "headline": "What are the ICC pitch ratings and how does the system work?",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "3e08d7ddc21028d6",
+      "section": "entertainment",
+      "headline": "A festive favourite to spark your Christmas spirit",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    }
+  ]
+}
