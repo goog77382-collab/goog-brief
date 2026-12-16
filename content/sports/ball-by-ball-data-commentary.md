@@ -7,7 +7,7 @@ lastmod: 2026-12-15T15:00:00+05:30
 categories: ["Sports"]
 tags: ["Cricket", "Data", "Commentary", "Explained"]
 article_type: "Explainer"
-featured_image: "/images/covers/ball-by-ball-data-commentary.svg"
+featured_image: "/images/og/ball-by-ball-data-commentary.jpg"
 image_alt: "Illustrated cover: ball-by-ball data in cricket commentary"
 image_credit: "Original cover art by Goog Brief"
 verdict: "Short version: commentary used to narrate events; now it audits them live — every ball arrives with a chart attached, and the argument moved from 'feel' to percentages."

@@ -8,7 +8,7 @@ hook: "one main account for the timeline, one alt for the real group chat energy
 categories: ["Gen Z"]
 tags: ["Gen Z", "Social Media", "Instagram", "Internet Culture"]
 article_type: "Explainer"
-featured_image: "/images/covers/finsta-rinsta-alt-accounts.svg"
+featured_image: "/images/og/finsta-rinsta-alt-accounts.jpg"
 image_alt: "Illustrated cover: one phone, three personalities"
 image_credit: "Original cover art by Goog Brief"
 verdict: "Short version: alt accounts are audience segmentation, not deception — the main grid is curated, the close-friends alt is honest, and the finsta is where the unfiltered thoughts live."

@@ -1,13 +1,14 @@
 ---
 title: "That Celebrity Ad Is Fake: How Scam Endorsements Work and How to Spot Them"
 slug: "fake-celebrity-ads-deepfake"
+seo_title: "Fake Celebrity Ads: Spot the Deepfake Scam Fast"
 description: "A famous face, a miracle product, a too-good return: fake celebrity ads are India's fastest-growing scam format. Exactly how the deepfake endorsement trick works — and the 60-second check that stops it."
 date: 2026-12-15T17:00:00+05:30
 lastmod: 2026-12-15T17:00:00+05:30
 categories: ["Claims Examined"]
 tags: ["Deepfake", "Scams", "Celebrity Ads", "Fact Check"]
 article_type: "Claim Check"
-featured_image: "/images/covers/fake-celebrity-ads-deepfake.svg"
+featured_image: "/images/og/fake-celebrity-ads-deepfake.jpg"
 image_alt: "Illustrated cover: fake celebrity ads and deepfake endorsements"
 image_credit: "Original cover art by Goog Brief"
 verdict: "What is verified: scammers clone celebrity faces and voices to sell fake products and investment schemes, then buy the ads legitimately. What is not verified: any endorsement that appears only in a sponsored post and nowhere on the celebrity's own verified channels."

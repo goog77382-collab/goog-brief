@@ -8,7 +8,7 @@ lastmod: 2026-12-15T11:00:00+05:30
 categories: ["Gen Z"]
 tags: ["Bollywood", "Memes", "Trailers", "Fan Culture"]
 article_type: "Explainer"
-featured_image: "/images/covers/bollywood-dialogue-memes.svg"
+featured_image: "/images/og/bollywood-dialogue-memes.jpg"
 image_alt: "Illustrated cover: Bollywood dialogue memes before release"
 image_credit: "Original cover art by Goog Brief"
 verdict: "Short version: teasers are now meme fuel by design — one detachable line gets clipped, captioned, theory-posted and remixed within hours, weeks before anyone can buy a ticket."

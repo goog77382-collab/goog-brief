@@ -1,6 +1,7 @@
 ---
 title: "IPL Auction Economics, Explained: Why a Team Pays Crores for a Player Who May Not Play"
 slug: "ipl-auction-economics"
+seo_title: "IPL Auction Explained: Why Teams Pay Crores"
 hook: "12 crore for a guy who might play 4 matches?? actually… maths. purse + scarcity + blocking rivals = auction brainrot makes sense once you see the spreadsheet. receipts inside."
 description: "Huge auction bids look irrational until you see the full maths: purse rules, retentions, scarcity and the cost of the player you don't buy. A plain-English guide."
 date: 2026-12-13T09:00:00+05:30

@@ -1,6 +1,7 @@
 ---
 title: "Claim Check: Does an AI-Made Video of a Famous Face Prove Anything? No — Here's How to Tell"
 slug: "ai-video-face-claims-check"
+seo_title: "Fake Celebrity Video? 60-Second Deepfake Check"
 hook: "bestie be so fr — 'looks real' died as a verification method in 2024. that viral celebrity clip? unverified until a real source stamps it. 2-minute check inside, no cap."
 description: "Viral posts treat a realistic AI video of a celebrity as evidence. It isn't. How to spot synthetic faces, voices and movements before you share."
 date: 2026-12-12T09:00:00+05:30

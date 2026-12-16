@@ -7,7 +7,7 @@ lastmod: 2026-12-15T11:00:00+05:30
 categories: ["Gen Z"]
 tags: ["Live Music", "Concerts", "Travel", "Gen Z"]
 article_type: "Analysis"
-featured_image: "/images/covers/concert-travel-genz-live-music.svg"
+featured_image: "/images/og/concert-travel-genz-live-music.jpg"
 image_alt: "Illustrated cover: travelling for live concerts"
 image_credit: "Original cover art by Goog Brief"
 verdict: "Short version: a concert is no longer just a show — it's a trip, a personality moment and a shared core memory, which is why fans now cross cities (and states) for one night."

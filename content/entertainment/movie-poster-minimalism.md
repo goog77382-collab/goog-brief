@@ -7,7 +7,7 @@ lastmod: 2026-12-15T13:00:00+05:30
 categories: ["Entertainment"]
 tags: ["Movie Posters", "Design", "Bollywood", "Film Business"]
 article_type: "Analysis"
-featured_image: "/images/covers/movie-poster-minimalism.svg"
+featured_image: "/images/og/movie-poster-minimalism.jpg"
 image_alt: "Illustrated cover: movie poster minimalism"
 image_credit: "Original cover art by Goog Brief"
 verdict: "Short version: posters got louder because feeds got noisier. Now restraint stands out — one strong image reads instantly at thumbnail size and trusts the audience to be curious."

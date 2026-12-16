@@ -1,6 +1,7 @@
 ---
 title: "Bollywood in the OTT Era: Why the Big Release Is No Longer the Only Big Moment"
 slug: "bollywood-ott-era"
+seo_title: "Bollywood After OTT: The New Box Office Game"
 hook: "tl;dr bestie — Friday openings are so last era. A film's life = theatre buzz, then the OTT window, then the long streaming tail. 'Hit' or 'flop' in one word? outdated behaviour, fr."
 description: "Streaming changed what a 'big film' means in India — windows, premieres and second weekends now matter as much as opening day. Here's how to read the new game."
 date: 2026-12-14T09:00:00+05:30

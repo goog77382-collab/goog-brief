@@ -1,6 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.tagline }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+{{ $seoTitle := .Params.seo_title | default .Title }}
+<title>{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.tagline }}{{ else }}{{ $seoTitle }} | {{ .Site.Title }}{{ end }}</title>
 {{ $desc := .Description | default .Site.Params.description }}
 <meta name="description" content="{{ $desc }}">
 <link rel="canonical" href="{{ .Permalink }}">
@@ -14,14 +15,14 @@
 {{/* Open Graph / Twitter */}}
 <meta property="og:type" content="{{ if eq .Kind "page" }}article{{ else }}website{{ end }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">
-<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $seoTitle }}{{ end }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="{{ .Site.Params.locale }}">
 {{ $img := .Params.featured_image | default "/images/logo.svg" }}
 <meta property="og:image" content="{{ $img | absURL }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+<meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $seoTitle }}{{ end }}">
 <meta name="twitter:description" content="{{ $desc }}">
 <meta name="twitter:image" content="{{ $img | absURL }}">
 
@@ -72,6 +73,20 @@
         "query-input": "required name=search_term_string"
       }
     }
+  ]
+}
+</script>
+{{ end }}
+
+{{ if and (eq .Kind "page") (ne .Type "page") }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ "/" | absURL | jsonify | safeJS }}},
+    {"@type": "ListItem", "position": 2, "name": {{ (.Section | humanize) | jsonify | safeJS }}, "item": {{ (printf "/%s/" .Section) | absURL | jsonify | safeJS }}},
+    {"@type": "ListItem", "position": 3, "name": {{ .Title | jsonify | safeJS }}, "item": {{ .Permalink | jsonify | safeJS }}}
   ]
 }
 </script>

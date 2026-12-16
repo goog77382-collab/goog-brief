@@ -1,6 +1,7 @@
 ---
 title: "The Trailer Is the New First Day: How Bollywood Sells Films in 90 Seconds"
 slug: "trailer-marketing-bollywood"
+seo_title: "Trailers Are Bollywood's New First Day"
 hook: "the trailer isn't an ad anymore, it's the first episode of the discourse. 15 seconds of aura > 2 hours of plot in the group chat. we explain the whole clip economy inside."
 description: "Trailers, teasers and song clips now decide whether a film opens big. A look at how Indian film marketing became a short-video business."
 date: 2026-12-05T09:00:00+05:30

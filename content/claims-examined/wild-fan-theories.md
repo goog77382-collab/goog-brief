@@ -8,7 +8,7 @@ lastmod: 2026-12-15T12:00:00+05:30
 categories: ["Claims Examined"]
 tags: ["Fan Theories", "Headcanon", "Bollywood", "Media Literacy"]
 article_type: "Claim Check"
-featured_image: "/images/covers/wild-fan-theories.svg"
+featured_image: "/images/og/wild-fan-theories.jpg"
 image_alt: "Illustrated cover: wild fan theories vs real leaks"
 image_credit: "Original cover art by Goog Brief"
 verdict: "What is verified: fan theories are speculation by definition — creative guesses built from posters, teasers and vibes. What is not verified: any theory presented as a leak, insider news or confirmed plot detail without multiple credible sources."

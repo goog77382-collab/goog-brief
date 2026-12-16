@@ -8,7 +8,7 @@ lastmod: 2026-12-10T09:00:00+05:30
 categories: ["Sports"]
 tags: ["Cricket", "DRS", "Explained", "ICC"]
 article_type: "Explainer"
-featured_image: "/images/covers/drs-debate-cricket.svg"
+featured_image: "/images/og/drs-debate-cricket.jpg"
 image_alt: "Illustrated cover: the DRS trust problem in cricket"
 image_credit: "Original cover art by Goog Brief"
 verdict: "Short version: DRS reduced obvious errors but replaced them with arguments about margins, technology limits and consistency — fans debate the system because 'probably out' still feels like a coin flip with graphics."

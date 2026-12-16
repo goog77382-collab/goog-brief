@@ -1,6 +1,7 @@
 ---
 title: "Brain Rot, Aura Farming and Delulu: A No-Cringe Guide to the Slang in Your Feed"
 slug: "brain-rot-aura-slang-guide"
+seo_title: "Brain Rot, Aura & Delulu Explained (Gen Z Slang)"
 hook: "your feed says you're cooked, delulu and aura-deficient daily. this is the no-cringe decoder: what brain rot / aura / main character actually mean, minus the corporate cringe."
 description: "Brain rot was Oxford's Word of the Year, aura farming fills cricket edits, and delulu is now a personality. What these Gen Z terms actually mean — decoded."
 date: 2026-12-15T10:00:00+05:30

@@ -7,7 +7,7 @@ lastmod: 2026-12-15T10:00:00+05:30
 categories: ["Gen Z"]
 tags: ["Bollywood", "Fan Edits", "Marketing", "Gen Z"]
 article_type: "Analysis"
-featured_image: "/images/covers/fan-edits-bollywood-marketing.svg"
+featured_image: "/images/og/fan-edits-bollywood-marketing.jpg"
 image_alt: "Illustrated cover: fan edits as Bollywood marketing"
 image_credit: "Original cover art by Goog Brief"
 verdict: "Short version: fan edits are unpaid trailers with better taste — they cut the 20 seconds a film wishes it led with, and studios now seed material expecting fans to finish the job."

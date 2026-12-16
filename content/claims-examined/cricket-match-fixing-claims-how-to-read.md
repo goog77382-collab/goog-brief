@@ -1,6 +1,7 @@
 ---
 title: "Viral Claim: 'This Clip Proves a Cricket Match Was Fixed.' It Rarely Proves That — Here's the Checklist"
 slug: "cricket-match-fixing-claims-how-to-read"
+seo_title: "Does a Clip Prove Match-Fixing? The Checklist"
 hook: "one weird drop catch ≠ fixing arc, bestie. real cases run on money trails and statements, not 20-second rage clips at 1am. checklist inside so your timeline stays sane."
 description: "After close or strange matches, fixing claims explode on social media. A short clip of one odd moment is not proof. Use this evidence checklist instead."
 date: 2026-12-09T09:00:00+05:30
