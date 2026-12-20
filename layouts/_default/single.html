@@ -34,7 +34,7 @@
     {{ end }}
 
     {{ with .Params.hook }}
-    <aside class="hook-box"><span class="hook-label">the gist</span> {{ . }}</aside>
+    <aside class="hook-box"><span class="hook-label">Key takeaway</span> {{ . }}</aside>
     {{ end }}
 
     {{ with .Params.youtube_id }}
@@ -47,7 +47,7 @@
 
     {{ if and (.Params.show_toc | default true) (gt (len (findRE "<h2" .Content)) 2) }}
     <nav class="toc" aria-label="Table of contents">
-      <h2>Inside this article</h2>
+      <h2>In this lesson</h2>
       {{ .TableOfContents }}
     </nav>
     {{ end }}

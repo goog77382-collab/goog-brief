@@ -5,7 +5,9 @@
 {{ $desc := .Description | default .Site.Params.description }}
 <meta name="description" content="{{ $desc }}">
 <link rel="canonical" href="{{ .Permalink }}">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="alternate" hreflang="en-IN" href="{{ .Permalink }}">
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+{{ if eq .RelPermalink "/search/" }}<meta name="robots" content="noindex,follow">{{ else }}<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">{{ end }}
 {{ with .Site.Params.googleVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
 {{ with .Site.Params.pinterestVerification }}<meta name="p:domain_verify" content="{{ . }}">{{ end }}
 <meta name="theme-color" content="#12264f">
