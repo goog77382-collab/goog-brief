@@ -1,54 +1,14 @@
 {
-  "run_at": "2026-12-19T07:40:28+05:30",
+  "run_at": "2026-12-20T07:34:10+05:30",
   "dry_run": false,
-  "fetched": 127,
-  "unseen": 49,
-  "clusters": 46,
+  "fetched": 126,
+  "unseen": 53,
+  "clusters": 53,
   "actions": [
     {
-      "fingerprint": "a86d572a3db9fa0a",
-      "section": "entertainment",
-      "headline": "Highest-Grossing Bollywood Films At The Worldwide Box Office (Above 200 Crores)",
-      "items": 4,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "f7b7c2842dda1552",
-      "section": "entertainment",
-      "headline": "Mitchell Marsh's PSL move: CA backs Marsh; league rivalry intensifies",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "77fdc8789ca76bf7",
-      "section": "entertainment",
-      "headline": "Jason Kelce's Be Philly Foundation targets 1,200 children with a $500,000 grant goal",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "0ab560ccb3a8d2c7",
-      "section": "entertainment",
-      "headline": "Can Patrick and Brittany Mahomes' businesses thrive without NFL success?",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "1ee701f05edf6247",
+      "fingerprint": "9f5e1238cede8d1b",
       "section": "sports",
-      "headline": "In call with PM Modi, Israel PM backs talks on FTA; West Asia crisis discussed",
+      "headline": "BCCI, CM rural roads scheme accounts hit as Rs 92.5 cr stolen from Bank of Maharashtra",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -56,9 +16,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "354548839483cbef",
+      "fingerprint": "3543111d6d722197",
       "section": "sports",
-      "headline": "Rahul Gandhi targets PM Modi for his shoes, BJP slams him for irrelevant comments",
+      "headline": "'Only those 20 players': Shubman Gill reveals India's ODI World Cup plan",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -66,9 +26,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "c870aaec6015bf0a",
+      "fingerprint": "5a376e9907b385c5",
       "section": "sports",
-      "headline": "What India sold, what India bought: Decoding country's global trade in 2026",
+      "headline": "Shubman creates history, becomes 1st batter with 3 ODI scores of 150-plus in a year",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -76,9 +36,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "97756bea49f1654e",
+      "fingerprint": "3d204be7bba5eeb8",
       "section": "sports",
-      "headline": "IPL exit row affecting Jansen? Pietersen spots worrying signs during SA-ENG 1st Test",
+      "headline": "'We have some good memories together': Hazlewood opens up on his bond with Kohli",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -86,9 +46,19 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "9580a588936db6ba",
+      "fingerprint": "100e9131b908295e",
+      "section": "entertainment",
+      "headline": "Andre Agassi and Steffi Graf’s daughter Jaz’s tennis video reminds fans of her mother",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "e28cede37fa92155",
       "section": "sports",
-      "headline": "'Ignore the noise': What LSG bosses told Rs 19.75 crore IPL recruit Siddharth Joon",
+      "headline": "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -96,9 +66,59 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "c80d91eeb561ba51",
+      "fingerprint": "79f0c568bda6b504",
       "section": "entertainment",
-      "headline": "25 Years of Kabhi Khushi Kabhie Gham: Karan Johar reveals the two key inspirations behind K3G; calls it “homage to parents across the world”",
+      "headline": "Producer KS Rama Rao alleges nearly 50 bouncers stormed his Hyderabad house",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d34e2316126f7a00",
+      "section": "sports",
+      "headline": "Kohli opens up on his 88th ton, says knock against Sri Lanka 'not the most fluent'",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6df0e63560cbe1cb",
+      "section": "sports",
+      "headline": "‘One game at a time’: Player of the Series Rohit Sharma keen to stay in the present",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "f19e28227e4b7317",
+      "section": "sports",
+      "headline": "Gill, Kohli centuries help India chase 312 with ease, seal ODI series 2-1 vs Sri Lanka",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b2aa9988d0a28fb1",
+      "section": "sports",
+      "headline": "Delhi Police's new SOP allows multiple protests at Ramlila Maidan, sets time limit",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6e44b94bd8f2bd46",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday Box Office Day 3: Marvel blockbuster crosses Rs. 250 crores in India; Saturday collections SURPASS Friday by 7.6% even before night shows",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -106,9 +126,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "1f386b0a41a82e4b",
+      "fingerprint": "6873968663967dee",
       "section": "entertainment",
-      "headline": "Karan Johar says father Yash Johar was passionate about a “thankless job” as a film producer; shares advice for aspiring filmmakers",
+      "headline": "Harry Potter series: HBO reveals how new adaptation will explore Dumbledore, The Burrow and Untold Stories",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -116,9 +136,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "09bfa7d3649018a6",
+      "fingerprint": "e6564c0baf9a6cbd",
       "section": "entertainment",
-      "headline": "Pocket Novel team shares humorous behind-the-scenes moments ahead of January 14 release",
+      "headline": "Shah Rukh Khan calls Abhishek Bachchan “mad” in King, says he is “too good” during AskSRK session",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -126,9 +146,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "2ad86c7ef40e672f",
+      "fingerprint": "f11746ae7d00742e",
       "section": "entertainment",
-      "headline": "Shah Rukh Khan gives a witty reply to fan asking him not to make action films: “Trailer delay kya hua, pura zamana badmaash ho gaya tha”",
+      "headline": "Nitesh Tiwari shares Ramayana Part 2 update: “A lot of action is remaining”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -136,9 +156,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ed65c053f5d3a0c8",
+      "fingerprint": "a63235c53ff28b52",
       "section": "entertainment",
-      "headline": "Is King a two-part film? Shah Rukh Khan gives a playful response during #AskSRK",
+      "headline": "Isha Koppikar takes a dig at Alia Bhatt-Ranveer Singh’s mockery of Ibrahim Ali Khan? Says, “Being a little sensitive before speaking is…”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -146,9 +166,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "47db51c07f57da4e",
+      "fingerprint": "9ca2e22541bbe1cf",
       "section": "entertainment",
-      "headline": "Shah Rukh Khan REACTS to King’s clash with Avengers: Doomsday: “Main darr nahi dehshat hoon!”",
+      "headline": "Can King challenge Marvel and Hollywood on Indian screens? Why Shah Rukh Khan’s Christmas release is bigger than a Bollywood battle",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -156,143 +176,49 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "23aae38f0a413210",
-      "section": "entertainment",
-      "headline": "Actors Who Owned the Screen: The memorable performances that defined 2026",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "2399555d30afb63c",
-      "section": "entertainment",
-      "headline": "Mona Singh wants more complex female characters on screen: “Nobody is perfect, and women shouldn’t have to be either”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "a7b1129c6f24d2a9",
-      "section": "entertainment",
-      "headline": "Salman Khan explains the idea behind his YouTube channel: “I am going to be teaching until the 2nd grade”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "f7fc138d0ea9ff38",
-      "section": "entertainment",
-      "headline": "Shah Rukh Khan hints at watching King with fans during early morning show; jokes about Anil Kapoor’s bald look during #AskSRK",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "af75201eba8f4a54",
-      "section": "entertainment",
-      "headline": "Avengers Doomsday box office collection: Marvel suffers SHOCK, film drop on Friday, yet scores over Rs 50 crore, earns Rs 200 crore in 2 days",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "9552b0800ace18b2",
-      "section": "entertainment",
-      "headline": "Ekta Kapoor firing incident: Third accused arrested, police makes BIG REVEAL about attackers: 'They were promised...'",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "held_high_risk",
-      "detail": "hold term in headline: arrested",
-      "inbox_file": "automation/inbox/2026-12-19-ekta-kapoor-firing-incident-third-accused-arrested-police.md"
-    },
-    {
-      "fingerprint": "027075ee2c63ced6",
-      "section": "entertainment",
-      "headline": "Viral video: Qazi Touqeer's brother Qazi Tauseef falls down at fan meet, loses cool on supporters, netizens react: 'Dhakka mar ke nikal diya'",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "e8a7c0949da2da16",
-      "section": "entertainment",
-      "headline": "Nitesh Tiwari DROPS big update on Ramayana 2, discusses impact of Ramayana's box office collection: 'Part Two is much....'",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "828d147cd8acf1f5",
-      "section": "entertainment",
-      "headline": "Viral video: Isha Koppikar BLASTS Ranveer Singh, Alia Bhatt? Her cryptic criticism leaves netizens puzzled: 'Koffee with Karan is big shame'",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "held_high_risk",
-      "detail": "hold term in headline: blast",
-      "inbox_file": "automation/inbox/2026-12-19-viral-video-isha-koppikar-blasts-ranveer-singh-alia-bhatt.md"
-    },
-    {
-      "fingerprint": "45f9fc871dc21bd4",
-      "section": "entertainment",
-      "headline": "Nagarjuna breaks silence on buying house for Tabu, says 'Netflix using my remark as clickbait'",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "2d68044550f0f117",
-      "section": "entertainment",
-      "headline": "Avengers Doomsday: Bad news for Marvel, negative reviews impacted box office, 1 million tickets refunded in China on opening day",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "1f2cf3d42f761480",
-      "section": "entertainment",
-      "headline": "'RANGBAAZ: KHAUF KA KHEL' review: MOHIT RAINA and VIJAY RAAZ deliver a POWER-PACKED CRIME SAGA",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "19c8922493301184",
-      "section": "entertainment",
-      "headline": "Shah Rukh Khan makes BIG statement on King clashing with Avengers Doomsday, says THIS to fans for Suhana Khan",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "8c1e211707a9b42b",
+      "fingerprint": "15161e1508fdad6c",
       "section": "claims-examined",
-      "headline": "Who did attack Guru Randhawa's residence? Goldy Dhillon, Aakash and Harry K claim responsibility, know truth",
+      "headline": "EXCLUSIVE: Akriti Kakar SLAMS overuse of AI in music: “People are becoming composers claiming compositions AI is creating for them”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "e301f381fbc6c803",
+      "section": "entertainment",
+      "headline": "Pitch To Get Rich 2: Ashneer Grover questions Mysthelle founder Disha Lulla over foreign models; she asks, “Indian body kaha se dikhaungi?”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "834c9dff39738f9a",
+      "section": "entertainment",
+      "headline": "Sobhita Dhulipala dances to Kuthu beats in Vettuvam’s ‘Raaja Raaja’",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "0ee8e0f99f1051f7",
+      "section": "entertainment",
+      "headline": "Nawazuddin Siddiqui says reprising inspector Jatil Yadav in Raat Akeli Hai: The Bansal Murders was more challenging than expected as the film turns 1",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b6b024a27985e25c",
+      "section": "entertainment",
+      "headline": "Viral video: Shah Rukh Khan's son AbRam turns into Raj from DDLJ at school annual day, King actor dances with students",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -300,9 +226,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "383abb1b7672e4ae",
+      "fingerprint": "4cd4917f1104687f",
       "section": "entertainment",
-      "headline": "Golmaal 5 Trailer Out: Akshay Kumar joins Ajay Devgn's gang in Rohit Shetty's horror-comedy, Watch Video",
+      "headline": "Dune 3 premiere cancelled in China over Dalai Lama controversy after Avengers Doomsday sees million ticket refunds",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -310,9 +236,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "49ab6d60a547fecb",
+      "fingerprint": "9b1d8f16873293e6",
       "section": "entertainment",
-      "headline": "Guru Randhawa On Target? Six rounds fired at Punjabi singer's ancestral home in Gurdaspur",
+      "headline": "Jr NTR launches first food venture Dumrooh, brings his love for Hyderabadi cuisine to Delhi",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -320,21 +246,71 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "eea34fd0c85a4678",
+      "fingerprint": "990a6d0554db5810",
       "section": "entertainment",
-      "headline": "Avengers: Doomsday Could Reveal Why Loki’s So-Called Death Wasn’t Really The End – Will The God Of Mischief Be Back? [Opinion]",
+      "headline": "Bigg Boss 20 Grand Finale: When and where to watch, five finalists, prize money, and guest list",
       "items": 1,
       "publishers": [
-        "koimoi.com"
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ac183846156bd572",
+      "section": "entertainment",
+      "headline": "Filmfare OTT Awards 2026 winners list: Aryan Khan is Best Debut Director, Diljit Dosanjh bags Best Actor; Satluj, Kohrra 2 win big",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "2f1a9ce9f44a79e9",
+      "section": "entertainment",
+      "headline": "Guru Randhawa breaks silence after gunfire outside his Punjab home, shares defiant message",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "0b9eac8d55385704",
+      "section": "entertainment",
+      "headline": "Mithi River scam: Dino Morea not named accused in ED chargesheet after denying role in BMC contracts",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
       ],
       "action": "held_high_risk",
-      "detail": "hold term in headline: death",
-      "inbox_file": "automation/inbox/2026-12-19-avengers-doomsday-could-reveal-why-loki-s-so-called-death.md"
+      "detail": "hold term in headline: accused",
+      "inbox_file": "automation/inbox/2026-12-20-mithi-river-scam-dino-morea-not-named-accused-in-ed.md"
     },
     {
-      "fingerprint": "bb59db57af8c8812",
+      "fingerprint": "0c8ae9f33369671b",
       "section": "entertainment",
-      "headline": "Avengers: Doomsday India Box Office Day 2 (Early Trends): Drops 47% But Beats Avengers: Endgame’s Opening Weekend!",
+      "headline": "Dune 3 box office collection day 1: Avengers Doomsday eats up Timothee Chalamet film, threequel earns just Rs 12 crore",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b8a27acc94b98adc",
+      "section": "entertainment",
+      "headline": "Eetha Box Office Collection Day 15: Shraddha Kapoor's film collects Rs 3.35 crore, inches closer to Rs 150 crore mark",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "2ef9db97e8b4e8e3",
+      "section": "entertainment",
+      "headline": "Yellowjackets Cast Reveals 3 Reasons Fans Should Brace Themselves for the Final Episodes",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -342,9 +318,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "a4c3953ca79ffcf5",
+      "fingerprint": "4a7f84ce8aca9fc8",
       "section": "entertainment",
-      "headline": "Jumanji: Open World Worldwide Box Office: Can Dwayne Johnson’s Next Film Outgross Robin Williams’ 1995 Classic?",
+      "headline": "Jumanji: Open World Worldwide Box Office: Can It Beat The Super Mario Bros Movie To Become Jack Black’s Biggest Hit?",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -352,9 +328,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "25e4732ecea110d9",
+      "fingerprint": "f9cb7f9829fe2e52",
       "section": "entertainment",
-      "headline": "Margot Robbie Box Office Report Card 2026: After A Disappointing 2025, Here’s How Her 2026 Turned Out",
+      "headline": "ENE Repeat Box Office (Closing Collection): Wraps Up As Vishwak Sen’s Highest Grosser But Film Faces 18% Deficit",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -362,9 +338,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "84c00b4a139a1f8f",
+      "fingerprint": "17d00b52353ba87d",
       "section": "entertainment",
-      "headline": "King: Shah Rukh Khan Unveils Suhana Khan’s Fierce, Relentless & Ruthless First Look, Announces Advance Booking Open!",
+      "headline": "Avengers: Doomsday India Box Office Day 3 (Early Trends): Jumps By Almost 18%, Knocks Down Avengers: Infinity War",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -372,9 +348,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "1bfdcf5aaa2daf7c",
+      "fingerprint": "2049574b38749f6b",
       "section": "entertainment",
-      "headline": "Beverly Hills, 90210: The Personal Connection That Made Michael Durrell’s Role Unforgettable To Tori Spelling",
+      "headline": "The Beekeeper 2 North America Box Office: Can Jason Statham’s Sequel Buzz Past Its Predecessor’s Opening Weekend?",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -382,9 +358,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "50551ddce35ddaa2",
+      "fingerprint": "fbb7cf5ca4663e8e",
       "section": "entertainment",
-      "headline": "Avengers Doomsday India Box Office Opening Records: All 10 Massive Day 1 Milestones Hit By Robert Downey Jr’s 4th 100 Crore Film!",
+      "headline": "Sandra Bullock Just Took A U-Turn On One Of Her Biggest Rom-Coms – 3 Reasons Why It Should Be On Your Watch List This Christmas!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -392,9 +368,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8e6fceea75e1695d",
+      "fingerprint": "1de7483a44f257e5",
       "section": "entertainment",
-      "headline": "Highest Indian Grossers (Worldwide)",
+      "headline": "Golmaal 5: Rohit Shetty’s Comedy Franchise Crosses 75 Million Views In 24 Hours!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -402,9 +378,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "c40b1d738f88fc27",
+      "fingerprint": "f4c9f5c8a893f3bf",
       "section": "entertainment",
-      "headline": "Highest Indian Openers",
+      "headline": "Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -412,9 +388,99 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "5b8e29efb36827dd",
+      "fingerprint": "747bae7064095a38",
       "section": "entertainment",
-      "headline": "A day later, England show glimpses of new era",
+      "headline": "Resident Evil North America Box Office (Closing Collection): How It Delivered A Franchise-Best Domestic Run, More Than Double The Previous Best",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "e44be89684030ba8",
+      "section": "entertainment",
+      "headline": "Box Office: Will Shraddha Kapoor Hit The 3000 Crore Worldwide Mark – Eetha Needs 45.13 Crore More For The Milestone!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ed9f75c8fa829365",
+      "section": "entertainment",
+      "headline": "Box Office: Can King Director Siddharth Anand Join SS Rajamouli & Two Other Filmmakers In An Elite Club With Another 1000 Crore Film?",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "50edb028d561a1a5",
+      "section": "entertainment",
+      "headline": "The Hunger Games: Sunrise On The Reaping North America Box Office: Daily Earnings Sink Below $1M Ahead Of Dunesday",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "8e703b87afb955f2",
+      "section": "entertainment",
+      "headline": "Focker In-Law North America Box Office: Still Chasing Little Fockers As It Struggles To Escape Franchise’s Lowest-Grossing Rank",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "2f2a4ace2a161a4a",
+      "section": "entertainment",
+      "headline": "Harry Potter And The Philosopher’s Stone: From Ron’s Life At The Burrow To Dumbledore’s Untold Story, Here’s What The HBO’s Makers Revealed",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "f7d634910de048a9",
+      "section": "entertainment",
+      "headline": "Athimanoharam Box Office Day 1 Advance Booking: Mohanlal Starrer Sells Over 1.1 Lakh Tickets, Records A Solid Response!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "93bc761a101a3889",
+      "section": "entertainment",
+      "headline": "Top 10 Highest-Grossing Bollywood Actors Of 2026 At The Box Office: Ranveer Singh Rules, Ranbir Kapoor & Yash Tie, Diljit Dosanjh Finds A Spot!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6d995365a2d34e75",
+      "section": "entertainment",
+      "headline": "Suriya Box Office Report Card 2026: ‘The One’ Bounces Back Phenomenally With A 100% Success Rate!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d0b7ed7ec9b1449f",
+      "section": "entertainment",
+      "headline": "Brook defended after ugly dismissal in first Test",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -422,9 +488,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "f738908b867bfdb0",
+      "fingerprint": "079232234d23a6eb",
       "section": "entertainment",
-      "headline": "Superb England take charge of first Test in SA",
+      "headline": "Emotional Root leads England before Ackerman ton",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -432,9 +498,19 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ffbdb3dd5c69067c",
+      "fingerprint": "38c4f6f749d4f6eb",
+      "section": "entertainment",
+      "headline": "New Zealand lead despite another Head century",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "82505aa6020245b0",
       "section": "sports",
-      "headline": "Test Match Special Podcast",
+      "headline": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -442,30 +518,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "e3a8a80df18ab3f6",
+      "fingerprint": "b682ee14a2aaba2d",
       "section": "entertainment",
-      "headline": "Middlesex & Cornish guilty of conduct breaches against female staff",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "8aa48207ec1cf17f",
-      "section": "sports",
-      "headline": "Leicestershire sign paceman Fisher for T20 Blast",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "held_high_risk",
-      "detail": "hold term in headline: blast"
-    },
-    {
-      "fingerprint": "36803248826c1c37",
-      "section": "entertainment",
-      "headline": "Steven Spielberg's jaw-dropping shark classic",
+      "headline": "Sixers beat Thunder in Sydney derby - Big Bash scorecard",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
