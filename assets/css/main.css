@@ -338,6 +338,10 @@ footer.site-footer .footer-grid h3{font-size:.82rem;letter-spacing:.14em;text-tr
   .reveal{opacity:1;transform:none}
   .card:hover,.bento-tile:hover{transform:none}
 }
+.article-index{columns:2;column-gap:2.2rem;list-style:none;padding:0;margin:0}
+.article-index li{break-inside:avoid;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.article-index li span{color:var(--muted);font-size:.82rem;margin-left:.45rem;white-space:nowrap}
+@media (max-width:640px){.article-index{columns:1}}
 /* YouTube facade (official embeds, click-to-load) */
 .yt-facade{position:relative;border:3px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:5px 5px 0 var(--ink);margin:1.2rem 0;background:#000}
 .yt-facade img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}

@@ -112,6 +112,16 @@
     </div>
   </section>
 
+  {{/* All articles index (depth-1 internal links for crawlers + readers) */}}
+  <section class="section" aria-label="All articles">
+    <div class="section-head"><h2>All articles A–Z</h2><a href="/search/">Search →</a></div>
+    <ul class="article-index">
+      {{ range (where .Site.RegularPages "Section" "in" (slice "entertainment" "sports" "claims-examined" "gen-z")) }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span>{{ .Section | humanize }} · {{ .Date.Format "2 Jan 2006" }}</span></li>
+      {{ end }}
+    </ul>
+  </section>
+
   {{/* Newsletter */}}
   <section class="newsletter" aria-label="Newsletter">
     <div>
