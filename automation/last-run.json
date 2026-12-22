@@ -1,44 +1,77 @@
 {
-  "run_at": "2026-12-21T07:57:18+05:30",
+  "run_at": "2026-12-22T07:49:54+05:30",
   "dry_run": false,
-  "fetched": 127,
-  "unseen": 48,
-  "clusters": 42,
+  "fetched": 129,
+  "unseen": 50,
+  "clusters": 47,
   "actions": [
     {
-      "fingerprint": "3baccf97a558a4de",
+      "fingerprint": "8b91c8668beafd9d",
       "section": "entertainment",
-      "headline": "Bigg Boss 20 Grand Finale: Gullu eliminated from Salman Khan show; Qazi Touqeer, Scout OP and Yung DSA enter top 3",
-      "items": 4,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "6a3e963ac6c34800",
-      "section": "entertainment",
-      "headline": "Bigg Boss 20: 2nd Runner-Up Scout OP’s Total Fee Till Grand Finale 200% Higher Than Prize Money – Highest Paid Finalist Of The Show!",
-      "items": 3,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "c971552c3f523724",
-      "section": "sports",
-      "headline": "Test Match Special Podcast",
+      "headline": "Badshah apologises to Northeast Indians for facing racial discrimination; says, “Northeast is the same country, but cooler kids”",
       "items": 2,
       "publishers": [
-        "bbc.co.uk"
+        "bollywoodhungama.com",
+        "dnaindia.com"
+      ],
+      "action": "held_needs_draft",
+      "detail": "LLM_API_KEY not set (held template draft written instead)",
+      "inbox_file": "automation/inbox/2026-12-22-badshah-apologises-to-northeast-indians-for-facing-racial.md"
+    },
+    {
+      "fingerprint": "f81cce53cc073895",
+      "section": "entertainment",
+      "headline": "Avengers Doomsday box office collection day 4: Robert Downey Jr film earns Rs 350 crore in opening weekend",
+      "items": 2,
+      "publishers": [
+        "dnaindia.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "7519182931af29b3",
+      "fingerprint": "3b34541a62b37029",
+      "section": "entertainment",
+      "headline": "Kollywood (Tamil) Highest-Grossing Films At North America Box Office",
+      "items": 2,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "9f3aa8fbd2df9fa5",
+      "section": "entertainment",
+      "headline": "'When team gives you responsibility, it builds a lot of confidence': Tilak Varma",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "03d5c23fa5309afe",
+      "section": "entertainment",
+      "headline": "Exclusive | Deepa Malik: Two decades in para-sport, a medal that made history",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "c647713689e0ec42",
+      "section": "entertainment",
+      "headline": "'Trust was broken': Ashwin lays bare the cost of being sidelined by India",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "2064a56ac42ac7af",
       "section": "sports",
-      "headline": "Trade deals will unlock markets worth Rs 1,500 lakh crore for India: PM Modi",
+      "headline": "PM Modi talks of ‘twin miracles’, takes a jibe at ‘naraz fufas’",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -46,9 +79,39 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "bf5d9b2f5e691917",
+      "fingerprint": "cd591d44f831a10e",
+      "section": "entertainment",
+      "headline": "Travis and Jason Kelce’s $100 million New Heights deal faces a difficult choice",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "925d4197d51d035a",
+      "section": "entertainment",
+      "headline": "How Stephen Curry's wife Ayesha helped grow a $15 million-backed gardening brand",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "f97f2464f5a33386",
+      "section": "entertainment",
+      "headline": "Harry Brook told to use 'common sense' after 'village green slogs' against SA",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ce4fe1b90f833b60",
       "section": "sports",
-      "headline": "'This is a Test match': Ponting slams fielder for wearing training cap",
+      "headline": "'My childhood inspiration': SL star Rathnayake shares special moment with Kohli",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -56,9 +119,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "fc6e116934c0fc3f",
+      "fingerprint": "aa2d404124e0a74a",
       "section": "entertainment",
-      "headline": "Aaron Rodgers' NFL future takes a new turn amid Super Bowl comeback talk",
+      "headline": "'He isn't the only player in the team': Shreyas Iyer shuts down Sooryavanshi hype",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -66,49 +129,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "3dbad4078df46b89",
+      "fingerprint": "9b798fafae97a92f",
       "section": "entertainment",
-      "headline": "Joe Root equals Tendulkar's massive Test record after masterclass against SA",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "3df7af5ee4f76ad4",
-      "section": "entertainment",
-      "headline": "'Dekha dekha sa lagra hai': Suryakumar backs U19 team's trophy-less celebration",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "3d74ec7e14a3af28",
-      "section": "entertainment",
-      "headline": "'There's no money': AIFF faces Rs 51.8 crore shortfall after Brazil, Uruguay friendlies",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "535922a68948aac2",
-      "section": "sports",
-      "headline": "From trade deals to women's quota: Key takeaways from PM Modi's speech at BJP meet",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "38ad0dab4e6dda0a",
-      "section": "entertainment",
-      "headline": "Photos: Sonal Chauhan snapped outside a store in Bandra",
+      "headline": "Photos: Bhumi Pednekar, Imran Khan and Gurfateh Pirzada snapped promoting Adhure Hum Adhure Tum at Gigi restaurant in Bandra",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -116,9 +139,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "06c0410f21ebf7db",
+      "fingerprint": "398a365afc2c3f95",
       "section": "entertainment",
-      "headline": "Why King could be a bigger test for Siddharth Anand than Shah Rukh Khan",
+      "headline": "Photos: Harnaaz Sandhu snapped at Sun-n-Sand in Juhu",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -126,9 +149,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "01bec254d1b76edf",
+      "fingerprint": "73058b678897705c",
       "section": "entertainment",
-      "headline": "Karan Johar calls conviction a filmmaker’s “superpower”; says Kabhi Khushi Kabhie Gham is quintessentially what Indian cinema has always represented",
+      "headline": "Photos: Sanjana Sanghi snapped in Juhu",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -136,9 +159,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "4039158e9a9f3d01",
+      "fingerprint": "280df4cdf44a7670",
       "section": "entertainment",
-      "headline": "Jeetendra talks about Ranbir Kapoor’s Ramayana; questions, “Rs. 2000 crores mein picture banti hai aur Rs. 800 crores mein hit hain?”",
+      "headline": "Photos: Sara Ali Khan snapped at Excel Entertainment office in Bandra",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -146,9 +169,21 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "c1ec11ae6042297f",
+      "fingerprint": "d16eadc258ef463f",
       "section": "entertainment",
-      "headline": "SHOCKING: Rumy Jafry reveals how a director DENIED him screenplay credit to revive another writer’s career; recalls Kader Khan’s priceless advice: “Kaam mein unnees-bees ho gaye toh chal jaaoge, insaan mein unnees-bees ho gaye toh nahin chaloge”",
+      "headline": "Naagin actor Raja Bherwani dies of cardiac arrest, attended Sohail Khan’s party a day earlier",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "held_high_risk",
+      "detail": "hold term in headline: dies",
+      "inbox_file": "automation/inbox/2026-12-22-naagin-actor-raja-bherwani-dies-of-cardiac-arrest-attended.md"
+    },
+    {
+      "fingerprint": "1360485c47e1d1d2",
+      "section": "entertainment",
+      "headline": "Hanuman Ansh director Vishal Chaturvedi on Tulsidas Ji biopic: “We are working at full throttle, film to go on floors in 2027”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -156,9 +191,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8f501e0c93f05801",
+      "fingerprint": "1f2b09ad7acba89f",
       "section": "entertainment",
-      "headline": "Year-Ender 2026: From Cannes to Milan, 12 Indian actresses who made a mark on the global fashion circuit",
+      "headline": "Akshay Oberoi adds to the intrigue around King with cryptic motion poster",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -166,9 +201,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "51e0e6e184e9ec2a",
+      "fingerprint": "6cff46ae69a8d997",
       "section": "entertainment",
-      "headline": "Rumy Jafry reveals how Annu Kapoor’s birthday gift landed him Bhagyashree’s Paayal; recalls SHOCKING audience reaction: “Iss film ke writer ko ghar mein ghus ke maarna hai”",
+      "headline": "Raashii Khanna recalls Rajinikanth’s sweet gesture on Dharman sets: “He sent me this whole big tiffin”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -176,9 +211,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "55cef3a49be445e7",
+      "fingerprint": "6c9fe818d2472e46",
       "section": "entertainment",
-      "headline": "From Shanaya Kapoor to Sharvari, Gen-Z stars who made their mark in 2026",
+      "headline": "Rishab Shetty and wife Pragathi Shetty visit Balaji Temple to seek blessings ahead of New Year",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -186,29 +221,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ada3700391d36d95",
+      "fingerprint": "b13ca168b47318dc",
       "section": "entertainment",
-      "headline": "Rakesh Roshan gives his VERDICT on Shraddha Kapoor’s Eetha and Salman Khan’s Maatrubhumi: “Eetha was very good; Maatrubhumi was a regular film”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "b4b7432a1539d63e",
-      "section": "entertainment",
-      "headline": "Shah Rukh Khan recreates Raghav Juyal’s Emraan Hashmi dialogue at King event in Dubai, watch",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "28b916d6609e2223",
-      "section": "entertainment",
-      "headline": "Bigg Boss 20 Grand Finale: Arishfa Khan becomes first finalist to get evicted from Salman Khan show",
+      "headline": "Avengers Doomsday box office collection day 5: Marvel film sees major 75% drop but beats Avengers Endgame lifetime haul",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -216,9 +231,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "f0dcd98bbc7fa317",
+      "fingerprint": "830fa7568af5ad5e",
       "section": "entertainment",
-      "headline": "Sriram Raghavan reveals he flew to Paris to secure Andhadhun rights: 'We made them an offer they cannot refuse'",
+      "headline": "Dune 3 box office collection day 4: Timothee Chalamet, Zendaya film crashes on first Monday, earns just Rs 2 crore",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -226,9 +241,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "b6397077bfaa55ed",
+      "fingerprint": "6a45cbc0ab4fabde",
       "section": "entertainment",
-      "headline": "Dune 3 box office collection day 2: Timothee Chalamet, Zendaya film is nowhere close to Avengers Doomsday",
+      "headline": "Randeep Hooda to make his South Indian cinema debut with Kannada film Paraak, details inside",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -236,9 +251,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "1dca7ff29cffc3a7",
+      "fingerprint": "e3cddc0dde4dddf6",
       "section": "entertainment",
-      "headline": "Avengers Doomsday box office collection day 3: Robert Downey Jr film mints Rs 275 crore, beats Avengers Infinity War lifetime haul",
+      "headline": "Hombale Films' Marathi debut Yeto Ka Naay teaser out, Badshah-starrer to release on February 5",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -246,9 +261,39 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ecf20bc609f30076",
+      "fingerprint": "3ab9589ec6180054",
       "section": "entertainment",
-      "headline": "Harry Potter vs. Chronicles Of Narnia: How Are The Franchises Related? You Might Have Missed The Surprising Connection!",
+      "headline": "Prabhas shares his excitement for Baahubali The Eternal War: 'Bigger than anyone can imagine'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "625c152ed3f10f62",
+      "section": "entertainment",
+      "headline": "Zee Samvad 2026: Will Rohit Shetty make film on end of Naxalism? This is what he told Maharashtra CM Devendra Fadnavis",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "bdd0a89c6c5af3f0",
+      "section": "entertainment",
+      "headline": "Meet Bigg Boss 20 winner Yung DSA, 22-year-old rapper who worked at a BPO, defeated Qazi Touqeer to lift trophy",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5441bc06ecabbc6c",
+      "section": "entertainment",
+      "headline": "5 Marvel vs. DC Highest-Paid Superheroes – Who Earns More, and How Big Is the Salary Gap?",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -256,9 +301,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "94d3d4660e7dd049",
+      "fingerprint": "6c89516f6ea2f608",
       "section": "entertainment",
-      "headline": "Bigg Boss 20: 1st Runner-Up Qazi Touqeer’s Total Earnings Till Grand Finale 166% Higher Than BB20 Winner Yung DSA!",
+      "headline": "Avengers: Doomsday Star Trolls Marvel Over Deleted Fight Scenes & Fans May Agree With Him!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -266,9 +311,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ce581a5e59ad2c50",
+      "fingerprint": "dd1b275fd746fa2d",
       "section": "entertainment",
-      "headline": "Jumanji: Open World Worldwide Box Office: Can Karen Gillan’s Threequel Outgross Guardians Of The Galaxy Vol. 3?",
+      "headline": "Ebenezer Worldwide Box Office: Johnny Depp’s Christmas Carol Defies Odds, Crosses The $150M Milestone",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -276,9 +321,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "29e75d3c1e988015",
+      "fingerprint": "e5b87b5e0a983244",
       "section": "entertainment",
-      "headline": "Jaafar Jackson Box Office Report Card 2026: How Successful Was His Big-Screen Debut With Michael?",
+      "headline": "Russo Brothers Once Called This Avenger Installment Their Best Film – Here’s Why I Totally Agree & No, It Is Not Avengers: Doomsday [Opinion]",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -286,9 +331,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "823a4f6bdbb50c97",
+      "fingerprint": "da06e2610a6bfc12",
       "section": "entertainment",
-      "headline": "Bigg Boss 20 Winner: Yung DSA’s Total Fee Till Grand Finale – Youngest Winner Of The Show Is The Lowest-Paid Finalist Of This Season!",
+      "headline": "The Hunger Games: Sunrise On The Reaping North America Box Office: Braces Dunesday Clash With One Of The Best Holds, Crosses $300M!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -296,9 +341,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "4678c371f6777863",
+      "fingerprint": "6aada5fc053896ea",
       "section": "entertainment",
-      "headline": "The Hunger Games: Sunrise On The Reaping North America Box Office: Set To Cross $300 Million, Survives Dunesday With Strong Hold",
+      "headline": "King North America Box Office Day 1 Advance Sales: Heading Towards $1 Million Mark – 3rd Biggest Opener Of 2026 In The USA!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -306,9 +351,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "454aac068f907cf6",
+      "fingerprint": "f830888b4eaf0475",
       "section": "entertainment",
-      "headline": "Box Office: Avengers: Doomsday & Spider-Man: Brand New Day Make 2026 Historic in North America With Two $100M Opening Days!",
+      "headline": "Jumanji: Open World Early Reviews Out: Kevin Hart Steals The Show, But The Threequel Struggles To Impress",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -316,9 +361,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "be925adada2899a6",
+      "fingerprint": "e944d2cd1f091be3",
       "section": "entertainment",
-      "headline": "King Box Office: Can Suhana Khan Score The Biggest Theatrical Opening Among The Archies Co-Stars? A Look At Their Big Screen Debuts",
+      "headline": "Frankie Valli’s Jersey Boys Connection: How His Life Story Became A $2 Billion Broadway Phenomenon!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -326,9 +371,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "99b4a2e1ef44e3d4",
+      "fingerprint": "5da93bf705c04201",
       "section": "entertainment",
-      "headline": "Werwulf: The 500-Calorie Diet & One Major Habit Change Aaron Taylor-Johnson Did For Robert Eggers’ Dark Movie",
+      "headline": "Eetha Box Office Day 17: Surpasses Border 2 To Become The 8th Most Profitable Bollywood Film Of 2026!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -336,9 +381,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8e937215f2e4f159",
+      "fingerprint": "a14fd229122d2fbd",
       "section": "entertainment",
-      "headline": "Bigg Boss 20 Grand Finale: Yung DSA Lifts The Trophy, Beating Qazi Touqeer – Finishes A Massive Season With 12.25 Billion Votes!",
+      "headline": "Dune 3 IMAX Box Office: Denis Villeneuve Beats Christopher Nolan As Timothée Chalamet’s Film Scores 2nd Biggest Global Debut Ever!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -346,29 +391,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "4c38dd0321145374",
+      "fingerprint": "cac9642470db6b8d",
       "section": "entertainment",
-      "headline": "Maxton Hall Season 3: How Will Ruby & James’ Love Story Finally End? Prime Video Couple Might Not Get A Happy Ending!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "320aa390beed20f1",
-      "section": "entertainment",
-      "headline": "Varun Dhawan Box Office Report Card 2026: Bounces Back From A Dull 2025 With A 50% Success Rate!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "a3183457cf0482f6",
-      "section": "entertainment",
-      "headline": "England still 'miles off' despite SA win - Root",
+      "headline": "'People expected us to get smashed' - Atkinson on 'huge' win",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -376,9 +401,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "356e59ced358622c",
+      "fingerprint": "26ec7b32986582cd",
       "section": "entertainment",
-      "headline": "England begin Fleming era with statement win in South Africa",
+      "headline": "Stokes named Kolkata Knight Riders captain",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -386,9 +411,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "7828cc2be9390406",
+      "fingerprint": "663ae33dbee0d0ef",
       "section": "entertainment",
-      "headline": "Has Tribe created selection decision? SA-England player ratings",
+      "headline": "New Zealand pull off last-gasp win over Australia",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -396,19 +421,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ea3fe1f91fff6ef5",
-      "section": "entertainment",
-      "headline": "NZ declare to set up potential thriller v Australia",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "9b46edbe8107c4b7",
+      "fingerprint": "4313cd44b4b37191",
       "section": "sports",
-      "headline": "Scorchers beat Hurricanes by six wickets - Big Bash scorecard",
+      "headline": "Professional & disciplined England is just what was needed - Agnew",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -416,9 +431,39 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "d67432f252b47ef0",
+      "fingerprint": "02ec763e82eb7304",
+      "section": "sports",
+      "headline": "Jersey get ODI status & move closer to World Cup",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d6ec63518430a1a0",
+      "section": "sports",
+      "headline": "Heat beat Stars by five wickets - Big Bash scorecard",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "988342926ce817ec",
       "section": "entertainment",
-      "headline": "Zak Tribe breaks brother's record in Jersey win over Italy",
+      "headline": "Essex stalwart Westley awarded testimonial year",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "0826122434e875ea",
+      "section": "entertainment",
+      "headline": "The making of Band Aid's iconic Christmas hit, 42 years on",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
