@@ -65,16 +65,22 @@ is the scope a replacement would need; do not paste it anywhere.)
 Without this, the daily pipeline runs but **holds drafts** in
 `automation/inbox/` instead of publishing (safe by design).
 
-1. Get a free API key from any OpenAI-compatible provider (e.g. Groq free tier,
-   Google AI Studio, OpenRouter free models).
+1. Get a free Groq key: console.groq.com → sign up (no card) → **API Keys →
+   Create API Key**. Free plan = resetting daily limits, not credits:
+   100 req/day + 200K tokens/day per model (see `automation/README.md`
+   "Groq free tier"). This site needs ~2 req/day. Never paste the key in
+   chat or commit it.
 2. GitHub repo → **Settings → Secrets and variables → Actions** → add:
-   - `LLM_API_KEY` = your key
-   - `LLM_MODEL` = the model id from your provider (e.g. `llama-3.3-70b-versatile`)
-   - `LLM_BASE_URL` = provider base URL if not OpenAI (Groq: `https://api.groq.com/openai/v1`)
+   - `LLM_API_KEY` = your `gsk_...` key
+   - `LLM_MODEL` = `openai/gpt-oss-120b` (current Groq free model;
+     `llama-3.3-70b-versatile` is Enterprise-only on Groq since 2026-08-16)
+   - `LLM_BASE_URL` = `https://api.groq.com/openai/v1`
    - `PEXELS_API_KEY` = optional free key from pexels.com/api (licensed photos
      instead of generated covers)
 3. Actions tab → enable workflows → **Daily trends & guarded drafts → Run workflow**
    once to test. Check `automation/last-run.json` in the repo after.
+   Locally instead: `cp .env.example .env`, paste the key into `.env`,
+   run `python3 automation/test_llm.py` to verify it.
 
 ## Step 4 — Auto-deploy on every publish (Cloudflare token)
 

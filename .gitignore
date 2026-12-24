@@ -7,6 +7,11 @@ resources/_gen/
 __pycache__/
 *.pyc
 
+# Local secrets (copy .env.example to .env; never commit a real key)
+/.env
+.env.*
+!.env.example
+
 # Local Hugo binary if downloaded into the repo during local builds
 /hugo
 

@@ -21,9 +21,14 @@ What it does, in order:
      in automation/last-run.json.
 
 Environment (all optional):
-  LLM_API_KEY, LLM_BASE_URL (default https://api.openai.com/v1),
-  LLM_MODEL (default gpt-4o-mini), PEXELS_API_KEY (licensed photos;
-  without it, original SVG covers are generated).
+  LLM_API_KEY (or GROQ_API_KEY), LLM_BASE_URL, LLM_MODEL. A repo-root
+  .env file (see .env.example, gitignored) is loaded for local runs and
+  never overrides real environment variables / GitHub secrets.
+  Groq free-tier defaults when a `gsk_...` key is used:
+  LLM_BASE_URL=https://api.groq.com/openai/v1,
+  LLM_MODEL=openai/gpt-oss-120b. Otherwise defaults are OpenAI's
+  (https://api.openai.com/v1, gpt-4o-mini).
+  PEXELS_API_KEY (licensed photos; without it, SVG covers are generated).
 """
 import argparse
 import hashlib
@@ -33,6 +38,8 @@ import math
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -42,6 +49,31 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUTODIR = os.path.join(ROOT, "automation")
 sys.path.insert(0, AUTODIR)
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
+
+
+def load_local_env():
+    """Load repo-root .env for local runs (stdlib only, no dependencies).
+
+    Real environment variables always win, so GitHub Actions secrets are
+    never shadowed by a stray local file. The .env file itself is
+    gitignored — see .env.example."""
+    path = os.path.join(ROOT, ".env")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            lines = fh.readlines()
+    except OSError:
+        return
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        name, _, value = line.partition("=")
+        name, value = name.strip(), value.strip().strip('"').strip("'")
+        if name and value and name not in os.environ:
+            os.environ[name] = value
+
+
+load_local_env()
 
 from validate_articles import validate_text, parse_frontmatter  # noqa: E402
 
@@ -348,11 +380,22 @@ def representative(cluster):
 
 
 def llm_draft(cluster, category, config):
-    key = os.environ.get("LLM_API_KEY", "").strip()
-    if not key:
+    # GROQ_API_KEY is accepted as an alias for LLM_API_KEY. Empty env vars
+    # (e.g. unset GitHub secrets expand to "") must fall back to defaults,
+    # and a `gsk_...` Groq key auto-selects Groq's base URL + free model —
+    # so setting only the key is enough locally and in GitHub Actions.
+    # Note: llama-3.3-70b-versatile is no longer on Groq free/Developer
+    # plans (Enterprise only since 2026-08-16); gpt-oss-120b is the
+    # current free replacement.
+    key = (os.environ.get("LLM_API_KEY") or os.environ.get("GROQ_API_KEY") or "").strip()
+    if not key or "replace_with" in key:  # placeholder copied from .env.example
         return None, "LLM_API_KEY not set (held template draft written instead)"
-    base = os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
-    model = os.environ.get("LLM_MODEL", "gpt-4o-mini").strip()
+    groq_key = key.startswith("gsk_") or bool((os.environ.get("GROQ_API_KEY") or "").strip())
+    base = (os.environ.get("LLM_BASE_URL") or "").strip().rstrip("/") or (
+        "https://api.groq.com/openai/v1" if groq_key else "https://api.openai.com/v1")
+    is_groq = "groq.com" in base
+    model = (os.environ.get("LLM_MODEL") or os.environ.get("GROQ_MODEL") or "").strip() or (
+        "openai/gpt-oss-120b" if is_groq else "gpt-4o-mini")
     label = config.get("category_labels", {}).get(category, category)
     sources_brief = []
     for n, item in enumerate(cluster, 1):
@@ -394,26 +437,59 @@ def llm_draft(cluster, category, config):
         'Return JSON: {"title":..., "description":..., "body":..., "tags":[...], '
         '"article_type":..., "verdict":..., "clip_queries":[...]}'
     )
-    payload = json.dumps({
-        "model": model,
-        "messages": [
+    # Groq's free gpt-oss / qwen3 models are reasoning models: reasoning
+    # tokens count toward the completion budget, system prompts are
+    # discouraged (fold instructions into the user message), and low
+    # reasoning effort + hidden reasoning keeps the JSON reply clean and
+    # well inside the free 8K tokens/minute limit.
+    is_reasoning = is_groq and (
+        model.startswith("openai/gpt-oss") or model.startswith("qwen/qwen3"))
+    if is_reasoning:
+        messages = [{"role": "user", "content": system + "\n\n" + user}]
+        limits = {"max_completion_tokens": 3500, "reasoning_effort": "low",
+                  "reasoning_format": "hidden"}
+    else:
+        messages = [
             {"role": "system", "content": system},
             {"role": "user", "content": user},
-        ],
+        ]
+        limits = {"max_tokens": 2200}
+    payload = json.dumps({
+        "model": model,
+        "messages": messages,
         "temperature": 0.3,
-        "max_tokens": 2200,
+        **limits,
     }).encode("utf-8")
     req = urllib.request.Request(
         base + "/chat/completions", data=payload,
         headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}", "User-Agent": UA},
         method="POST",
     )
-    try:
-        with urllib.request.urlopen(req, timeout=90) as resp:
-            data = json.load(resp)
-        content = data["choices"][0]["message"]["content"]
-    except Exception as exc:
-        return None, f"LLM call failed: {exc}"
+    content = None
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                data = json.load(resp)
+            content = data["choices"][0]["message"]["content"]
+            break
+        except urllib.error.HTTPError as exc:
+            detail = ""
+            try:
+                detail = exc.read()[:300].decode("utf-8", "ignore").strip()
+            except Exception:
+                pass
+            if exc.code == 429 and attempt == 0:
+                try:
+                    wait = int(float(exc.headers.get("Retry-After") or 5))
+                except (TypeError, ValueError):
+                    wait = 5
+                time.sleep(min(max(wait, 1), 30))
+                continue
+            return None, f"LLM call failed: HTTP {exc.code} {detail}".strip()
+        except Exception as exc:
+            return None, f"LLM call failed: {exc}"
+    if content is None:
+        return None, "LLM call failed: HTTP 429 (rate limited, retry window passed)"
     start, end = content.find("{"), content.rfind("}")
     if start == -1 or end == -1:
         return None, "LLM returned no JSON object"

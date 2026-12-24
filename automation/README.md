@@ -64,14 +64,53 @@ keeps the original URL — and thus a held draft — if resolution fails).
 
 | Variable | Required | Purpose |
 |---|---|---|
-| `LLM_API_KEY` | for auto-publishing | Any OpenAI-compatible provider key (free tiers exist). Without it: held template drafts. |
-| `LLM_BASE_URL` | only if not OpenAI | e.g. `https://api.groq.com/openai/v1` |
-| `LLM_MODEL` | if using a non-OpenAI provider | e.g. `llama-3.3-70b-versatile`, `gemini-2.0-flash` |
+| `LLM_API_KEY` (alias `GROQ_API_KEY`) | for auto-publishing | Any OpenAI-compatible provider key. Without it: held template drafts. A Groq `gsk_...` key auto-selects the Groq base URL + free model below, so the key alone is enough. |
+| `LLM_BASE_URL` | only if not OpenAI | Groq: `https://api.groq.com/openai/v1` |
+| `LLM_MODEL` | if using a non-OpenAI provider | Groq free: `openai/gpt-oss-120b` (default for Groq keys), also `openai/gpt-oss-20b`, `qwen/qwen3.8-27b` |
 | `PEXELS_API_KEY` | optional | Licensed photos via Pexels; otherwise generated SVG covers. |
+
+### Groq free tier (recommended, no card)
+
+Groq has no "credits" balance on the free plan — it is **daily rate limits
+that reset**, per model, per organization (official docs, checked
+2026-12-24; your exact numbers: console.groq.com → Settings → Limits):
+
+| Limit | Free per chat model |
+|---|---|
+| Requests | 10/min, 100/day |
+| Tokens | 8K/min, 200K/day |
+
+This pipeline uses ~1 request (~3K tokens) per article, capped at
+2 articles/day — roughly **2 requests / 6K tokens per day, ~3% of the free
+allowance**. Even 10× that fits comfortably. Notes:
+
+- `llama-3.3-70b-versatile` / `llama-3.1-8b-instant` left Groq's free and
+  Developer plans on 2026-08-16 (Enterprise only) — use `openai/gpt-oss-120b`.
+  The pipeline sends `reasoning_effort: low` + `reasoning_format: hidden`
+  for Groq reasoning models so replies stay clean JSON within 8K tokens/min.
+- Limits are per model, so `openai/gpt-oss-20b` / `qwen/qwen3.8-27b` are
+  separate buckets you can point `LLM_MODEL` at later.
+- Need more than the free limits? Groq's Developer plan is pay-as-you-go
+  per token with much higher limits (set a spend limit in the console) —
+  not multiple free accounts, which risks the accounts being banned.
+
+Setup (2 minutes, key never goes in chat or git):
+
+1. console.groq.com → sign up free (Google/GitHub, no card) → **API Keys →
+   Create API Key** → copy the `gsk_...` key once.
+2. **GitHub Actions:** repo → Settings → Secrets and variables → Actions → add
+   `LLM_API_KEY` = the key, `LLM_BASE_URL` = `https://api.groq.com/openai/v1`,
+   `LLM_MODEL` = `openai/gpt-oss-120b`. Then Actions → **Daily trends &
+   guarded drafts → Run workflow** to test; check `automation/last-run.json`.
+3. **Locally:** `cp .env.example .env`, paste the key into `.env` (gitignored),
+   then `python3 automation/test_llm.py` (one tiny request; prints remaining
+   rate-limit headers) and `python3 automation/fetch_trends.py`.
 
 ## Run locally
 
 ```bash
+cp .env.example .env                            # local only; paste your Groq key into .env
+python3 automation/test_llm.py                  # verify key + see remaining free limits
 python3 automation/fetch_trends.py --dry-run   # cluster report, writes nothing
 python3 automation/fetch_trends.py             # real run (needs LLM_API_KEY to publish)
 python3 automation/validate_articles.py content/entertainment/my-post.md
