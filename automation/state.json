@@ -314,7 +314,211 @@
     "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253?at_medium=RSS&at_campaign=rss",
+    "https://timesofindia.indiatimes.com/india/trade-deals-will-unlock-markets-worth-rs-1500-lakh-crore-for-india-pm-modi/articleshow/136904501.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/this-is-a-test-match-ricky-ponting-slams-substitute-fielder-for-wearing-training-cap/articleshow/136907888.cms",
+    "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-nfl-future-takes-unexpected-turn-as-super-bowl-comeback-scenario-emerges/articleshow/136890352.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/joe-root-equals-sachin-tendulkars-massive-test-record-after-masterclass-against-south-africa/articleshow/136899667.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/dekha-dekha-sa-lagra-hai-suryakumar-yadav-praises-india-u19-women-for-trophy-less-asia-cup-celebration/articleshow/136901836.cms",
+    "https://timesofindia.indiatimes.com/sports/football/top-stories/there-is-no-money-aiff-faces-rs-51-8-crore-shortfall-after-hosting-brazil-uruguay-friendlies-says-newly-elected-chief/articleshow/136899037.cms",
+    "https://timesofindia.indiatimes.com/india/not-me-people-party-workers-deserve-credit-pm-modi-at-bjps-national-executive-meeting/articleshow/136898111.cms",
+    "https://www.bollywoodhungama.com/news/parties-and-events/photos-sonal-chauhan-snapped-outside-a-store-in-bandra/",
+    "https://www.bollywoodhungama.com/news/features/why-king-could-be-a-bigger-test-for-siddharth-anand-than-shah-rukh-khan/",
+    "https://www.bollywoodhungama.com/news/features/karan-johar-calls-conviction-a-filmmakers-superpower-says-kabhi-khushi-kabhie-gham-is-quintessentially-what-indian-cinema-has-always-represented/",
+    "https://www.bollywoodhungama.com/news/features/jeetendra-talks-about-ranbir-kapoors-ramayana-questions-rs-2000-crores-mein-picture-banti-hai-aur-rs-800-crores-mein-hit-hain/",
+    "https://www.bollywoodhungama.com/news/features/shocking-rumy-jafry-reveals-how-a-director-denied-him-screenplay-credit-to-revive-another-writers-career-recalls-kader-khans-priceless-advice-kaam-mein-unnees-bees-ho-gaye-toh-c/",
+    "https://www.bollywoodhungama.com/news/features/year-ender-2026-from-cannes-to-milan-12-indian-actresses-who-made-a-mark-on-the-global-fashion-circuit/",
+    "https://www.bollywoodhungama.com/news/features/rumy-jafry-reveals-how-annu-kapoors-birthday-gift-landed-him-bhagyashrees-paayal-recalls-shocking-audience-reaction-iss-film-ke-writer-ko-ghar-mein-ghus-ke-maarna-hai/",
+    "https://www.bollywoodhungama.com/news/features/from-shanaya-kapoor-to-sharvari-gen-z-stars-who-made-their-mark-in-2026/",
+    "https://www.bollywoodhungama.com/news/features/rakesh-roshan-gives-his-verdict-on-shraddha-kapoors-eetha-and-salman-khans-maatrubhumi-eetha-was-very-good-maatrubhumi-was-a-regular-film/",
+    "https://www.bollywoodhungama.com/news/features/shah-rukh-khan-recreates-raghav-juyals-emraan-hashmi-dialogue-at-king-event-in-dubai-watch/",
+    "https://www.dnaindia.com/television/report-bigg-boss-20-winner-yung-dsa-beats-qazi-touqeer-to-win-salman-khan-show-takes-home-rs-50-lakh-3225794",
+    "https://www.dnaindia.com/television/report-bigg-boss-20-grand-finale-scout-op-eliminated-shocking-eviction-qazi-touqeer-yung-dsa-top-2-salman-khan-show-3225793",
+    "https://www.dnaindia.com/television/report-bigg-boss-20-grand-finale-gullu-eliminated-salman-khan-show-qazi-touqeer-scout-op-yung-dsa-enter-top-3-3225790",
+    "https://www.dnaindia.com/television/report-bigg-boss-20-grand-finale-arishfa-khan-first-finalist-evicted-salman-khan-show-qazi-touqeer-scout-op-gullu-yung-dsa-3225789",
+    "https://www.dnaindia.com/television/report-bigg-boss-20-grand-finale-qazi-touqeer-scout-op-gullu-yung-dsa-and-arishfa-khan-vie-to-win-salman-khan-show-3225787",
+    "https://www.dnaindia.com/bollywood/report-sriram-raghavan-reveals-he-flew-to-paris-to-secure-andhadhun-rights-we-made-them-an-offer-they-cannot-refuse-3225783",
+    "https://www.dnaindia.com/hollywood/report-dune-3-box-office-collection-day-2-timothee-chalamet-zendaya-film-is-nowhere-close-to-avengers-doomsday-3225774",
+    "https://www.dnaindia.com/hollywood/report-avengers-doomsday-box-office-collection-day-3-robert-downey-jr-film-mints-rs-275-crore-beats-avengers-infinity-war-lifetime-haul-3225773",
+    "https://www.koimoi.com/hollywood-news/harry-potter-vs-chronicles-of-narnia-how-are-the-franchises-related-you-might-have-missed-the-surprising-connection/",
+    "https://www.koimoi.com/bigg-boss/bigg-boss-20-1st-runner-up-qazi-touqeers-total-earnings-till-grand-finale-166-higher-than-bb20-winner-yung-dsa/",
+    "https://www.koimoi.com/box-office/jumanji-open-world-worldwide-box-office-can-karen-gillans-threequel-outgross-guardians-of-the-galaxy-vol-3/",
+    "https://www.koimoi.com/box-office/jaafar-jackson-box-office-report-card-2026-how-successful-was-his-big-screen-debut-with-michael/",
+    "https://www.koimoi.com/bigg-boss/bigg-boss-20-winner-yung-dsas-total-fee-till-grand-finale-youngest-winner-of-the-show-is-the-lowest-paid-finalist-of-this-season/",
+    "https://www.koimoi.com/box-office/the-hunger-games-sunrise-on-the-reaping-north-america-box-office-set-to-cross-300-million-survives-dunesday-with-strong-hold/",
+    "https://www.koimoi.com/entertainment-news/box-office-avengers-doomsday-spider-man-brand-new-day-make-2026-historic-in-north-america-with-two-100m-opening-days/",
+    "https://www.koimoi.com/bigg-boss/bigg-boss-20-2nd-runner-up-scout-ops-total-fee-till-grand-finale-200-higher-than-prize-money-highest-paid-finalist-of-the-show/",
+    "https://www.koimoi.com/bigg-boss/bigg-boss-20-3rd-runner-up-gullus-total-fee-till-grand-finale-1-6x-higher-than-last-seasons-3rd-runner-up-tanya-mittal/",
+    "https://www.koimoi.com/bigg-boss/bigg-boss-20-4th-runner-up-arishfa-khans-total-fee-till-grand-finale-95-higher-than-prize-money-of-salman-khans-show/",
+    "https://www.koimoi.com/box-office/king-box-office-can-suhana-khan-score-the-biggest-theatrical-opening-among-the-archies-co-stars-a-look-at-their-big-screen-debuts/",
+    "https://www.koimoi.com/hollywood-news/werwulf-the-500-calorie-diet-one-major-habit-change-aaron-taylor-johnson-did-for-robert-eggers-dark-movie/",
+    "https://www.koimoi.com/bigg-boss/bigg-boss-20-grand-finale-yung-dsa-lifts-the-trophy-beating-qazi-touqeer-finishes-a-massive-season-with-12-25-billion-votes/",
+    "https://www.koimoi.com/television/maxton-hall-season-3-how-will-ruby-james-love-story-finally-end-prime-video-couple-might-not-get-a-happy-ending/",
+    "https://www.koimoi.com/box-office/varun-dhawan-box-office-report-card-2026-bounces-back-from-a-dull-2025-with-a-50-success-rate/",
+    "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sounds/play/p0pv9b0l?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sounds/play/p0pv5tps?at_medium=RSS&at_campaign=rss",
+    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/people-always-remember-virat-bhais-knocks-against-pakistan-they-will-remember-mine-too-tilak-varma-exclusive/articleshow/136936200.cms",
+    "https://timesofindia.indiatimes.com/sports/toisa/exclusive-deepa-malik-two-decades-in-para-sport-a-medal-that-made-history-and-a-mission-beyond-it/articleshow/136922182.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/trust-was-broken-ashwin-recalls-sitting-in-dark-rooms-after-being-dropped-from-indian-team/articleshow/136926948.cms",
+    "https://timesofindia.indiatimes.com/india/pm-talks-of-twin-miracles-takes-a-jibe-at-naraz-fufas/articleshow/136933244.cms",
+    "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-new-heights-deal-faces-a-new-challenge-as-the-brothers-confront-a-difficult-choice/articleshow/136914387.cms",
+    "https://timesofindia.indiatimes.com/sports/nba/top-stories/from-a-15000000-funding-round-to-a-leadership-role-how-stephen-currys-wife-ayesha-helped-expand-back-to-the-roots-organic-gardening-business/articleshow/136912931.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/hubris-or-arrogance-harry-brook-told-to-use-common-sense-after-village-green-slogs-against-sa/articleshow/136929220.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/once-my-childhood-inspiration-sri-lanka-star-pavan-rathnayake-shares-special-moment-with-virat-kohli/articleshow/136929927.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-isnt-the-only-player-in-the-team-shreyas-iyer-shuts-down-sooryavanshi-hype-ahead-of-sri-lanka-t20is/articleshow/136927816.cms",
+    "https://www.bollywoodhungama.com/news/parties-and-events/photos-bhumi-pednekar-imran-khan-and-gurfateh-pirzada-snapped-promoting-adhure-hum-adhure-tum-at-gigi-restaurant-in-bandra/",
+    "https://www.bollywoodhungama.com/news/parties-and-events/photos-harnaaz-sandhu-snapped-at-sun-n-sand-in-juhu/",
+    "https://www.bollywoodhungama.com/news/parties-and-events/photos-sanjana-sanghi-snapped-in-juhu/",
+    "https://www.bollywoodhungama.com/news/parties-and-events/photos-sara-ali-khan-snapped-at-excel-entertainment-office-in-bandra-2/",
+    "https://www.bollywoodhungama.com/news/bollywood/naagin-actor-raja-bherwani-dies-of-cardiac-arrest-attended-sohail-khans-party-a-day-earlier/",
+    "https://www.bollywoodhungama.com/news/features/badshah-apologises-to-northeast-indians-for-facing-racial-discrimination-says-northeast-is-the-same-country-but-cooler-kids/",
+    "https://www.bollywoodhungama.com/news/features/hanuman-ansh-director-vishal-chaturvedi-on-tulsidas-ji-biopic-we-are-working-at-full-throttle-film-to-go-on-floors-in-2027/",
+    "https://www.bollywoodhungama.com/news/features/akshay-oberoi-adds-to-the-intrigue-around-king-with-cryptic-motion-poster/",
+    "https://www.bollywoodhungama.com/news/south-cinema/raashii-khanna-recalls-rajinikanths-sweet-gesture-on-dharman-sets-he-sent-me-this-whole-big-tiffin/",
+    "https://www.bollywoodhungama.com/news/features/rishab-shetty-and-wife-pragathi-shetty-visit-balaji-temple-to-seek-blessings-ahead-of-new-year/",
+    "https://www.dnaindia.com/hollywood/report-avengers-doomsday-box-office-collection-day-5-marvel-film-sees-major-75-drop-but-beats-avengers-endgame-lifetime-haul-3225834",
+    "https://www.dnaindia.com/hollywood/report-dune-3-box-office-collection-day-4-timothee-chalamet-zendaya-film-crashes-on-first-monday-earns-just-rs-2-crore-3225833",
+    "https://www.dnaindia.com/entertainment/report-randeep-hooda-to-make-his-south-indian-cinema-debut-with-kannada-film-paraak-details-inside-3225826",
+    "https://www.dnaindia.com/entertainment/report-hombale-films-marathi-debut-yeto-ka-naay-teaser-out-badshah-starrer-to-release-on-february-5-3225824",
+    "https://www.dnaindia.com/entertainment/report-prabhas-shares-his-excitement-for-baahubali-the-eternal-war-bigger-than-anyone-can-imagine-3225823",
+    "https://www.dnaindia.com/entertainment/report-rohit-shetty-film-naxalism-gadchiroli-devendra-fadnavis-zee-samvad-2026-3225821",
+    "https://www.dnaindia.com/bollywood/report-viral-video-badshah-apologises-to-northeast-india-for-facing-racism-says-same-country-just-cooler-kids-3225820",
+    "https://www.dnaindia.com/hollywood/report-dune-3-box-office-collection-day-3-avengers-doomsday-crushes-denis-villeneuve-film-in-opening-weekend-3225810",
+    "https://www.dnaindia.com/television/report-meet-bigg-boss-20-winner-yung-dsa-22-year-old-rapper-who-worked-at-a-bpo-defeated-qazi-touqeer-to-lift-trophy-3225806",
+    "https://www.dnaindia.com/hollywood/report-avengers-doomsday-box-office-collection-day-4-robert-downey-jr-film-earns-rs-350-crore-in-opening-weekend-3225803",
+    "https://www.koimoi.com/hollywood-news/marvel-vs-dc-highest-paid-superheroes-who-earns-more-and-how-big-is-the-salary-gap/",
+    "https://www.koimoi.com/hollywood-news/avengers-doomsday-actor-trolls-marvel-for-deleting-fight-scenes/",
+    "https://www.koimoi.com/box-office/ebenezer-worldwide-box-office-johnny-depps-christmas-carol-defies-odds-crosses-the-150m-milestone/",
+    "https://www.koimoi.com/hollywood-news/russo-brothers-once-called-this-avenger-installment-their-best-film-heres-why-i-totally-agree-no-it-is-not-avengers-doomsday-opinion/",
+    "https://www.koimoi.com/box-office/top-overseas-grossers/bollywood-highest-grossing-films-at-north-america-box-office/",
+    "https://www.koimoi.com/box-office/top-overseas-grossers/kollywood-tamil-highest-grossing-films-at-north-america-box-office/",
+    "https://www.koimoi.com/box-office/the-hunger-games-sunrise-on-the-reaping-north-america-box-office-braces-dunesday-clash-with-one-of-the-best-holds-crosses-300m/",
+    "https://www.koimoi.com/box-office/king-north-america-box-office-day-1-advance-sales-heading-towards-1-million-mark-3rd-biggest-opener-of-2026-in-the-usa/",
+    "https://www.koimoi.com/hollywood-news/jumanji-open-world-early-reviews-out-kevin-hart-steals-the-show-but-the-threequel-struggles-to-impress/",
+    "https://www.koimoi.com/hollywood-news/frankie-vallis-jersey-boys-connection-how-his-life-story-became-a-2-billion-broadway-phenomenon/",
+    "https://www.koimoi.com/box-office/eetha-box-office-day-17-surpasses-border-2-to-become-the-8th-most-profitable-bollywood-film-of-2026/",
+    "https://www.koimoi.com/entertainment-news/dune-3-imax-box-office-denis-villeneuve-beats-christopher-nolan-as-timothee-chalamets-film-scores-2nd-biggest-global-debut-ever/",
+    "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/scorecard/e-243255?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/iplayer/episode/m0025gmy/the-making-of-do-they-know-its-christmas?at_mid=Ic6fsbnoVI&at_campaign=The_Making_of_Do_They_Know_Its_Christmas&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0025gmy&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Making_of_Do_They_Know_Its_Christmas&at_bbc_team=BBC",
+    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwood-passes-away-at-96-at-his-california-home/articleshow/136966818.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/harry-brook-should-show-a-bit-of-common-sense-86-year-old-geoffrey-boycott-slams-england-batter/articleshow/136967026.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/always-a-pleasure-to-watch-vaibhav-abhishek-sharma-opens-up-on-explosive-partnership-with-sooryavanshi/articleshow/136959757.cms",
+    "https://timesofindia.indiatimes.com/sports/nba/top-stories/stephen-curry-and-ayesha-currys-foundation-invests-25-million-to-provide-10000-oakland-students-with-tutoring-opportunities-by-2029/articleshow/136926879.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-shafali-verma-shine-with-centuries-as-india-sweep-south-africa-3-0/articleshow/136966253.cms",
+    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-crosses-usd-1-billion-mark-at-worldwide-box-office-ties-with-spider-man-brand-new-day-as-second-fastest-film-to-hit-milestone/articleshow/136963220.cms",
+    "https://timesofindia.indiatimes.com/india/nadda-demands-apology-from-sp-mp-for-anti-modi-slogans/articleshow/136962891.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-script-history-as-abhishek-sooryavanshi-firepower-seals-record-breaking-win-over-sri-lanka/articleshow/136958802.cms",
+    "https://www.bollywoodhungama.com/news/features/siddharth-anand-pens-heartfelt-note-for-anirudh-ravichander-despite-his-exit-from-king-after-composing-they-call-him-king-look-forward-to-a-lot-more-chart-busters/",
+    "https://www.bollywoodhungama.com/news/features/salman-khan-hosted-bigg-boss-20-records-200-crores-watch-hours-becomes-jiohotstars-biggest-entertainment-show-ever/",
+    "https://www.bollywoodhungama.com/news/international/the-angry-birds-movie-3-set-to-release-in-india-on-january-8-2027/",
+    "https://www.bollywoodhungama.com/news/features/exclusive-shah-rukh-khan-was-shy-about-flaunting-his-abs-in-king-song-tu-mil-jaye-choreographers-piyush-bhagat-and-shazia-samji-reveal-how-they-convinced-him-this-guy-ope/",
+    "https://www.bollywoodhungama.com/news/international/karen-gillan-accidentally-broke-jumanji-open-world-co-star-alex-wolffs-rib-during-filming-i-thought-he-was-just-acting/",
+    "https://www.bollywoodhungama.com/news/features/birthday-special-anand-pandit-announces-multi-film-deal-with-vikram-bhatt-to-develop-a-horror-universe-1920-cold-winter-leads-the-slate/",
+    "https://www.bollywoodhungama.com/news/features/exclusive-padmini-kolhapure-on-entering-jewellery-business-wanted-to-do-it-only-when-i-felt-ready-also-looks-back-at-her-career-when-i-was-young-i-said-yes-to-a-lot-of/",
+    "https://www.bollywoodhungama.com/news/features/yeh-rishta-kya-kehlata-hai-fame-pranali-rathod-on-playing-a-schoolgirl-again-in-ishq-sarfira-age-should-never-limit-the-kind-of-characters-you-explore/",
+    "https://www.bollywoodhungama.com/news/international/avengers-doomsday-box-office-india-emerges-as-films-fourth-biggest-market-worldwide/",
+    "https://www.bollywoodhungama.com/news/features/exclusive-shazia-samji-reveals-siddharth-anand-spotted-their-work-in-kartik-aaryans-freddy-piyush-bhagat-recalls-shooting-fighter-song-with-hrithik-roshan-in-freezing-pahalgam/",
+    "https://www.dnaindia.com/bollywood/report-offer-kisne-ki-hai-rakesh-bedi-destroys-naseeruddin-shah-over-dhurandhar-remarks-3225888",
+    "https://www.dnaindia.com/television/report-bigg-boss-20-finalists-fees-revealed-despite-winning-salman-khan-s-show-yung-dsa-earn-less-than-scoutop-qazi-toqueer-s-amount-will-shock-you-3225878",
+    "https://www.dnaindia.com/television/report-viral-video-bigg-boss-20-winner-yung-dsa-gets-grand-welcome-qazi-touqeer-fans-bashes-rapper-bheek-mein-mili-trophy-salman-khan-gullu-scoutop-3225871",
+    "https://www.dnaindia.com/bollywood/report-golmaal-5-go-go-golmaal-song-rides-high-on-nostalgia-ajay-devgn-arshad-sharman-tusshar-recreate-iconic-steps-netizens-react-3225867",
+    "https://www.dnaindia.com/bollywood/report-pakistani-actress-sanam-saeed-blasts-dhurandhar-calls-ranveer-singh-s-blockbuster-agenda-against-pakistan-we-should-have-self-respect-3225864",
+    "https://www.dnaindia.com/bollywood/report-ahaan-panday-aneet-padda-mohit-suri-to-recreate-saiyaara-magic-yrf-film-to-release-on-christmas-2027-3225860",
+    "https://www.dnaindia.com/bollywood/report-love-war-pralay-samuk-shakti-shalini-golmaal-5-tumbbad-2-10-most-awaited-bollywood-films-of-2027-3225855",
+    "https://www.dnaindia.com/bollywood/report-balaji-telefilms-firing-case-main-shooter-himanshu-arrested-in-guwahati-3225848",
+    "https://www.dnaindia.com/bollywood/report-naseeruddin-shah-says-he-would-kick-the-guy-offering-him-dhurandhar-netizens-call-him-gulfaam-hassan-in-real-life-3225846",
+    "https://www.dnaindia.com/entertainment/report-g2-adivi-sesh-returns-as-agent-gopi-for-stylish-action-packed-spy-thriller-wamiqa-gabbi-and-emraan-hashmi-join-him-3225843",
+    "https://www.dnaindia.com/bollywood/report-seema-pahwa-issues-apology-after-backlash-over-feminism-remarks-never-too-late-to-learn-3225842",
+    "https://www.koimoi.com/box-office/werwulf-worldwide-box-office-heres-how-much-it-needs-to-beat-obsession-become-2026s-biggest-horror-hit/",
+    "https://www.koimoi.com/box-office/mr-irrelevant-worldwide-box-office-can-david-corenswets-sports-biography-outgross-his-dcu-hit-superman/",
+    "https://www.koimoi.com/box-office/jumanji-open-world-north-america-box-office-can-it-break-into-the-top-5-biggest-domestic-debuts-of-2026/",
+    "https://www.koimoi.com/box-office/box-office-russo-brothers-make-history-in-india-hit-the-1000-crore-net-milestone/",
+    "https://www.koimoi.com/box-office/ramayana-hindi-box-office-day-47-hits-the-850-crore-milestone-to-wrap-up-as-3rd-highest-grossing-hindi-film/",
+    "https://www.koimoi.com/box-office/idupu-kayitham-box-office-collection-day-11-holds-strong-on-2nd-monday-beats-nari-nari-naduma-murari/",
+    "https://www.koimoi.com/box-office/king-worldwide-box-office-advance-booking-shah-rukh-khan-has-already-delivered-4th-biggest-opener-of-2026-axing-border-2/",
+    "https://www.koimoi.com/box-office/box-office-can-mamitha-baiju-hit-the-1000-crore-worldwide-milestone-in-2026/",
+    "https://www.koimoi.com/box-office/eetha-worldwide-box-office-2nd-highest-7th-highest-grosser-for-laxman-utekar-shraddha-kapoors-career-6th-highest-for-maddock-films-post-covid/",
+    "https://www.koimoi.com/box-office/king-north-america-box-office-advance-booking-day-1-shah-rukh-khan-surpasses-opening-day-pre-sales-of-all-his-post-covid-releases-in-usa/",
+    "https://www.koimoi.com/box-office/ebenezer-box-office-johnny-depps-film-finally-outgrosses-avengers-endgame-encore-worldwide/",
+    "https://www.koimoi.com/box-office/dada-box-office-day-1-advance-booking-2-days-to-go-trails-veera-simha-reddy-by-88/",
+    "https://www.koimoi.com/box-office/eetha-box-office-day-18-shraddha-kapoor-surpasses-crew-gangubai-kathiawadi-as-6th-most-profitable-female-led-film-post-covid/",
+    "https://www.koimoi.com/box-office/athimanoharam-box-office-day-1-advance-booking-2-days-to-go-already-at-57-of-thudarums-opening-day-collection/",
+    "https://www.koimoi.com/box-office/avengers-doomsday-worldwide-box-office-how-soon-can-it-break-into-the-years-top-5/",
+    "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-6-advance-booking-prediction-another-double-digit-day-but-10th-spot-on-biggest-1st-tuesday-list-is-tricky/",
+    "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/scorecard/e-237265?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
+    "https://www.bbc.co.uk/iplayer/episode/m0035mky?at_mid=oPm8nUeBBY&at_campaign=Chris_Rea_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035mky&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Chris_Rea_at_the_BBC&at_bbc_team=BBC",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/new-world-record-for-india-keralas-sajana-sajeevan-creates-cricket-history-with-nine-maiden-overs/articleshow/137000174.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-thinking-about-breaking-vaibhav-sooryavanshis-record-fraser-mcgurk-after-fastest-bbl-ton/articleshow/136987509.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/news/if-we-demand-something-we-will-be-sidelined-pakistani-cricketers-unhappy-as-overseas-players-land-multi-million-dollar-psl-deals/articleshow/136991341.cms",
+    "https://timesofindia.indiatimes.com/sports/international-sports/caitlin-clark-joined-a-100-million-nwsl-expansion-pursuit-as-the-indiana-fever-star-explored-a-future-beyond-the-basketball-court/articleshow/136957945.cms",
+    "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-success-story-has-a-humble-family-chapter-their-dad-once-took-a-second-job-for-christmas/articleshow/136970034.cms",
+    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/finest-hitter-of-the-cricket-ball-aakash-chopra-explains-why-abhishek-sharma-is-more-dangerous-than-vaibhav-sooryavanshi/articleshow/136989198.cms",
+    "https://www.bollywoodhungama.com/news/features/koffee-with-karan-season-9-samay-raina-takes-a-dig-at-malaika-aroras-stand-up-comedy-says-bohat-ganda-tha-yaar-woh/",
+    "https://www.bollywoodhungama.com/news/features/koffee-with-karan-season-9-karan-johar-warns-carryminati-of-legal-action-if-youtuber-makes-fun-of-effeminate-men-i-will-take-him-back-to-court/",
+    "https://www.bollywoodhungama.com/news/parties-and-events/photos-trisha-krishnan-snapped-with-raja-krishna-menon-in-bandra/",
+    "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-to-take-india-by-storm-with-18000-shows-across-5500-screens/",
+    "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-1-advance-booking-surge-shah-rukh-khan-starrer-crosses-7-50-lakh-tickets-hits-rs-23-52-crores-before-release/",
+    "https://www.bollywoodhungama.com/news/features/exclusive-tu-mil-jaaye-choreographers-piyush-bhagat-and-shazia-samji-reveal-what-made-them-nervous-about-directing-shah-rukh-khan-in-king-song/",
+    "https://www.bollywoodhungama.com/news/features/exclusive-vishal-ramchandani-reflects-on-excel-entertainments-25-years-its-been-an-incredibly-exciting-year-for-excel/",
+    "https://www.bollywoodhungama.com/news/features/akanksha-sharma-wraps-up-shoot-for-upcoming-amazon-project-with-pratik-gandhi-divyenndu-and-abhishek-banerjee/",
+    "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-to-be-salman-khans-first-a-rated-film-since-wanted-insiders-promise-og-salman-khan-experience/",
+    "https://www.bollywoodhungama.com/news/features/rahul-bhatt-shares-rare-picture-with-brother-in-law-ranbir-kapoor-honesty-from-the-heart-to-the-heart/",
+    "https://www.dnaindia.com/entertainment/report-balaji-telefilms-firing-shooter-s-brother-held-for-helping-plan-attack-remanded-till-december-28-3225924",
+    "https://www.dnaindia.com/entertainment/report-malayalam-actor-sreenath-bhasi-reportedly-tests-positive-for-cocaine-after-kochi-accident-3225923",
+    "https://www.dnaindia.com/entertainment/report-asansol-mine-tragedy-survivor-recalls-blast-that-tossed-him-into-air-coal-dust-storm-that-scorched-him-3225919",
+    "https://www.dnaindia.com/bollywood/report-kabhi-toh-control-karo-udit-narayan-kisses-pakistani-actress-at-london-event-faces-social-media-trolling-3225917",
+    "https://www.dnaindia.com/bollywood/report-dhurandhar-row-sandeep-reddy-vanga-targets-attention-seeking-actors-after-naseeruddin-shah-s-remarks-3225908",
+    "https://www.dnaindia.com/television/report-bigg-boss-20-winner-yung-dsa-hits-back-at-claims-that-political-links-helped-him-win-3225906",
+    "https://www.dnaindia.com/bollywood/report-king-trade-experts-predict-blockbuster-opening-for-shah-rukh-khan-film-srk-movie-is-an-event-suhana-khan-abhishek-bachchan-anil-kapoor-deepika-padukone-rani-mukerji-siddharth-anand-jawan-pathaan-3225903",
+    "https://www.dnaindia.com/television/report-they-are-harassing-me-anjali-arora-s-sister-in-law-accuses-actress-of-assault-watch-3225901",
+    "https://www.dnaindia.com/bollywood/report-row-over-nasiruddin-shah-s-remarks-on-dhurandhar-director-escalates-film-bodies-demand-unconditional-apology-from-veteran-actor-3225898",
+    "https://www.dnaindia.com/entertainment/report-dirty-harry-star-clint-eastwood-dies-at-96-oscar-winning-director-passes-away-in-carmel-3225895",
+    "https://www.koimoi.com/box-office/eetha-box-office-day-20-only-12-lakh-away-from-surpassing-stree-shraddha-kapoor-all-set-to-enter-top-5-films-of-her-career-on-3rd-thursday/",
+    "https://www.koimoi.com/box-office/king-box-office-day-1-advance-booking-final-shah-rukh-khan-beats-awarapan-2-as-6th-biggest-opener-of-2026-even-before-fdfs-finishes-as-3rd-best-pre-sales/",
+    "https://www.koimoi.com/hollywood-news/the-legend-of-zelda-movie-cast-salaries-is-princess-zelda-taking-home-a-bigger-paycheck-than-link/",
+    "https://www.koimoi.com/box-office/king-north-america-box-office-advance-sales-final-shah-rukh-khan-already-delivers-9th-biggest-all-time-bollywood-opener-in-the-usa-with-pre-sales/",
+    "https://www.koimoi.com/television/emily-in-paris-cast-salaries-lily-collins-allegedly-earns-more-than-one-of-her-on-screen-lovers-who-earned-how-much/",
+    "https://www.koimoi.com/box-office/jumanji-open-world-north-america-box-office-dwayne-johnsons-threequel-eyes-50m-debut-but-faces-a-major-drop-from-the-next-level/",
+    "https://www.koimoi.com/box-office/hexed-worldwide-box-office-less-than-3m-away-from-beating-godzilla-minus-zero/",
+    "https://www.koimoi.com/box-office/box-office-2026-witnesses-post-covid-history-in-north-america-thanks-to-a-major-boost-from-dunesday/",
+    "https://www.koimoi.com/box-office/the-hunger-games-sunrise-on-the-reaping-worldwide-box-office-set-to-surpass-tom-cruises-mission-impossible-the-final-reckoning/",
+    "https://www.koimoi.com/box-office/kaaka-north-america-box-office-24-days-to-go-chiranjeevis-film-sells-3000-tickets-off-to-an-impressive-start/",
+    "https://www.koimoi.com/box-office/king-advance-booking-no-imax-no-solo-window-pure-2d-muscle-shah-rukh-khans-star-power-rewrites-the-box-office-rulebook/",
+    "https://www.koimoi.com/box-office/box-office-laxman-utekar-crosses-the-1200-crore-mark-worldwide-in-his-bollywood-career-with-eetha/",
+    "https://www.koimoi.com/box-office/maatrubhumi-worldwide-box-office-records-an-undesirable-feat-among-post-covid-december-first-week-releases/",
+    "https://www.koimoi.com/hollywood-news/5-most-expensive-mcu-superhero-suits-their-real-life-price-tags-that-could-make-even-tony-stark-think-twice/",
+    "https://www.koimoi.com/box-office/box-office-can-mohanlal-reach-300-crore-worldwide-milestone-for-the-second-consecutive-year/",
+    "https://www.koimoi.com/bollywood-movies/music-reviews/king-music-review-emiway-bantai-crowns-sheher-ka-raja-shah-rukh-khan-as-sonu-nigam-arijit-singh-ed-sheeran-diljit-dosanjh-roll-out-a-royal-musical-red-carpet/",
+    "https://www.koimoi.com/box-office/dhanush-box-office-report-card-2026-endures-a-highly-disappointing-year-with-a-0-success-rate/",
+    "https://www.koimoi.com/box-office/avengers-doomsday-china-box-office-mcu-epic-set-to-fall-nearly-73-short-of-avengers-endgames-lifetime-haul/",
+    "https://www.koimoi.com/box-office/dada-box-office-day-1-advance-booking-1-day-to-go-beats-bhagavanth-kesaris-final-pre-sales-targets-nandamuri-balakrishnas-5th-biggest-opening/",
+    "https://www.koimoi.com/box-office/hail-mary-worldwide-box-office-to-wrap-up-as-kunchacko-bobans-4th-highest-grosser-post-covid/",
+    "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/scorecard/e-243257?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cm933pzqd43vo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
+    "https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&at_campaign=Love_Naturally&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033h1s&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Love_Naturally&at_bbc_team=BBC"
   ],
   "processed_clusters": {
     "b030aae9a4511958": {
@@ -1531,6 +1735,787 @@
     },
     "b682ee14a2aaba2d": {
       "at": "2026-12-20T07:34:10+05:30",
+      "action": "skipped_single_source"
+    },
+    "3baccf97a558a4de": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "6a3e963ac6c34800": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "c971552c3f523724": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "7519182931af29b3": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "bf5d9b2f5e691917": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "fc6e116934c0fc3f": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "3dbad4078df46b89": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "3df7af5ee4f76ad4": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "3d74ec7e14a3af28": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "535922a68948aac2": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "38ad0dab4e6dda0a": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "06c0410f21ebf7db": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "01bec254d1b76edf": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "4039158e9a9f3d01": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "c1ec11ae6042297f": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "8f501e0c93f05801": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "51e0e6e184e9ec2a": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "55cef3a49be445e7": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "ada3700391d36d95": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "b4b7432a1539d63e": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "28b916d6609e2223": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "f0dcd98bbc7fa317": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "b6397077bfaa55ed": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "1dca7ff29cffc3a7": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "ecf20bc609f30076": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "94d3d4660e7dd049": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "ce581a5e59ad2c50": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "29e75d3c1e988015": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "823a4f6bdbb50c97": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "4678c371f6777863": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "454aac068f907cf6": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "be925adada2899a6": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "99b4a2e1ef44e3d4": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "8e937215f2e4f159": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "4c38dd0321145374": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "320aa390beed20f1": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "a3183457cf0482f6": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "356e59ced358622c": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "7828cc2be9390406": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "ea3fe1f91fff6ef5": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "9b46edbe8107c4b7": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "d67432f252b47ef0": {
+      "at": "2026-12-21T07:57:18+05:30",
+      "action": "skipped_single_source"
+    },
+    "8b91c8668beafd9d": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "held_needs_draft",
+      "slug": "badshah-apologises-to-northeast-indians-for-facing-racial"
+    },
+    "f81cce53cc073895": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "3b34541a62b37029": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "9f3aa8fbd2df9fa5": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "03d5c23fa5309afe": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "c647713689e0ec42": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "2064a56ac42ac7af": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "cd591d44f831a10e": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "925d4197d51d035a": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "f97f2464f5a33386": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "ce4fe1b90f833b60": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "aa2d404124e0a74a": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "9b798fafae97a92f": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "398a365afc2c3f95": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "73058b678897705c": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "280df4cdf44a7670": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "d16eadc258ef463f": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "held_high_risk"
+    },
+    "1360485c47e1d1d2": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "1f2b09ad7acba89f": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "6cff46ae69a8d997": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "6c9fe818d2472e46": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "b13ca168b47318dc": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "830fa7568af5ad5e": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "6a45cbc0ab4fabde": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "e3cddc0dde4dddf6": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "3ab9589ec6180054": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "625c152ed3f10f62": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "bdd0a89c6c5af3f0": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "5441bc06ecabbc6c": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "6c89516f6ea2f608": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "dd1b275fd746fa2d": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "e5b87b5e0a983244": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "da06e2610a6bfc12": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "6aada5fc053896ea": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "f830888b4eaf0475": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "e944d2cd1f091be3": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "5da93bf705c04201": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "a14fd229122d2fbd": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "cac9642470db6b8d": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "26ec7b32986582cd": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "663ae33dbee0d0ef": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "4313cd44b4b37191": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "02ec763e82eb7304": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "d6ec63518430a1a0": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "988342926ce817ec": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "0826122434e875ea": {
+      "at": "2026-12-22T07:49:54+05:30",
+      "action": "skipped_single_source"
+    },
+    "31581efef405e5b8": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "cea194edf9b840fd": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "ca3138816634234b": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "b27d499b9c53661a": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "66f09b3f3a8f007c": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "83d3b939aca5dd9e": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "3aeb56ef9c4df54f": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "2ac5e518ad27a543": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "cba6fd71901f7b5d": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "9f581ec468fff168": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "6e1d0f5136c22aff": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "24772c50a8379b98": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "b3d5ecd06b5243b3": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "9c07d91007744ea4": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "a55a83d7b0cb42ee": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "a8ada583dce9b86b": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "469b9edadbaf65a4": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "eaa0805c63d9bab8": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "48c4ef2ba7a5ea42": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "98e6222b5178af89": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "8d6c376415ea6bde": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "613958f843a72b19": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "a256a0174c3285d3": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "held_high_risk"
+    },
+    "ace6d883e94dc43f": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "19d9b8f346be495c": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "f860a49306515c7c": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "held_high_risk"
+    },
+    "755881d7c8695091": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "484767135becd64c": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "28320aa1078c52ad": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "edd77acc35769ba0": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "bd3530df97153e7e": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "c54b28ed5bd928d0": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "934ddb303111983f": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "9eb3996676947391": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "f73cb9357901500e": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "5fc578a029a41c62": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "b2e8b3403872d54a": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "8367ea15f1c62975": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "8ee1d984dbd8f3b2": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "5b1dde556c3e0596": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "5752e2928c83d967": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "242ef3dcb3643c24": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "c3030e4d048a9ca4": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "bcfdbfc40328c73b": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "dd4b63dacbb78157": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "8605feda56ac7780": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "cefae68a38aee0e2": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "d08789f21da5d8b3": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "3c51d21c43573042": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "e56b51b53db54afc": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "b9d4f33a8f75e50b": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "113de15fcaa3023b": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "347724958801b39b": {
+      "at": "2026-12-23T07:48:48+05:30",
+      "action": "skipped_single_source"
+    },
+    "0a89696c527d3b41": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "7b5efaae52eead02": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "e1b5d2293046e711": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "34e073bb488b03e5": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "b8fd3075a03646a5": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "75f5c93421c5e413": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "353f1521d451179b": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "ddbf4ef5ee90fa60": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "51f604fe445e09e8": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "fa405928c5594696": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "d0132210a9cbd9d4": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "ac3863e2ef6b0748": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "07f8c81f58b3d107": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "f54b54d5d0b6541d": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "cb91afcf8050d285": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "459813a11b1b0c6f": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "18c895e07732e9fd": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "9c336f42b698552d": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "95706fdcd50ca4c9": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "held_high_risk"
+    },
+    "a08f790a39418e81": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "b5511e56bfbd08a6": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "663bebb849bce0b1": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "6a7c6b0ce8cd4584": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "747b914c90b3b602": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "a826e9169774f9ff": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "held_high_risk"
+    },
+    "e42f15cad8c9d6f9": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "held_high_risk"
+    },
+    "abdb2f2a723f8cdd": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "92634cdfe5274c9b": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "19c2117ad4fe2705": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "f9ed38343ec8b930": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "0fac46fe215396ed": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "925e0203f35eb8f1": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "98e5e528c2380c8c": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "213ab0c1f2d4b24a": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "b13a1a83804e3ccf": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "f7653bdcaba694ca": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "93ad017f3eb3b4f3": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "ca224d47622e0855": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "e53cb59e1d4da8ef": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "d09e581e6fe30a0f": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "428f0c9591197e42": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "5cb6df40730cb905": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "8f82ab72a032561e": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "7f13dd858dfdbada": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "ac93592575f018b0": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "e45920f2aa4ed8e2": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "8cab85e83e76d527": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "55f3b9653d0389dd": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "0bf7f5996d815e6a": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "0cda99774e05c48f": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "b90733fcb48399e5": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "87d7c2ba0a6d4e2c": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "08949f7fd21078b4": {
+      "at": "2026-12-24T07:50:52+05:30",
+      "action": "skipped_single_source"
+    },
+    "5b96dfed60b72b9f": {
+      "at": "2026-12-24T07:50:52+05:30",
       "action": "skipped_single_source"
     }
   },
