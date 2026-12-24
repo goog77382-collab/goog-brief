@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-23T07:48:48+05:30",
+  "run_at": "2026-12-24T07:50:52+05:30",
   "dry_run": false,
   "fetched": 129,
-  "unseen": 55,
-  "clusters": 54,
+  "unseen": 56,
+  "clusters": 55,
   "actions": [
     {
-      "fingerprint": "31581efef405e5b8",
+      "fingerprint": "0a89696c527d3b41",
       "section": "entertainment",
-      "headline": "Hollywood legend Clint Eastwood passes away at 96",
+      "headline": "New world record for India! Kerala’s Sajana creates history with maiden overs",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -16,9 +16,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "cea194edf9b840fd",
+      "fingerprint": "7b5efaae52eead02",
       "section": "entertainment",
-      "headline": "'Brook should show a bit of common sense': 86-yo Boycott slams England batter",
+      "headline": "'Was thinking about breaking Sooryavanshi's record': JFM after fastest BBL ton",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -26,9 +26,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ca3138816634234b",
+      "fingerprint": "e1b5d2293046e711",
       "section": "entertainment",
-      "headline": "‘Always a pleasure to watch Sooryavanshi’: Abhishek opens up on explosive partnership",
+      "headline": "'We'll be sidelined': Pakistani players unhappy as foreigners land big PSL deals",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -36,9 +36,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "b27d499b9c53661a",
+      "fingerprint": "34e073bb488b03e5",
       "section": "entertainment",
-      "headline": "Stephen Curry and Ayesha Curry invest $25 million to support 10,000 Oakland students",
+      "headline": "Caitlin Clark joins $100 million NWSL expansion pursuit beyond basketball",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -46,9 +46,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "66f09b3f3a8f007c",
+      "fingerprint": "b8fd3075a03646a5",
       "section": "entertainment",
-      "headline": "Mandhana, Shafali shine with centuries as India sweep South Africa 3-0",
+      "headline": "Travis and Jason Kelce’s $100 million success: Their dad’s Christmas sacrifice",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -56,9 +56,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "83d3b939aca5dd9e",
+      "fingerprint": "75f5c93421c5e413",
       "section": "entertainment",
-      "headline": "'Avengers: Doomsday' hits USD 1 billion mark worldwide",
+      "headline": "‘Finest hitter’: Ex-India batter on why Abhishek is more dangerous than Sooryavanshi",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -66,29 +66,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "3aeb56ef9c4df54f",
-      "section": "sports",
-      "headline": "Nadda demands apology from SP MP for anti-Modi slogans",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "2ac5e518ad27a543",
-      "section": "entertainment",
-      "headline": "India script history as Abhishek, Sooryavanshi firepower seals record-breaking win",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "cba6fd71901f7b5d",
-      "section": "entertainment",
-      "headline": "Siddharth Anand pens heartfelt note for Anirudh Ravichander despite his exit from King after composing ‘They Call Him King’: “Look forward to a lot more chart busters”",
+      "fingerprint": "353f1521d451179b",
+      "section": "gen-z",
+      "headline": "Koffee With Karan Season 9: Samay Raina takes a dig at Malaika Arora’s stand-up comedy; says, “Bohat ganda tha yaar woh”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -96,9 +76,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "9f581ec468fff168",
+      "fingerprint": "ddbf4ef5ee90fa60",
       "section": "entertainment",
-      "headline": "Salman Khan hosted Bigg Boss 20 records 200 crores watch hours, becomes JioHotstar’s biggest entertainment show ever",
+      "headline": "Koffee With Karan Season 9: Karan Johar warns CarryMinati of legal action if YouTuber makes fun of effeminate men: “I will take him back to court”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -106,9 +86,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "6e1d0f5136c22aff",
+      "fingerprint": "51f604fe445e09e8",
       "section": "entertainment",
-      "headline": "The Angry Birds Movie 3 postponed in India; to release on January 8, 2027",
+      "headline": "Photos: Trisha Krishnan snapped with Raja Krishna Menon in Bandra",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -116,9 +96,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "24772c50a8379b98",
+      "fingerprint": "fa405928c5594696",
       "section": "entertainment",
-      "headline": "EXCLUSIVE: Shah Rukh Khan was shy about flaunting his abs in King song ‘Tu Mil Jaye’; choreographers Piyush Bhagat and Shazia Samji reveal how they convinced him: “This guy opening his shirt, it’s unbelievable”",
+      "headline": "EXCLUSIVE: Shah Rukh Khan’s King to take India by storm with 18,000+ shows across 5,500 screens",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -126,9 +106,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "b3d5ecd06b5243b3",
+      "fingerprint": "d0132210a9cbd9d4",
       "section": "entertainment",
-      "headline": "Karen Gillan accidentally broke Jumanji: Open World co-star Alex Wolff’s rib during filming: “I thought he was just acting”",
+      "headline": "King Day 1 advance booking SURGE: Shah Rukh Khan starrer crosses 7.50 lakh tickets, hits Rs. 23.52 crores before release",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -136,9 +116,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "9c07d91007744ea4",
+      "fingerprint": "ac3863e2ef6b0748",
       "section": "entertainment",
-      "headline": "Birthday Special: Anand Pandit announces multi-film deal with Vikram Bhatt to develop a horror universe, 1920 – Cold Winter leads the slate",
+      "headline": "EXCLUSIVE: ‘Tu Mil Jaaye’ choreographers Piyush Bhagat and Shazia Samji reveal what made them nervous about directing Shah Rukh Khan in King song",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -146,9 +126,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "a55a83d7b0cb42ee",
+      "fingerprint": "07f8c81f58b3d107",
       "section": "entertainment",
-      "headline": "EXCLUSIVE: Padmini Kolhapure on entering jewellery business, “Wanted to do it only when I felt ready”; also looks back at her career: “When I was young, I said yes to a lot of films as the industry moved fast”",
+      "headline": "EXCLUSIVE: “It has been a year of significant milestones,” says Vishal Ramchandani as Excel Entertainment completes 25 years",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -156,9 +136,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "a8ada583dce9b86b",
+      "fingerprint": "f54b54d5d0b6541d",
       "section": "entertainment",
-      "headline": "Yeh Rishta Kya Kehlata Hai fame Pranali Rathod on playing a schoolgirl again in Ishq Sarfira: “Age should never limit the kind of characters you explore”",
+      "headline": "Akanksha Sharma wraps up shoot for upcoming Amazon project with Pratik Gandhi, Divyenndu and Abhishek Banerjee",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -166,9 +146,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "469b9edadbaf65a4",
+      "fingerprint": "cb91afcf8050d285",
       "section": "entertainment",
-      "headline": "Avengers: Doomsday Box Office: India Emerges as film’s fourth biggest market worldwide",
+      "headline": "SCOOP: Monster to be Salman Khan’s first A Rated film since Wanted; insiders promise OG Salman Khan experience",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -176,9 +156,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "eaa0805c63d9bab8",
+      "fingerprint": "459813a11b1b0c6f",
       "section": "entertainment",
-      "headline": "EXCLUSIVE: Shazia Samji reveals Siddharth Anand spotted their work in Kartik Aaryan’s Freddy; Piyush Bhagat recalls shooting Fighter song with Hrithik Roshan in freezing Pahalgam",
+      "headline": "Rahul Bhatt shares rare picture with brother-in-law Ranbir Kapoor: “Honesty from the heart to the heart”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -186,9 +166,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "48c4ef2ba7a5ea42",
+      "fingerprint": "18c895e07732e9fd",
       "section": "entertainment",
-      "headline": "'Offer kisne ki hai?': Rakesh Bedi destroys Naseeruddin Shah over Dhurandhar remarks",
+      "headline": "Balaji Telefilms firing: Shooter's brother held for helping plan attack, remanded till December 28",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -196,9 +176,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "98e6222b5178af89",
+      "fingerprint": "9c336f42b698552d",
       "section": "entertainment",
-      "headline": "Bigg Boss 20 finalists' fees revealed: Despite winning Salman Khan's show, Yung DSA earn LESS than ScoutOP, Qazi Toqueer's amount will SHOCK you",
+      "headline": "Malayalam actor Sreenath Bhasi reportedly tests positive for cocaine after Kochi accident",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -206,41 +186,21 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8d6c376415ea6bde",
+      "fingerprint": "95706fdcd50ca4c9",
       "section": "entertainment",
-      "headline": "Viral video: Bigg Boss 20 winner Yung DSA gets grand welcome after show, Qazi Touqeer fans bashes rapper: 'Bheek mein mili trophy'",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "613958f843a72b19",
-      "section": "entertainment",
-      "headline": "Golmaal 5: Go Go Golmaal song rides high on nostalgia, Ajay Devgn, Arshad, Sharman, Tusshar recreate iconic steps, netizens react",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "a256a0174c3285d3",
-      "section": "entertainment",
-      "headline": "Pakistani actress Sanam Saeed BLASTS Dhurandhar, calls Ranveer Singh's blockbuster 'agenda' against Pakistan: 'We should have self-respect'",
+      "headline": "Asansol Mine Tragedy: Survivor recalls blast that tossed him into air, coal dust storm that scorched him",
       "items": 1,
       "publishers": [
         "dnaindia.com"
       ],
       "action": "held_high_risk",
       "detail": "hold term in headline: blast",
-      "inbox_file": "automation/inbox/2026-12-23-pakistani-actress-sanam-saeed-blasts-dhurandhar-calls.md"
+      "inbox_file": "automation/inbox/2026-12-24-asansol-mine-tragedy-survivor-recalls-blast-that-tossed-him.md"
     },
     {
-      "fingerprint": "ace6d883e94dc43f",
-      "section": "gen-z",
-      "headline": "Ahaan Panday, Aneet Padda, Mohit Suri to recreate Saiyaara magic; YRF film to release on Christmas 2027",
+      "fingerprint": "a08f790a39418e81",
+      "section": "entertainment",
+      "headline": "'Kabhi toh control karo': Udit Narayan faces online backlash after kissing Pakistani actress Fiza Ali at London event",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -248,9 +208,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "19d9b8f346be495c",
+      "fingerprint": "b5511e56bfbd08a6",
       "section": "entertainment",
-      "headline": "Love & War, Pralay, Samuk, Shakti Shalini, Golmaal 5, Tumbbad 2: 10 most-awaited Bollywood films of 2027",
+      "headline": "Dhurandhar row: Sandeep Reddy Vanga targets 'attention-seeking actors' after Naseeruddin Shah's remarks",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -258,51 +218,63 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "f860a49306515c7c",
+      "fingerprint": "663bebb849bce0b1",
+      "section": "claims-examined",
+      "headline": "Bigg Boss 20 winner Yung DSA hits back at claims that political links helped him win",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6a7c6b0ce8cd4584",
       "section": "entertainment",
-      "headline": "Balaji Telefilms Firing Case: Main shooting accused Himanshu Pali arrested in Guwahati",
+      "headline": "King: Trade experts predict blockbuster opening for Shah Rukh Khan film, say 'SRK movie is an event'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "747b914c90b3b602",
+      "section": "entertainment",
+      "headline": "'They are harassing me': Anjali Arora's sister-in-law accuses actress of assault; Watch",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "a826e9169774f9ff",
+      "section": "entertainment",
+      "headline": "Row over Nasiruddin Shah's remarks on 'Dhurandhar' director escalates, film bodies demand unconditional apology from veteran actor",
       "items": 1,
       "publishers": [
         "dnaindia.com"
       ],
       "action": "held_high_risk",
-      "detail": "hold term in headline: arrested",
-      "inbox_file": "automation/inbox/2026-12-23-balaji-telefilms-firing-case-main-shooting-accused-himanshu.md"
+      "detail": "hold term in headline: dies",
+      "inbox_file": "automation/inbox/2026-12-24-row-over-nasiruddin-shah-s-remarks-on-dhurandhar-director.md"
     },
     {
-      "fingerprint": "755881d7c8695091",
+      "fingerprint": "e42f15cad8c9d6f9",
       "section": "entertainment",
-      "headline": "Naseeruddin Shah says he would 'kick the guy' offering him Dhurandhar, netizens call him 'Gulfaam Hassan in real life'",
+      "headline": "'Dirty Harry' star Clint Eastwood dies at 96, Oscar-winning director passes away in Carmel",
       "items": 1,
       "publishers": [
         "dnaindia.com"
       ],
-      "action": "skipped_single_source"
+      "action": "held_high_risk",
+      "detail": "hold term in headline: dies",
+      "inbox_file": "automation/inbox/2026-12-24-dirty-harry-star-clint-eastwood-dies-at-96-oscar-winning.md"
     },
     {
-      "fingerprint": "484767135becd64c",
+      "fingerprint": "abdb2f2a723f8cdd",
       "section": "entertainment",
-      "headline": "G2: Adivi Sesh returns as Agent Gopi for stylish action-packed spy thriller, Wamiqa Gabbi and Emraan Hashmi join him",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "28320aa1078c52ad",
-      "section": "entertainment",
-      "headline": "Seema Pahwa issues apology after backlash over feminism remarks: 'Never too late to learn'",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "edd77acc35769ba0",
-      "section": "entertainment",
-      "headline": "Werwulf Worldwide Box Office: Here’s How Much It Needs To Beat Obsession & Become 2026’s Biggest Horror Hit?",
+      "headline": "Eetha Box Office Day 20: Only 12 Lakh Away From Surpassing Stree – Shraddha Kapoor All Set To Enter Top 5 Films Of Her Career On 3rd Thursday!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -310,9 +282,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "bd3530df97153e7e",
+      "fingerprint": "92634cdfe5274c9b",
       "section": "entertainment",
-      "headline": "Mr Irrelevant Worldwide Box Office: Can David Corenswet’s Sports Biography Outgross His DCU Hit, Superman?",
+      "headline": "King Box Office Day 1 Advance Booking (Final): Shah Rukh Khan Beats Awarapan 2 As 6th Biggest Opener Of 2026 Even Before FDFS, Finishes As 3rd Best Pre-Sales!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -320,9 +292,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "c54b28ed5bd928d0",
+      "fingerprint": "19c2117ad4fe2705",
       "section": "entertainment",
-      "headline": "Jumanji: Open World North America Box Office: Can It Break Into The Top 5 Biggest Domestic Debuts Of 2026?",
+      "headline": "The Legend of Zelda Movie Cast Salaries: Is Princess Zelda Taking Home a Bigger Paycheck Than Link?",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -330,9 +302,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "934ddb303111983f",
+      "fingerprint": "f9ed38343ec8b930",
       "section": "entertainment",
-      "headline": "Box Office: Russo Brothers Make History In India, Hit The 1000 Crore Net Milestone!",
+      "headline": "King North America Box Office Advance Sales (Final): Shah Rukh Khan Already Delivers 9th Biggest All-Time Bollywood Opener In The USA With Pre-Sales!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -340,9 +312,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "9eb3996676947391",
+      "fingerprint": "0fac46fe215396ed",
       "section": "entertainment",
-      "headline": "Ramayana Hindi Box Office Day 47: Hits The 850 Crore Milestone, To Wrap Up As 3rd Highest-Grossing Hindi Film",
+      "headline": "Emily in Paris Cast Salaries: Lily Collins Allegedly Earns More Than One of Her On-Screen Lovers –  Who Earned How Much?",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -350,9 +322,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "f73cb9357901500e",
+      "fingerprint": "925e0203f35eb8f1",
       "section": "entertainment",
-      "headline": "Idupu Kayitham Box Office Collection Day 11: Holds Strong On 2nd Monday, Beats Nari Nari Naduma Murari",
+      "headline": "Jumanji: Open World North America Box Office: Dwayne Johnson’s Threequel Eyes $50M Debut, But Faces A Major Drop From The Next Level",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -360,9 +332,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "5fc578a029a41c62",
+      "fingerprint": "98e5e528c2380c8c",
       "section": "entertainment",
-      "headline": "King Worldwide Box Office Advance Booking: Shah Rukh Khan Has Already Delivered The 4th Biggest Opener Of 2026, Axing Border 2!",
+      "headline": "Hexed Worldwide Box Office: Less Than $3M Away From Beating Godzilla Minus Zero",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -370,9 +342,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "b2e8b3403872d54a",
+      "fingerprint": "213ab0c1f2d4b24a",
       "section": "entertainment",
-      "headline": "Box Office: Can Mamitha Baiju Hit The 1000 Crore Worldwide Milestone In 2026?",
+      "headline": "Box Office: 2026 Witnesses Post-COVID History In North America, Thanks To A Major Boost From Dunesday!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -380,9 +352,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8367ea15f1c62975",
+      "fingerprint": "b13a1a83804e3ccf",
       "section": "entertainment",
-      "headline": "Eetha Worldwide Box Office: 2nd Highest & 7th Highest Grosser For Laxman Utekar & Shraddha Kapoor’s Career, 6th Highest For Maddock Films Post-COVID!",
+      "headline": "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Set To Surpass Tom Cruise’s Mission: Impossible – The Final Reckoning!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -390,9 +362,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8ee1d984dbd8f3b2",
+      "fingerprint": "f7653bdcaba694ca",
       "section": "entertainment",
-      "headline": "King North America Box Office Advance Booking Day 1: Shah Rukh Khan Surpasses Opening Day Pre-Sales Of All His Post-COVID Releases In USA!",
+      "headline": "Kaaka North America Box Office (24 Days To Go): Chiranjeevi’s Film Sells 3,000+ Tickets, Off To An Impressive Start!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -400,9 +372,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "5b1dde556c3e0596",
+      "fingerprint": "93ad017f3eb3b4f3",
       "section": "entertainment",
-      "headline": "Ebenezer Box Office: Johnny Depp’s Film Finally Outgrosses Avengers: Endgame Encore Worldwide!",
+      "headline": "King Advance Booking: No IMAX, No Solo Window, Pure 2D Muscle – Shah Rukh Khan’s Star Power Rewrites The Box Office Rulebook!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -410,9 +382,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "5752e2928c83d967",
+      "fingerprint": "ca224d47622e0855",
       "section": "entertainment",
-      "headline": "Dada Box Office Day 1 Advance Booking (2 Days To Go): Trails Veera Simha Reddy By 88%!",
+      "headline": "Box Office: Laxman Utekar Crosses The 1200 Crore Mark Worldwide In His Bollywood Career With Eetha!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -420,9 +392,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "242ef3dcb3643c24",
+      "fingerprint": "e53cb59e1d4da8ef",
       "section": "entertainment",
-      "headline": "Eetha Box Office Day 18: Shraddha Kapoor Surpasses Crew & Gangubai Kathiawadi As 6th Most Profitable Female-Led Film Post-COVID!",
+      "headline": "Maatrubhumi Worldwide Box Office: Records An Undesirable Feat Among Post-COVID December First-Week Releases",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -430,9 +402,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "c3030e4d048a9ca4",
+      "fingerprint": "d09e581e6fe30a0f",
       "section": "entertainment",
-      "headline": "Athimanoharam Box Office Day 1 Advance Booking (2 Days To Go): Already At 57% Of Thudarum’s Opening Day Collection!",
+      "headline": "5 Most Expensive MCU Superhero Suits & Their Real-Life Price Tags That Could Make Even Tony Stark Think Twice!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -440,9 +412,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "bcfdbfc40328c73b",
+      "fingerprint": "428f0c9591197e42",
       "section": "entertainment",
-      "headline": "Avengers: Doomsday Worldwide Box Office: How Soon Can It Break Into The Year’s Top 5?",
+      "headline": "Box Office: Can Mohanlal Reach 300 Crore Worldwide Milestone For The Second Consecutive Year?",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -450,9 +422,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "dd4b63dacbb78157",
+      "fingerprint": "5cb6df40730cb905",
       "section": "entertainment",
-      "headline": "Avengers: Doomsday India Box Office Day 6 Advance Booking & Prediction: Another Double-Digit Day, But 10th Spot On Biggest 1st Tuesday List Is Tricky!",
+      "headline": "King Music Review: Emiway Bantai Crowns ‘Sheher Ka Raja’ Shah Rukh Khan As Sonu Nigam, Arijit Singh, Ed Sheeran & Diljit Dosanjh Roll Out A Royal Musical Red Carpet!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -460,9 +432,49 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8605feda56ac7780",
+      "fingerprint": "8f82ab72a032561e",
       "section": "entertainment",
-      "headline": "With Smith set to return, what are England's options?",
+      "headline": "Dhanush Box Office Report Card 2026: Endures A Highly Disappointing Year With A 0% Success Rate!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "7f13dd858dfdbada",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday China Box Office: MCU Epic Set To Fall Nearly 73% Short Of Avengers: Endgame’s Lifetime Haul!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ac93592575f018b0",
+      "section": "entertainment",
+      "headline": "Dada Box Office Day 1 Advance Booking (1 Day To Go): Beats Bhagavanth Kesari’s Final Pre-Sales, Targets Nandamuri Balakrishna’s 5th Biggest Opening",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "e45920f2aa4ed8e2",
+      "section": "entertainment",
+      "headline": "Hail Mary Worldwide Box Office: To Wrap Up As Kunchacko Boban’s 4th Highest-Grosser Post-COVID",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "8cab85e83e76d527",
+      "section": "entertainment",
+      "headline": "Robinson ranked best bowler in world - two years after nearly retiring",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -470,9 +482,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "cefae68a38aee0e2",
+      "fingerprint": "55f3b9653d0389dd",
       "section": "entertainment",
-      "headline": "Catchin' Sachin - predicting when Root might break run-scoring record",
+      "headline": "Carse avoids further sanction after regulator reprimand",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -480,29 +492,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "d08789f21da5d8b3",
-      "section": "entertainment",
-      "headline": "Fraser-McGurk hits fastest BBL century off 32 balls",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "3c51d21c43573042",
-      "section": "entertainment",
-      "headline": "Lyon overlooked again as Australia call up Murphy",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "e56b51b53db54afc",
+      "fingerprint": "0bf7f5996d815e6a",
       "section": "sports",
-      "headline": "Who averages the most runs per Test in men's cricket?",
+      "headline": "Strikers beat Thunder by four wickets - Big Bash scorecard",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -510,19 +502,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "b9d4f33a8f75e50b",
-      "section": "sports",
-      "headline": "India race to victory against Sri Lanka - first T20 scorecard",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "113de15fcaa3023b",
+      "fingerprint": "0cda99774e05c48f",
       "section": "entertainment",
-      "headline": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
+      "headline": "Lancashire sign England Lions paceman Finch",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -530,9 +512,39 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "347724958801b39b",
+      "fingerprint": "b90733fcb48399e5",
       "section": "entertainment",
-      "headline": "Celebrating Chris Rea and his greatest hits",
+      "headline": "Sussex sign New Zealand seamer Randell",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "87d7c2ba0a6d4e2c",
+      "section": "entertainment",
+      "headline": "Jansen returns to Gloucestershire for 2027",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "08949f7fd21078b4",
+      "section": "entertainment",
+      "headline": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5b96dfed60b72b9f",
+      "section": "entertainment",
+      "headline": "A Richard Curtis rom-com played out in the animal kingdom",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
