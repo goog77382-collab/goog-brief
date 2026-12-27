@@ -1,24 +1,27 @@
 {
-  "run_at": "2026-12-26T07:45:01+05:30",
+  "run_at": "2026-12-27T07:44:44+05:30",
   "dry_run": false,
   "fetched": 127,
-  "unseen": 38,
-  "clusters": 35,
+  "unseen": 53,
+  "clusters": 50,
   "actions": [
     {
-      "fingerprint": "5832bf5699561f4e",
+      "fingerprint": "754ebc45f921fcc4",
       "section": "entertainment",
-      "headline": "King Box Office Day 2, 8:30 PM Update: Shah Rukh Khan starrer crosses Rs. 41 crores on Christmas; evening occupancy jumps to 54.6%",
+      "headline": "Box Office Estimate Day 3: King collects Rs. 35 crores on Saturday; Shah Rukh Khan starrer hits Rs. 100 crore in 3 days",
       "items": 3,
       "publishers": [
-        "bollywoodhungama.com"
+        "bollywoodhungama.com",
+        "koimoi.com"
       ],
-      "action": "skipped_single_source"
+      "action": "published",
+      "slug": "box-office-estimate-day-3-king-collects-rs-35-crores-on",
+      "path": "content/entertainment/box-office-estimate-day-3-king-collects-rs-35-crores-on.md"
     },
     {
-      "fingerprint": "43381fff86162535",
+      "fingerprint": "85240f29db9ec07c",
       "section": "entertainment",
-      "headline": "US warship spotted off Cuba, aerial tanker movements detected: Report",
+      "headline": "World Rapid C'ship: Erigaisi, Pragg in contention; Vaishali, Vantika impress",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -26,9 +29,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "865e72a435d4b249",
+      "fingerprint": "0b259a13ced7a3a1",
       "section": "sports",
-      "headline": "8 wickets! Maharashtra's Shraddha scripts cricket history with record-breaking spell",
+      "headline": "Shafali Verma shines as India defeat South Africa by five wickets in opening T20I",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -36,9 +39,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "32d6e8f132f7604e",
+      "fingerprint": "d13baa9ab3909f1a",
       "section": "entertainment",
-      "headline": "Ted Grossman passes away at 95; 'Jaws' actor and Roy Scheider's stunt double",
+      "headline": "US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -46,21 +49,21 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "facd4fb7eb47aee1",
+      "fingerprint": "58246d08de0f6874",
       "section": "entertainment",
-      "headline": "Pak keeper who fled to London mid-series due to death threats announces retirement",
+      "headline": "US couple arrested in Jaipur for filming obscene videos of children",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
       ],
       "action": "held_high_risk",
-      "detail": "hold term in headline: death",
-      "inbox_file": "automation/inbox/2026-12-26-pak-keeper-who-fled-to-london-mid-series-due-to-death.md"
+      "detail": "hold term in headline: arrested",
+      "inbox_file": "automation/inbox/2026-12-27-us-couple-arrested-in-jaipur-for-filming-obscene-videos-of.md"
     },
     {
-      "fingerprint": "deb29f1187df1104",
+      "fingerprint": "2e1afbad16c96dd3",
       "section": "entertainment",
-      "headline": "What is Boxing Day Test? History, Christmas connection & matches this year",
+      "headline": "Kothari scripts history, becomes only 2nd Indian to complete billiards Grand Slam",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -68,281 +71,433 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "cf07081342ebb8f1",
-      "section": "entertainment",
-      "headline": "King Worldwide Box Office: Shah Rukh Khan starrer grosses Rs. 150 crores in just 2 days",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "8dedaf80b304e33a",
-      "section": "entertainment",
-      "headline": "Photos: Shanaya Kapoor, Kiran Rao and others snapped at Zoya Akhtar’s house for Christmas party",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "e968796a9624e058",
-      "section": "entertainment",
-      "headline": "Shah Rukh Khan leads Indian actors in TV advertising visibility, ahead of Ranbir Kapoor and Amitabh Bachchan",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "ec2a3f3e4886e2a5",
-      "section": "entertainment",
-      "headline": "KING Box Office: Shah Rukh Khan starrer delivers a massive global opening, emerges as 2026’s biggest non-holiday Hindi opener",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "9743660d6d8f8827",
-      "section": "entertainment",
-      "headline": "Sambarala Yeti Gattu first song ‘O Rani’ out: Sai Durgha Tej and Aishwarya Lekshmi star in romantic track",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "08ac694018d3b420",
-      "section": "entertainment",
-      "headline": "Abhay Verma calls Shah Rukh Khan his “Guru” in heartfelt post a day after King releases: “It all feels like a dream”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "8b9db1c7d346f034",
-      "section": "entertainment",
-      "headline": "Dalip Tahil takes sarcastic dig at Naseeruddin Shah over Dhurandhar row; says, “I think this is a passing phase”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "c40acd22102b75da",
+      "fingerprint": "535e2e4c13e57865",
       "section": "sports",
-      "headline": "'Two-finger salute': Naseeruddin Shah hits back at film bodies demanding apology over Dhurandhar remarks",
+      "headline": "Richa Ghosh scripts history, becomes second-youngest Indian to play 100 T20Is",
       "items": 1,
       "publishers": [
-        "dnaindia.com"
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "7434fdac66020602",
+      "section": "entertainment",
+      "headline": "'Removed the sequence that caused concern': Shah Rukh Khan on 'King' Durga Puja scene",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5f84943156bd008a",
+      "section": "entertainment",
+      "headline": "John Cena's potential WWE announcement ahead of 2027 return",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "78ed3c3744208695",
+      "section": "entertainment",
+      "headline": "NFL playoff picture 2026: Bills, Bears, Jaguars, Panthers and Lions secure spots",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "adcbf0d72a68b3b2",
+      "section": "entertainment",
+      "headline": "A Christmas gift! Leeds' comical own goal hands Aston Villa a win in EPL – Watch",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "00bd7e95bf0734da",
+      "section": "sports",
+      "headline": "Meghalaya mine blast: 'Many still trapped' after ten bodies recovered",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
       ],
       "action": "held_high_risk",
       "detail": "hold term in headline: dies",
-      "inbox_file": "automation/inbox/2026-12-26-two-finger-salute-naseeruddin-shah-hits-back-at-film-bodies.md"
+      "inbox_file": "automation/inbox/2026-12-27-meghalaya-mine-blast-many-still-trapped-after-ten-bodies.md"
     },
     {
-      "fingerprint": "c031ccafa067146c",
+      "fingerprint": "696a72ccec0fd11a",
       "section": "entertainment",
-      "headline": "Yung DSA or Qazi Touqeer? Dhruv Rathee gives his take on Bigg Boss 20 winner debate",
+      "headline": "‘A small trailer’: Bishnoi gang behind shooting at Delhi's Aslam Chicken Restaurant",
       "items": 1,
       "publishers": [
-        "dnaindia.com"
+        "timesofindia.indiatimes.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "71620b42ce5cd3f6",
+      "fingerprint": "4ec073fcb9615271",
       "section": "entertainment",
-      "headline": "King Box Office Collection Day 1: Shah Rukh Khan's film earns Rs 49.25 crore, becomes third-biggest hindi opener of 2026",
+      "headline": "Will Ishan play? Tilak gives update; says strike rate is not a concern for Team India",
       "items": 1,
       "publishers": [
-        "dnaindia.com"
+        "timesofindia.indiatimes.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8c1e34bcbcc6c442",
-      "section": "entertainment",
-      "headline": "'Don't try to scare me': Anupam Kher hits back after Youth Congress workers deface his Mumbai office, spray-paint 'Gaddar', 'BJP Dalal'",
+      "fingerprint": "b1c0dcf50538a9b8",
+      "section": "claims-examined",
+      "headline": "Odisha insurer told to pay Rs 12.10 lakh over rejected loan cover claim",
       "items": 1,
       "publishers": [
-        "dnaindia.com"
+        "timesofindia.indiatimes.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "00d7c66efde67c9b",
+      "fingerprint": "dd75162e5cb3c7ec",
       "section": "entertainment",
-      "headline": "3 Avengers: Secret Wars’ Most Powerful Characters After Doomsday Who Might Take Down Doctor Doom!",
+      "headline": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: “If any part of it has hurt anyone, that matters to us more than anything else”",
       "items": 1,
       "publishers": [
-        "koimoi.com"
+        "bollywoodhungama.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "7f95ceccdba322ba",
-      "section": "entertainment",
-      "headline": "Avengers: Secret Wars – What is Genre Cross-Pollination? The Russo Brothers Tease New Addition For Battleworld!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "9d0d203b0a4eb67f",
-      "section": "entertainment",
-      "headline": "Avengers: Doomsday: 3 Highest-Paid Actors Are Living The Marvel Dream & Making the MCU’s Wallets Cry!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "00eec00169656083",
-      "section": "entertainment",
-      "headline": "Aakasamlo Oka Tara Movie Review: Dulquer Salmaan & Satvika Veeravalli Make You Believe In Marriage Amidst Failing Relationships – Warmest Film Of The Year!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "7cdf7cc712b6a132",
-      "section": "entertainment",
-      "headline": "HBO Harry Potter Series: 6 Brand-New Scenes That Are Not Present In The Books & Movies – From Godric’s Hollow to Harry’s School!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "a5db83a769f7ae63",
-      "section": "entertainment",
-      "headline": "Dunesday At The Indian Box Office: A Whopping 450 Crore+ Net Comes In Week 1, With Avengers: Doomsday Contributing Nearly 93%!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "7d2c25655fabc6ca",
-      "section": "entertainment",
-      "headline": "King Box Office Opening Records: Biggest Christmas Opener Of Indian Cinema – Shah Rukh Khan Hits 10 Massive Milestones On Day 1!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "316fa76cf3e19551",
-      "section": "entertainment",
-      "headline": "Moonwalk Box Office Collection Day 1: Earns Just 13% Of Prabhu Deva Starrer Badass Ravi Kumar’s Opening Day!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "c6b0f3dd6a8175b1",
-      "section": "entertainment",
-      "headline": "Eetha Box Office Collection Day 21: Becomes Shraddha Kapoor’s 5th Highest-Grossing Film In India!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "3e85d9412ebe8435",
-      "section": "entertainment",
-      "headline": "Emily in Paris Creator Addresses a Potential Movie After Giving Fans Their Long-Awaited Ending",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "5fb694b09422d384",
-      "section": "entertainment",
-      "headline": "Ramayana Box Office: Completes 50 Days In Theatres – Here’s Where Its India & Worldwide Collections Stand!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "29ba8f076668a00c",
-      "section": "entertainment",
-      "headline": "Harry Potter And The Philosopher’s Stone Series Review: New Faces, Same Old Magic! Happy To Report That Hogwarts Still Feels Like Home",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "8aac6abce4d47d61",
-      "section": "entertainment",
-      "headline": "Maatrubhumi Box Office (Closing Collection): Ends Its Run As Salman Khan’s Lowest-Grossing Film Since 2009!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "c09dc367670c7bc3",
-      "section": "entertainment",
-      "headline": "Avengers: Doomsday India Box Office Day 8: Scores Hollywood’s Biggest Opening Week Ever!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "6328e9b204370fa9",
-      "section": "entertainment",
-      "headline": "Tribe out of tour after Christmas Eve eye surgery",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "c043042be2c454fa",
-      "section": "entertainment",
-      "headline": "When England's players held a Christmas panto",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "8c05c935dafdc304",
+      "fingerprint": "91d37a631bc8c177",
       "section": "sports",
-      "headline": "BBC Sport's big cricket quiz of the year",
+      "headline": "Shah Rukh Khan leads celebrity TV Advertising visibility with 31 hours of daily airtime, MS Dhoni follows",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "834465b77012ebdd",
+      "section": "entertainment",
+      "headline": "Karanvir Malhotra, who plays Rahul in King, pens heartfelt note for Shah Rukh Khan: “Being around him is such a magical experience”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "7b52d25b3b5cd93c",
+      "section": "entertainment",
+      "headline": "Genelia Deshmukh clarifies her stand on feminism amid online backlash; says, “I will never stand to be oppressed by a man, but I will also call out uncalled-for male-bashing”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b05c5be94d05ce6b",
+      "section": "entertainment",
+      "headline": "Shahzad Ali on the response to ‘Ro Len De’ from King, “Being associated with a film like King, with Shah Rukh Khan sir, is an incredible feeling”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "39531b8117ea9859",
+      "section": "entertainment",
+      "headline": "Salman Khan looks FRESH and FIERCE in SVC63 teaser; Vamshi Paidipally presents him in an avatar fans will LOVE",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d3a5e5e6d4ad94b3",
+      "section": "entertainment",
+      "headline": "Arpita Khan Sharma backs Genelia Deshmukh amid trolling: “Bashing another woman for her opinion is not feminism”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "7ca15de02e182436",
+      "section": "entertainment",
+      "headline": "Nakhrewaalii begins streaming on Netflix: Ansh Duggal and Pragati Srivastava’s romantic comedy arrives on OTT",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d4bcd4e41360b85c",
+      "section": "entertainment",
+      "headline": "King OTT release: Shah Rukh Khan, Suhana Khan film to premiere on this streaming platform after its theatrical run",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "1fae6bddc46e2b3b",
+      "section": "entertainment",
+      "headline": "JK Rowling reacts to HBO's Harry Potter series, defends Paapa Essiedu's casting as Snape: 'This time we did it right'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "beaae69697b7eb87",
+      "section": "entertainment",
+      "headline": "Avengers Secret Wars to end Marvel's Multiverse Saga, confirms Kevin Feige: What's next for the MCU?",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d999652caeafc8d7",
+      "section": "entertainment",
+      "headline": "Shah Rukh Khan receives death threat over Durga Puja scene in King, cow vigilante announces Rs 25 lakh bounty",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "held_high_risk",
+      "detail": "hold term in headline: death",
+      "inbox_file": "automation/inbox/2026-12-27-shah-rukh-khan-receives-death-threat-over-durga-puja-scene.md"
+    },
+    {
+      "fingerprint": "f1249cdb354ec991",
+      "section": "entertainment",
+      "headline": "Shah Rukh Khan's King: Siddharth Anand announces removal of controversial Durga Puja fight sequence",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "1ca4716a0ca2940a",
+      "section": "entertainment",
+      "headline": "Who was Bamakhyapa? All about the Indian saint whose biopic, the highest-grossing Bengali film of 2026, is set for Hindi release",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d79ce7b8fb231f65",
+      "section": "entertainment",
+      "headline": "Subhaan Nadiadwala, Naomika Saran, Yashvardhan Ahuja: Star kids set to make their Bollywood debut in 2027",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "140642c6a09b003e",
+      "section": "entertainment",
+      "headline": "SRK's King in legal trouble over Maa Durga fight scene in durga puja pandal",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "2e89de3b68baec6b",
+      "section": "entertainment",
+      "headline": "King box office collection day 3: Shah Rukh Khan film crosses Rs 100 crore in India, mints Rs 200 crore worldwide",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "4bc414b5c65e89a8",
+      "section": "entertainment",
+      "headline": "Viral video: Amitabh Bachchan's granddaughter Aaradhya dances to Jai Jai Shiv Shankar at her annual school day",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ee69dff0a4205bb4",
+      "section": "entertainment",
+      "headline": "Darth Vader vs. Doctor Doom: 3 Powers That Could Give Marvel’s Villain An Unfair Advantage!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "10cc3861ab0bd8f7",
+      "section": "entertainment",
+      "headline": "Heated Rivalry Season 2: Who Is Ryan Price? Daniel Diemer’s Character Has a Fascinating Book History",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5c6994405211356a",
+      "section": "entertainment",
+      "headline": "Bridgerton Season 5 Cast Salaries: Who Is Making a Royal Fortune & Who Is Still Waiting for Their Regency Payday?",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "c366f4dc2cd3a20e",
+      "section": "entertainment",
+      "headline": "5 Most Expensive Marvel Villain Costumes Of All Time – From Green Goblin To Doctor Doom!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6b061ca3c5f1086b",
+      "section": "entertainment",
+      "headline": "Harry Potter & The Philosopher’s Stone: Is Nick Frost The Right Fit For Hagrid? These 3 Roles Could Finally Answer Your Doubts!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "70c5b03da9103bdc",
+      "section": "entertainment",
+      "headline": "King: Shah Rukh Khan-Starrer Gets A Revised Theatrical Cut Amid A Wave Of Excitement; Here’s What’s Changed",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "c1fde26ea7c65c5c",
+      "section": "entertainment",
+      "headline": "Avengers: Doomsday India Box Office Day 9: Records 51% Jump, Scores Hollywood’s Biggest-Ever 2nd Friday!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "5f3ae96ebf5ec020",
+      "section": "entertainment",
+      "headline": "Bel Powley’s Aunt Petunia Was Trying To Protect Harry Potter? I Think We’ve Been Reading Her All Wrong!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "201b07160c4e923b",
+      "section": "entertainment",
+      "headline": "King North America Box Office: Becomes Bollywood’s 6th Highest-Grossing Film Of 2026 In Just 2 Days!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "1a93e4946692d3ec",
+      "section": "entertainment",
+      "headline": "Dune 3 North America Box Office: Where Does It Stand After Opening Week In Comparison To Dune 2?",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d8b2b50e6dac60d6",
+      "section": "entertainment",
+      "headline": "Dada Box Office Collection Day 2: Crashes By 57% On Christmas Day, Likely To Wrap Up Below 50 Crore Net",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "399f86b94bc62835",
+      "section": "entertainment",
+      "headline": "HBO Harry Potter TV Series Cast Salaries: How Much Are Hogwarts Professors Getting Paid? Dumbledore, Snape, Hagrid & McGonagall’s Potential Paychecks, Revealed!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "516e237ae676a105",
+      "section": "entertainment",
+      "headline": "Boundary pegs removed after injury to Root",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "911170f74da602a4",
+      "section": "entertainment",
+      "headline": "Bavuma battles before England dismiss SA for 247",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "54cd9f188f4f45ea",
+      "section": "entertainment",
+      "headline": "Chohan taken to hospital after collision with team-mate",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d4dad89fe78e1c72",
+      "section": "entertainment",
+      "headline": "Melbourne Stars defeat Perth Scorchers by 31 runs - Big Bash scorecard",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
