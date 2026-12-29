@@ -1,57 +1,24 @@
 {
-  "run_at": "2026-12-28T07:51:38+05:30",
+  "run_at": "2026-12-29T08:52:02+05:30",
   "dry_run": false,
-  "fetched": 128,
-  "unseen": 55,
-  "clusters": 50,
+  "fetched": 127,
+  "unseen": 47,
+  "clusters": 45,
   "actions": [
     {
-      "fingerprint": "5c37b49ea702f3e0",
+      "fingerprint": "224d3e53ab82d32d",
       "section": "entertainment",
-      "headline": "Rishab Rikhiram Sharma joins Shreya Ghoshal at Kolkata concert, debuts first collaboration ‘Bhimpalasi Tarana’",
+      "headline": "King Box Office Estimate Day 5: Shah Rukh Khan starrer collects Rs. 15 crores on Monday; sets eye on Rs. 300 crore lifetime",
       "items": 2,
       "publishers": [
-        "bollywoodhungama.com",
-        "dnaindia.com"
-      ],
-      "action": "published",
-      "slug": "rishab-rikhiram-sharma-joins-shreya-ghoshal-at-kolkata",
-      "path": "content/entertainment/rishab-rikhiram-sharma-joins-shreya-ghoshal-at-kolkata.md"
-    },
-    {
-      "fingerprint": "4cabca454aa464a9",
-      "section": "entertainment",
-      "headline": "Eetha Box Office Day 24, 8:30 PM Update: Shraddha Kapoor starrer defies King and Avengers; Sunday collections jump to Rs. 2.96 crores",
-      "items": 4,
-      "publishers": [
         "bollywoodhungama.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "0bc6d5e2dbba2635",
-      "section": "entertainment",
-      "headline": "'You have to hit it': Vaibhav Sooryavanshi explains fearless approach",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "eba107534870dec6",
-      "section": "entertainment",
-      "headline": "'Starting from zero again': Ishan Kishan reveals his biggest priority",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "e28dfdd3d9c9333a",
+      "fingerprint": "dfb07894bbb34646",
       "section": "sports",
-      "headline": "Bomb cyclone threatens US East Coast with heavy rain, snow and flooding",
+      "headline": "'Not even a squeak?' Cong targets PM Modi over response to Cuba strikes",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -59,9 +26,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "050c8d096ac7ca18",
+      "fingerprint": "31e102f763655206",
       "section": "entertainment",
-      "headline": "Andre Agassi and Steffi Graf reveal why they kept their children from tennis",
+      "headline": "'Look in the mirror': Shami slams Azam Khan over estranged wife remarks",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -69,69 +36,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "2aa42cbaef4827fa",
-      "section": "entertainment",
-      "headline": "Josh Allen aware of Ryan Clark's doubts over his Super Bowl chances",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "dca1b835afaa0dc0",
-      "section": "entertainment",
-      "headline": "LeBron James' foundation delivers holiday essentials to families in Akron",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "e355f569ea284b7f",
-      "section": "entertainment",
-      "headline": "Andre Agassi shares heartwarming Christmas moment with Steffi Graf",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "4eb722e75588fca4",
-      "section": "entertainment",
-      "headline": "'Will call Vaibhav': Suryakumar wants to discuss Sooryavanshi's 'crazy' bat swing",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "628043ed517f2af1",
-      "section": "entertainment",
-      "headline": "'King' box office day 4: SRK starrer headed for Rs 350 crore worldwide",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "6f085437b232c7af",
-      "section": "entertainment",
-      "headline": "Joe Root scales uncharted territory, becomes first batter in history to reach 7,000 WTC runs",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "52d90032ee33a61a",
+      "fingerprint": "e476dc2dc339fa84",
       "section": "sports",
-      "headline": "Sooryavanshi, Siraj star as India complete 3-0 sweep of Sri Lanka, win 3rd T20I by 17 runs",
+      "headline": "Why two Australia players stood away during wicket celebration vs New Zealand",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -139,9 +46,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "a3273a426ba33159",
+      "fingerprint": "92ce799066ddc648",
       "section": "entertainment",
-      "headline": "Bigg Boss Kannada 13 winner: Dhanush Manjunath lifts trophy, takes home Rs 50 Lakh",
+      "headline": "Andre Agassi and Steffi Graf: How tennis legends built their wealth",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -149,19 +56,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "19442c97c088340e",
-      "section": "entertainment",
-      "headline": "World Rapid C'ship: Arjuni, Pragg share lead; Humpy makes remarkable comeback",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "67f3d789bf43f09e",
+      "fingerprint": "001b55247dda9070",
       "section": "sports",
-      "headline": "New video shows hundreds surrounding Kohli's car during family trip - Watch",
+      "headline": "'I was collateral damage': Bhogle on Gambhir's 'never ever held a bat' dig",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -169,9 +66,41 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "762581d31f6763a7",
+      "fingerprint": "83e7e807d3a279f6",
+      "section": "sports",
+      "headline": "PM Modi holds dinner meet with women MPs; Kanim­ozhi, Supriya Sule among attendees",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "edb2f66b377e9184",
+      "section": "sports",
+      "headline": "J&K: Bodies of 4 soldiers killed in avalanche found; Kashmir death toll rises to 18",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "held_high_risk",
+      "detail": "hold term in headline: dies",
+      "inbox_file": "automation/inbox/2026-12-29-j-k-bodies-of-4-soldiers-killed-in-avalanche-found-kashmir.md"
+    },
+    {
+      "fingerprint": "9deca790eab126ce",
       "section": "entertainment",
-      "headline": "Photos: Salman Khan snapped at Galaxy Apartments in Bandra",
+      "headline": "Pranav V dethrones Carlsen to become 1st Indian after Anand to win World Rapid C'ship",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "37f8172cce1c298a",
+      "section": "entertainment",
+      "headline": "John Abraham gets candid about his mother’s dementia: “It’s heartbreaking my mom doesn’t recognise me anymore”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -179,9 +108,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "fc257abf6c846f34",
+      "fingerprint": "1b3d33874470fd31",
       "section": "entertainment",
-      "headline": "Salman Khan launches Being Heroes Global Awards to honour everyday heroes, first edition to be held in Dubai on January 25, 2027",
+      "headline": "Kaun Banega Crorepati Season 18: Amitabh Bachchan teases Golmaal 5 cast over marriage hacks; says, “Saalgirah kabhi mat bhuliyega”",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -189,9 +118,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "f9cf5a95354e93b2",
+      "fingerprint": "61b2791b49438852",
       "section": "entertainment",
-      "headline": "KING: Audiences continue to celebrate Shah Rukh Khan’s film as the revised version finds appreciation",
+      "headline": "Mohitt Maalik, Monaa Singh to Jaideep Ahlawat: Actors who joined popular film and OTT franchises with new characters in 2026",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -199,9 +128,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "7f02d8dc884545cc",
+      "fingerprint": "06ccc36b981799c1",
       "section": "entertainment",
-      "headline": "Shah Rukh Khan praises Suhana Khan’s dedication for King with a glimpse of her intense training: “May you always work this hard and dream even bigger, Suhana”",
+      "headline": "Naga Chaitanya’s Vrushakarma crosses 100+ million views in 48 hours from Hindi audience on Zee 5",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -209,9 +138,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "574f0c8ad5359997",
+      "fingerprint": "e18daf9db007f666",
       "section": "entertainment",
-      "headline": "King vs Pathaan vs Jawan Overseas Box Office: Shah Rukh Khan starrer King trails Pathaan by 20%, Jawan by 35% in first 3 days; comparative analysis revealed",
+      "headline": "Tairaki Trailer Out: Former swimming champion mentors young boy from rural Rajasthan",
       "items": 1,
       "publishers": [
         "bollywoodhungama.com"
@@ -219,9 +148,39 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ccddb1182c6c426a",
+      "fingerprint": "2856bea425e58324",
       "section": "entertainment",
-      "headline": "Arbaaz Khan reveals why he rejected Akshay Kumar's role in Khiladi: 'It was my destiny'",
+      "headline": "Prime Video brings back Comicstaan with a special edition, reunion set for 2027",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "aa198aa7e89cd911",
+      "section": "entertainment",
+      "headline": "King Box Office EXCLUSIVE: Which city watched Shah Rukh Khan’s King the most? The revenue vs ticket sales rankings throw up BIG surprises",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b60060d6663de56e",
+      "section": "entertainment",
+      "headline": "KING collects 13.4 mil. USD [Rs. 125.31 cr.] in overseas",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "9041cb4f2fdc2ce3",
+      "section": "entertainment",
+      "headline": "Why was Robert Pattinson chosen to play James Bond? Denis Villeneuve makes the big revelation",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -229,9 +188,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8372cfaeec9134f4",
+      "fingerprint": "9e79a447c8319443",
       "section": "entertainment",
-      "headline": "Tom Holland reveals test-screenings led to 'horrendous' edits of Spider-Man Brand New Day: 'A real learning curve for me'",
+      "headline": "Koffee With Karan 9: Neha, Rannvijay, Rhea, Malaika, Maheep and Kusha to join Karan Johar in semi-finale episode",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -239,9 +198,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "b310e56f793e3511",
-      "section": "entertainment",
-      "headline": "Ranveer Singh in Dhurandhar 2, Ajay Devgn in Drishyam 3: 5 massy heroes who made a blockbuster comeback in 2026",
+      "fingerprint": "603023ed6a001f97",
+      "section": "sports",
+      "headline": "Naseeruddin Shah backs Virat Kohli amid Kabini incident after calling him 'worst behaved player': 'Sincere sympathies'",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -249,9 +208,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8b54d86e88539c8a",
+      "fingerprint": "971634ac65e68cf7",
       "section": "entertainment",
-      "headline": "King box office collection day 4: Shah Rukh Khan film crosses Rs 300 crore worldwide in opening weekend",
+      "headline": "Pocket Novel: Vijay Sethupathi, Malavika Mohanan-starrer grabs attention with quirky social media campaign",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -259,9 +218,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "3bb5edabce400828",
+      "fingerprint": "88b912a2fba8d34d",
       "section": "entertainment",
-      "headline": "Monster: Salman Khan unleashes his rage in explosive glimpse, film to clash with Akshay Kumar's Samuk in May 2027",
+      "headline": "Baawri trailer: Taapsee Pannu, Sakshi Tanwar are saas-bahu cops hunting a serial killer in Anubhav Sinha production",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -269,9 +228,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "c4324b47cb1216e5",
+      "fingerprint": "4a30f796790d306b",
       "section": "entertainment",
-      "headline": "Shah Rukh Khan breaks silence on controversial Durga Puja scene in King: 'Only intention was to entertain you'",
+      "headline": "Yearender 2026: From Panchayat 5 to Kohrra 2, 10 popular OTT shows that returned with new seasons",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -279,9 +238,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "41dc8af141975b3d",
+      "fingerprint": "9bc86790063010e9",
       "section": "entertainment",
-      "headline": "Avengers Doomsday box office collection day 10: Marvel film gives tough competition to King, earns Rs 450 crore",
+      "headline": "Avengers Doomsday box office collection day 11: Robert Downey Jr film holds strong against King, earns Rs 475 crore",
       "items": 1,
       "publishers": [
         "dnaindia.com"
@@ -289,9 +248,19 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "e679adabffcd9aec",
+      "fingerprint": "bc8c5aa225141e5b",
       "section": "entertainment",
-      "headline": "Aakasamlo Oka Tara Box Office (Closing Collection): Wraps Up As Dulquer Salmaan’s 3rd Biggest Indian Grosser, But A Losing Affair!",
+      "headline": "Indian Idol Legends Return Winner Announced: Sayli Kamble Patil, Ashish Kulkarni beat all duos to lift Trophy",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "4835a0a6eaa5efb1",
+      "section": "entertainment",
+      "headline": "Harry Potter: Who Is Voldemort’s Hand Actor? 4 BTS Secrets Behind Ashley Bagley’s Unusual Job!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -299,9 +268,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "75f59a72ac7f079e",
+      "fingerprint": "9b71fdba249870fd",
       "section": "entertainment",
-      "headline": "Monster Title Glimpse Review: Are We Celebrating This Shady, Overconfident Tease As The End Of Salman Khan’s Robinhood Era?",
+      "headline": "Secret Wars: Which Marvel Veterans Could Return As Per RDJ’s Christmas Cameo Tease!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -309,9 +278,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "cea9afeb767de0d6",
+      "fingerprint": "cdaa94c90aa10b80",
       "section": "entertainment",
-      "headline": "Eetha Worldwide Box Office Day 23: 4th Highest-Grossing Maddock Film Post-COVID – Shraddha Kapoor Ties With Rashmika Mandanna For Queen’s Throne!",
+      "headline": "Is James Gunn Taking The DC Helm Again? The New Boss’ Job Mandate Could Be A Huge Hint",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -319,9 +288,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8328a63fb128e154",
+      "fingerprint": "bc9037b72bcba9ac",
       "section": "entertainment",
-      "headline": "King Worldwide Box Office: Shah Rukh Khan Surpasses Lifetime Total Of Aamir Khan, & Salman Khan’s Last Theatrical Releases!",
+      "headline": "OG Hermione Emma Watson Quits Hollywood? Harry Potter Star’s Career Plans After Master’s Will Surprise You!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -329,9 +298,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "2f34100292f9e806",
+      "fingerprint": "a8677fd1d22fae8c",
       "section": "entertainment",
-      "headline": "Eetha Box Office: Shraddha Kapoor’s Musical Biggie Is Still Dancing To Good Numbers – Hits 50 Crore Net Profit!",
+      "headline": "Loki’s TVA Holds the Key To Fixing The MCU Hero’s Memories In Avengers: Secret Wars",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -339,9 +308,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "219b2a91c9a9ba8f",
+      "fingerprint": "1f152a12234b8fcd",
       "section": "entertainment",
-      "headline": "Box Office: Robert Downey Jr Hits 1350 Crore Total With 9 Films In India – Will He Hit The 1500 Crore Mark?",
+      "headline": "Eetha Worldwide Box Office: Surpasses Stree To Become The 5th Highest-Grossing Film Of Shraddha Kapoor’s Career!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -349,9 +318,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "e551fc7df979a436",
+      "fingerprint": "f8ddeb139c7cff2b",
       "section": "entertainment",
-      "headline": "Dune 3 India Box Office Day 9: Surpasses Avengers Endgame Encore To Become 7th Highest Hollywood Grosser Of 2026!",
+      "headline": "King North America Box Office: Needs Less Than $2.2 Million To Enter Bollywood’s Top 3 Grossers Of 2026",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -359,9 +328,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "13142431f0b316ed",
+      "fingerprint": "39ab334b0b28ade0",
       "section": "entertainment",
-      "headline": "King Box Office Day 4 Morning Occupancy: Shah Rukh Khan Is Ready For Another 100+ Crore Day Globally – Eyes 45+ Crore Sunday In India!",
+      "headline": "King Worldwide Box Office: Surpasses Lifetime Total Of 21 Biggies In 24 Hours – Only 2.03 Crore Away From Next Huge Milestone!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -369,9 +338,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "e8410cbd867819bf",
+      "fingerprint": "8562f01a9ed2f50c",
       "section": "entertainment",
-      "headline": "Mr Irrelevant North America Box Office: David Corenswet’s Christmas Release Outperforms The Iron Claw & The Smashing Machine’s Opening Day!",
+      "headline": "The Angry Birds Movie 3 North America Box Office: Where Does It Rank Among The Franchise’s Opening Weekends?",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -379,9 +348,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "2749ca90ba595464",
+      "fingerprint": "4aa395c2ee1b7d5f",
       "section": "entertainment",
-      "headline": "King Box Office Day 3: Shah Rukh Khan Doesn’t Even Need A Sunday – Already Enters Top 5 Opening Weekends Of 2026!",
+      "headline": "Harry Potter Scores 10.5X Higher Than Netflix’s 6-Season Series – 3 TV Shows Currently Trailing HBO’s Fantasy Series",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -389,9 +358,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "684513cb20c3cb62",
+      "fingerprint": "776a9f5de142753d",
       "section": "entertainment",
-      "headline": "Irandu Vaanam Box Office Day 2: Mamitha Baiju & Vishnu Vishal’s Small Film Turns Into A Big Surprise With 106% Jump",
+      "headline": "Eetha Box Office: Enters Top 100 Highest-Grossing Films In The History Of Hindi Cinema – Surpasses Lifetime Total Of Dabangg!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -399,9 +368,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8af35e0c22cf0e10",
+      "fingerprint": "ef6dde2213e636e2",
       "section": "entertainment",
-      "headline": "Avengers Doomsday India Box Office Day 10: Post-Christmas Impact Pushes The MCU Biggie Closer To The 500 Crore Club – Franchise Hits 1100 Crore!",
+      "headline": "Avengers: Doomsday Worldwide Box Office: Beats The Avengers To Become 5th Highest-Grossing Comic Book Movie!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -409,9 +378,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "d9e3a38511812b2c",
+      "fingerprint": "565a1b0285a07807",
       "section": "entertainment",
-      "headline": "Jumanji: Open World Box Office: Dwayne Johnson Starrer Creates History, Beats Sherlock Holmes’ 17-Year-Old Christmas Day Opening Record",
+      "headline": "Golmaal 5: Mohsin Shaikh Reveals An Interesting Story Behind Writing Rohit Shetty’s Film Title Track!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -419,9 +388,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8034de8c9bbceed6",
-      "section": "entertainment",
-      "headline": "King Box Office Day 4 Advance Booking & Prediction: 114 Houseful Shows, Shah Rukh Khan’s 1st Sunday Is Only 12.75 Crore Away From Top 10 Weekends!",
+      "fingerprint": "5595781142ae8f91",
+      "section": "claims-examined",
+      "headline": "Top 5 Most Profitable Kannada Films Of 2026: Only 6 Sandalwood Films Recover Their 100% Budget – Premada Oorali Claims Rank #1, Toxic Misses A Spot!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -429,9 +398,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "1396f5a531533113",
+      "fingerprint": "b9486504a2a867e8",
       "section": "entertainment",
-      "headline": "Avengers: Doomsday North America Box Office: The Force Awakens Holds Its Christmas Day Crown As Marvel Movie Lands At #2",
+      "headline": "Jumanji: Open World Box Office: Crosses The $100M Mark Worldwide, Clocks Record Debut Overseas For The Franchise",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -439,9 +408,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "713ceaf17f7c4ae3",
+      "fingerprint": "c9bc907fa219bfed",
       "section": "entertainment",
-      "headline": "Athimanoharam Worldwide Box Office: Beats Dulquer Salmaan’s I’m Game To Become 8th Highest Mollywood Grosser Of 2026!",
+      "headline": "Dune 3 India Box Office Day 10: Timothee Chalamet & Zendaya’s Threequel Might Wrap Its Run Crossing The 50 Crore Mark!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -449,9 +418,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "d29371e933b0f657",
+      "fingerprint": "22101222365e7b94",
       "section": "entertainment",
-      "headline": "Captain's dream Atkinson a true all-rounder - Agnew",
+      "headline": "Stokesian Sonny shows he can handle the heat",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -459,9 +428,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "322a0ac1f937e87d",
+      "fingerprint": "9134e42fe7aed804",
       "section": "entertainment",
-      "headline": "South Africa apology after Markram's bat hits fan",
+      "headline": "Brilliant Bedingham leaves England needing history",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -469,29 +438,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "5a6325b048579092",
+      "fingerprint": "6ad56fbb0cb878a2",
       "section": "entertainment",
-      "headline": "Atkinson keeps England alive in gripping Test",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "60f75d9965223755",
-      "section": "entertainment",
-      "headline": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
-      "items": 1,
-      "publishers": [
-        "bbc.co.uk"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "b21404be65762a2d",
-      "section": "sports",
-      "headline": "India beat Sri Lanka in high-scoring third T20 - scorecard",
+      "headline": "England call up spinner Leach for third Test",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
