@@ -1,106 +1,26 @@
 {
-  "run_at": "2026-12-31T07:49:22+05:30",
+  "run_at": "2027-01-01T07:54:16+05:30",
   "dry_run": false,
-  "fetched": 130,
-  "unseen": 46,
-  "clusters": 46,
+  "fetched": 128,
+  "unseen": 47,
+  "clusters": 47,
   "actions": [
     {
-      "fingerprint": "337adf740a5bc512",
-      "section": "entertainment",
-      "headline": "New Zealand players' secret exchange after MCG Test? Viral video",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "c0d913bcf0b396f3",
+      "fingerprint": "5073cf0a72acd549",
       "section": "sports",
-      "headline": "Chinese spy tried to honeytrap US diplomats in Beijing, used law firm job as cover",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "9144340398b8206e",
-      "section": "sports",
-      "headline": "Watch: Massive storm batters California, cause flooding in several areas",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "95f2c69cd2c0e034",
-      "section": "entertainment",
-      "headline": "'Don't want to jinx it': Avani Lekhara on chasing third straight gold at LA 2028",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "00a578519d971686",
-      "section": "entertainment",
-      "headline": "Brittany Mahomes Builds Business Empire With Adidas, Divi and Abercrombie Deals",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "b890502c59df6dd1",
-      "section": "entertainment",
-      "headline": "Tiger Woods and Vanessa Trump: How Love Survived Health and Legal Challenges",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "ab1aae6f2ae17940",
-      "section": "entertainment",
-      "headline": "World Blitz: No medal for India as Carlsen extends his own record with 10th title",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "a060ab45e2977b94",
-      "section": "sports",
-      "headline": "India to gain more from FTAs on back of faster growth: PM Modi to ministers",
-      "items": 1,
-      "publishers": [
-        "timesofindia.indiatimes.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "bea139abb18374ac",
-      "section": "entertainment",
-      "headline": "Late-night movie, loud noises, no CCTV: What we know about JNU student's death in hostel",
+      "headline": "Avalanche buries J&K village along LoC, 31 bodies recovered, 25 still missing",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
       ],
       "action": "held_high_risk",
-      "detail": "hold term in headline: death",
-      "inbox_file": "automation/inbox/2026-12-31-late-night-movie-loud-noises-no-cctv-what-we-know-about-jnu.md"
+      "detail": "hold term in headline: dies",
+      "inbox_file": "automation/inbox/2027-01-01-avalanche-buries-j-k-village-along-loc-31-bodies-recovered.md"
     },
     {
-      "fingerprint": "7fbd8b9d95970cc5",
+      "fingerprint": "d97f2c9cfcec51c0",
       "section": "entertainment",
-      "headline": "‘He couldn't even look after his own wife & child’: Hasin Jahan takes swipe at Shami",
+      "headline": "Williamson to receive knighthood, reveals he initally thought it was a scam",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -108,9 +28,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "b3a7924dcf25fe5c",
+      "fingerprint": "5382812e6c6e3d39",
       "section": "entertainment",
-      "headline": "Drama at World Blitz! Controversial draw between Chinese GMs impacts semi-final fates",
+      "headline": "Venus and Serena Williams' parents helped them achieve 30 Grand Slam titles",
       "items": 1,
       "publishers": [
         "timesofindia.indiatimes.com"
@@ -118,159 +38,221 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "f96f6f7c17f19e0e",
+      "fingerprint": "7ef8591eb53eec25",
       "section": "entertainment",
-      "headline": "King Box Office: Shah Rukh Khan scores his 6th Rs. 200 crore grosser",
+      "headline": "Richard Sherman appeared on Judge Judy as a 10-year-old in resurfaced clip",
       "items": 1,
       "publishers": [
-        "bollywoodhungama.com"
+        "timesofindia.indiatimes.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "d246b59594108408",
+      "fingerprint": "99a7ecb15021aaa9",
       "section": "entertainment",
-      "headline": "King Box Office Estimate Day 7: Shah Rukh Khan starrer likely to collect Rs. 11.50 to 11.75 crores on Wednesday",
+      "headline": "'It felt like an away series': Australia great 'worried' about lack of local support",
       "items": 1,
       "publishers": [
-        "bollywoodhungama.com"
+        "timesofindia.indiatimes.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "4e8ea826ce0bb7b3",
-      "section": "entertainment",
-      "headline": "King Box Office: Shah Rukh Khan starrer becomes the 7th Bollywood film of 2026 to enter the Rs. 200 crore club",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "f70a94d349a9cd99",
-      "section": "entertainment",
-      "headline": "Shah Rukh Khan in talks with Jailer 2 director Nelson; Farah Khan, Aryan Khan and YRF also in contention: Report",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "7c79af72d01efda0",
-      "section": "claims-examined",
-      "headline": "EXCLUSIVE: Salman Khan has NOT paid for legendary lyricist Shailendra’s son Dinesh’s treatment, claims his wife Natasha: “People believe that since Salman has stepped in, they don’t need to contribute anymore. Main toh dono taraf se phans gayi hoon”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "9c67e19cac4655e6",
-      "section": "entertainment",
-      "headline": "Koffee With Karan 9: Karan Johar reveals he refused to remove Kangana Ranaut’s “nepotism” remark from the episode; says, “It is entirely her prerogative”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "6a2b4f63d8e21b79",
-      "section": "claims-examined",
-      "headline": "Koffee With Karan 9: Karan Johar addresses Shah Rukh Khan’s finale rumours, CONFIRMS three guests for final episode; says, “The episode goes back to my lineage”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "20ddc2352d2dd43c",
-      "section": "entertainment",
-      "headline": "Kaun Banega Crorepati 18: Johnny Lever reveals he sold pens in Dev Anand and Shammi Kapoor’s voices at 14",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "ddefa5d5142532c8",
-      "section": "entertainment",
-      "headline": "King Box Office: Gujarat may have won the audience battle, but Karnataka wins the MONEY battle and has the last laugh",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "6c2525b4222d4574",
-      "section": "entertainment",
-      "headline": "Kaveri Kapur reveals parents Shekhar Kapur and Suchitra Krishnamoorthi’s “troubled marriage” affected her more than their divorce, recalls putting mother on Bumble: “The separation was a godsend”",
-      "items": 1,
-      "publishers": [
-        "bollywoodhungama.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "182a205fd24ead76",
-      "section": "entertainment",
-      "headline": "Guru Randhawa faces backlash over Guru Nanak Dev's picture, deletes post and issues apology",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "164bfcfb718391d2",
-      "section": "entertainment",
-      "headline": "Shah Rukh Khan's King faces another row, after Durga Puja sequence, 'woman in burqa' scene triggers fresh uproar",
-      "items": 1,
-      "publishers": [
-        "dnaindia.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "f26926329b15d6f8",
+      "fingerprint": "0d3a6da2f5353fa4",
       "section": "sports",
-      "headline": "Irandu Vaanam Ending Explained: Do Mamitha Baiju & Vishnu Vishal Face The Consequences Of Changing The Past? Decoding The Climax!",
+      "headline": "B'desh PM greets PM Modi and other Saarc leaders, sends new year's gift",
       "items": 1,
       "publishers": [
-        "koimoi.com"
+        "timesofindia.indiatimes.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "6e5fc237fd2ba2f2",
+      "fingerprint": "1b45f66fc18ff855",
+      "section": "sports",
+      "headline": "'There will be dew': Eden curator's big warning ahead of India-Zimbabwe ODI",
+      "items": 1,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "55886894e4ea0e2d",
       "section": "entertainment",
-      "headline": "Top 10 Most Profitable Malayalam Films Of 2026: Mohanlal Surrenders To Vaazha 2’s Young Brigade & Nivin Pauly’s BKU!",
+      "headline": "Saif Ali Khan bids goodbye to 2026 with candid Instagram video, admits he enjoyed social media “possibly a little too much”; watch",
       "items": 1,
       "publishers": [
-        "koimoi.com"
+        "bollywoodhungama.com"
       ],
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "ee2554dd10ed1515",
-      "section": "claims-examined",
-      "headline": "Top 10 Most-Viewed South Indian Films Of 2026 On Netflix: It Is Suriya’s Year As The Superstar Claims Top 2 Spots!",
-      "items": 1,
-      "publishers": [
-        "koimoi.com"
-      ],
-      "action": "skipped_single_source"
-    },
-    {
-      "fingerprint": "e0d9e596af5c2f51",
+      "fingerprint": "f1c36885e7e0f9f9",
       "section": "entertainment",
-      "headline": "Top 10 Most-Viewed Netflix Original Indian Films Of 2026: Konkona Sen Sharma & Tapsee Pannu Rule Over Male Actors Sunny Deol & Saif Ali Khan!",
+      "headline": "Box Office Estimate Day 8: King hits Rs. 210 crores in 8 days; collects Rs. 9.75 cr. on Thursday",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "69dae0d1f77a3a8c",
+      "section": "entertainment",
+      "headline": "Sudhir Mishra brings Adarsh Gourav, Genelia Deshmukh and Rajat Kapoor together for Prime Video series: Report",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "a5d869664ee8e9a6",
+      "section": "entertainment",
+      "headline": "Aparshakti Khurana, Rakul Preet Singh, Nushrratt Bharuccha and other celebs look back at 2026 and welcome 2027",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "7b65c636b36e6e28",
+      "section": "entertainment",
+      "headline": "Making of The Monster Glimpse: Salman Khan performs high-octane action; watch",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "4684365b10dd87fc",
+      "section": "entertainment",
+      "headline": "Anil Kapoor shares shirtless pictures from ocean getaway: “The tide changes, the spirit remains”",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "6736b6152907442a",
+      "section": "entertainment",
+      "headline": "Bombay High Court grants interim relief to Excel Entertainment in Half distribution dispute with Fragrant Nature Film Creations",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "c82ce0f303229c98",
+      "section": "entertainment",
+      "headline": "Photos: Tridha Choudhury snapped outside a salon in Bandra",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "81977fa8c5f402e2",
+      "section": "entertainment",
+      "headline": "Bollywood Box Office Verdicts & Classifications 2026: Dhurandhar: The Revenge and Hanuman Ansh emerge as All Time Blockbusters",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "e6efaad92dc3bea6",
+      "section": "entertainment",
+      "headline": "From Alpha to King: Anil Kapoor’s two theatrical characters in 2026 share strange similarities (SPOILERS alert)",
+      "items": 1,
+      "publishers": [
+        "bollywoodhungama.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "7d8eb0cc209d1ec8",
+      "section": "entertainment",
+      "headline": "Karan Johar to start directing his next film in 2027: 'I feel like a debutant all over again'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "37aefa8c926bcd9d",
+      "section": "entertainment",
+      "headline": "Why is AICWA targeting Neetu Kapoor, Sonakshi Sinha, Sanjay Dutt? Dubai and Pakistan connection explained",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "b65fd7b5c6b99ce1",
+      "section": "entertainment",
+      "headline": "Asha Bhosle, Nana Patekar, Sanjay Gupta, Prashant Tamang: 10 Bollywood celebs who passed away in 2026",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "held_high_risk",
+      "detail": "hold term in headline: passed away",
+      "inbox_file": "automation/inbox/2027-01-01-asha-bhosle-nana-patekar-sanjay-gupta-prashant-tamang-10.md"
+    },
+    {
+      "fingerprint": "88125f6a9de78bbf",
+      "section": "entertainment",
+      "headline": "Irandu Vaanam box office collection day 6: Vishnu Vishal, Mamitha Baiju film beats Shah Rukh Khan's King",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "e707f8d3ec1719ac",
+      "section": "entertainment",
+      "headline": "King box office collection day 7: Shah Rukh Khan film earns Rs 200 crore in India, mints Rs 400 crore worldwide",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "1561f667306c93fc",
+      "section": "entertainment",
+      "headline": "Kangana Ranaut slams Karan Johar for 'nepotism' in Koffee With Karan, calls him 'clown', 'loser'",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ee9934e4151470f2",
+      "section": "entertainment",
+      "headline": "Koffee With Karan 9 Finale: Is Shah Rukh Khan returning to couch? Karan Johar drops cryptic hint",
+      "items": 1,
+      "publishers": [
+        "dnaindia.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "d9db77126cbaa63f",
+      "section": "entertainment",
+      "headline": "Spider-Man Brand New Day Could Explore the Fascinating 52-Year Comic Book History Behind Peter Parker and the Infamous MCU Character",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -278,9 +260,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "d8eb53eda440bd08",
+      "fingerprint": "ebf6c7f42a08c3cc",
       "section": "entertainment",
-      "headline": "Top 10 Most-Viewed Bollywood Films Of 2026 On Netflix (Theater To OTT Release): Dhurandhar Sits On Top, Ajay Devgn Claims 2 Spots!",
+      "headline": "Avengers: Secret Wars – What Is Marvel’s New Canon Map? It Could Change How Future MCU Movies Are Written!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -288,9 +270,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "031b9eb1c47c7351",
+      "fingerprint": "800b6208ff7b2fa1",
       "section": "entertainment",
-      "headline": "Robert Downey Jr Box Office: Which Film Outside Marvel Gave Him His Biggest Global Success?",
+      "headline": "Ted Lasso’s New Streaming Horror Rival Has A Cursed Island, Superstitious Locals, And A Very Strange Secret!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -298,9 +280,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "a666faabcb270458",
+      "fingerprint": "4553f413fd349967",
       "section": "entertainment",
-      "headline": "Werwulf Box Office: Aaron Taylor-Johnson’s Horror Flick Recovers 46% Of Its Budget, But Still Has A Long Way To Go!",
+      "headline": "King Worldwide Box Office: Needs 18 Crore On New Year’s Eve To Beat Hanuman Ansh & Become 6th Highest Grosser Of 2026!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -308,9 +290,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "c65786e8de28dafb",
+      "fingerprint": "75182ec829f4aac3",
       "section": "entertainment",
-      "headline": "Top 10 Highest-Grossing Films Of Shah Rukh Khan At The Worldwide Box Office: King Finds A Spot At #5!",
+      "headline": "Box Office: Amid Margot Robbie’s Pirates Of The Caribbean Lead Role Buzz, Here’s How Barbie Fared Against The Biggest POTC Hit Ft. Johnny Depp!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -318,9 +300,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "8e423437d8b5b7bd",
+      "fingerprint": "a2549aeb6d58b030",
       "section": "entertainment",
-      "headline": "Avengers: Doomsday China Box Office: Marvel Biggie Smashes Past $150M, Despite Underperforming In The Region",
+      "headline": "Werwulf Worldwide Box Office: Surpasses Robert Pattinson & Robert Eggers’ The Lighthouse In Just 5 Days!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -328,9 +310,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "252a0d394761f106",
+      "fingerprint": "f0e37b36fa92c136",
       "section": "entertainment",
-      "headline": "Matt Damon Box Office Report Card 2026: The Odyssey’s $1.8B+ Haul Makes It A Dream Year For The Hollywood Star!",
+      "headline": "Brad Pitt Box Office Report Card 2026: 0% Success Ratio After His Only Wide Release Falls Short Of Break-Even",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -338,9 +320,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "3ade6860f61ed57b",
+      "fingerprint": "ba8f2cf908d76939",
       "section": "entertainment",
-      "headline": "Eetha Worldwide Box Office: Shraddha Kapoor Needs 15.64 Crore More To Hit This Milestone For The 5th Time In Her Career!",
+      "headline": "Harry Potter: Janet McTeer’s McGonagall Could Finally Showcase These 5 Magical Abilities That The Movies Skipped!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -348,9 +330,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "5826bf9d82584a36",
+      "fingerprint": "2621850ef4271984",
       "section": "entertainment",
-      "headline": "Dune 3 China Box Office: Timothée Chalamet’s Biggie Faces A Troubled New Year Debut With Not Even $3M In Pre-Sales!",
+      "headline": "With Ramayana, Ranbir Kapoor Repeats An Exciting Box Office Feat From 2018 In 2026!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -358,9 +340,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "42bc0c1c9166593d",
+      "fingerprint": "cb43da3981ec82b7",
       "section": "entertainment",
-      "headline": "Jumanji: Open World North America Box Office: Less Than $40M Away From Its First Major Domestic Milestone!",
+      "headline": "2026 Box Office: Which Billion-Dollar Movie Delivered The Highest Returns Against Its Budget?",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -368,9 +350,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "5e7b4b7244bf20bf",
+      "fingerprint": "cb4a228587eb1af9",
       "section": "entertainment",
-      "headline": "Makkal Kaavalan Box Office (Closing Collection): Manikandan K’s Film Wraps Up Recovering 96% Of Its Budget",
+      "headline": "Box Office: Shah Rukh Khan Enters Koimoi Star Ranking’s Top 3, Overtaking Ranbir Kapoor!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -378,9 +360,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "136f684dc3e198c9",
+      "fingerprint": "77787ec1eb1b31a6",
       "section": "entertainment",
-      "headline": "King Worldwide Box Office Day 6: Hits 400 Club As 7th Highest-Grossing Indian Film Of 2026 Globally!",
+      "headline": "Dada vs Veera Simha Reddy Box Office: Nandamuri Balakrishna’s Latest Film Trails By 68% After 7 Days!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -388,9 +370,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "82829452872a8798",
+      "fingerprint": "a24a2b458820fa57",
       "section": "entertainment",
-      "headline": "Box Office: Avengers Doomsday VS Highest-Grossing Superhero Film In India – Robert Downey Jr Stands 101% Higher!",
+      "headline": "Dune 3 China Box Office: Massive Pre-Sales Comeback Puts $30M Opening Within Reach, With Franchise Record In Sight!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -398,9 +380,21 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "3efd0798c58da38f",
+      "fingerprint": "76facd5df213a968",
       "section": "entertainment",
-      "headline": "Eetha Box Office Day 26: Shraddha Kapoor’s Musical Drama Surpasses Entire Profits Of Akshay Kumar’s Bhooth Bangla!",
+      "headline": "Top 10 Most Profitable Tamil Films Of 2026: Blast Year With 6 Superhits – Youth, Thai Kizhaavi, DC Join, Rajinikanth Sits Out!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "held_high_risk",
+      "detail": "hold term in headline: blast",
+      "inbox_file": "automation/inbox/2027-01-01-top-10-most-profitable-tamil-films-of-2026-blast-year-with-6.md"
+    },
+    {
+      "fingerprint": "3036a4cfac647501",
+      "section": "entertainment",
+      "headline": "Eetha Box Office Day 27: Surpasses Gully Boy’s Lifetime To Become 2nd Highest-Grossing Musical Drama Of All Time!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -408,9 +402,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "661f70c7b4ed61b3",
+      "fingerprint": "214b178b781c7e2e",
       "section": "entertainment",
-      "headline": "King Box Office Day 6: Surpasses Housefull 4 – Only 90 Lakh Away From Entering The All-Time Top 50 Highest-Grossing Films Of Hindi Cinema!",
+      "headline": "Jumanji: Open World Box Office: Dwayne Johnson’s Adventure Biggie Takes Down Godzilla Minus Zero & Supergirl In Just 5 Days Globally!",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -418,9 +412,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "cb51eb10ff863909",
+      "fingerprint": "eb7b71d71daa4ae5",
       "section": "entertainment",
-      "headline": "Bollywood Box Office 100 Crore Club",
+      "headline": "Ginny & Georgia Season 4: 5 Unanswered Questions Netflix’s Returning Series Needs To Address",
       "items": 1,
       "publishers": [
         "koimoi.com"
@@ -428,9 +422,19 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "9c7d01aaea4c5046",
+      "fingerprint": "6024f058e9d27aac",
       "section": "entertainment",
-      "headline": "England to discuss moving Root & Brook up order",
+      "headline": "Rajinikanth Box Office Report Card 2026: A Glorious Year For The Superstar With A 100% Success Rate!",
+      "items": 1,
+      "publishers": [
+        "koimoi.com"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "ac28b89e2ddaab43",
+      "section": "entertainment",
+      "headline": "Tribe could have lost some sight in right eye without Christmas operation",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -438,9 +442,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "351607ddf22f463a",
+      "fingerprint": "05a7a89de54c05d4",
       "section": "entertainment",
-      "headline": "'We'll see if I come back' - Smith casts doubt on MCG return",
+      "headline": "Dropped spinner Lyon in Australia plans for India",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -448,9 +452,9 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "0718e9e7593df9c9",
+      "fingerprint": "d96d303a6bc3e88a",
       "section": "entertainment",
-      "headline": "Tailenders",
+      "headline": "Stokes leads way as Strikers beat Stars - Big Bash scorecard",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
@@ -458,9 +462,19 @@
       "action": "skipped_single_source"
     },
     {
-      "fingerprint": "020db02070e5af93",
+      "fingerprint": "ee43709a06a3d619",
       "section": "entertainment",
-      "headline": "Gilkes stars as Thunder thrash Scorchers - Big Bash scorecard",
+      "headline": "Can Ireland bridge 12-year gap in 2027?",
+      "items": 1,
+      "publishers": [
+        "bbc.co.uk"
+      ],
+      "action": "skipped_single_source"
+    },
+    {
+      "fingerprint": "7882db9544e773af",
+      "section": "entertainment",
+      "headline": "The hidden psychology behind The Traitors' twists and betrayals",
       "items": 1,
       "publishers": [
         "bbc.co.uk"
